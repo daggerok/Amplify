@@ -2,7 +2,7 @@
  "ticker": "AIEQ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2291,
+ "totalRows": 2292,
  "headers": [
   "Date",
   "Close",
@@ -1755,6 +1755,12 @@
    "Close": "46.606998",
    "Adj Close": "46.61",
    "Volume": "3800"
+  },
+  {
+   "Date": "Dec 01 2026",
+   "Close": "46.82",
+   "Adj Close": "46.82",
+   "Volume": "1153"
   }
  ]
 }
