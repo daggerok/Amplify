@@ -2,7 +2,7 @@
  "ticker": "TLTP",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 4,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "iShares 20+ Year Treasury Bond ETF",
    "Ticker": "TLT",
    "Identifier": "464287432",
-   "Weight": "56.27",
-   "Market Value": "21374253.81",
+   "Weight": "56",
+   "Market Value": "21347117.95",
    "Shares Held": "263003",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "United States Treasury Note/Bond 5.125% 08/15/2056",
    "Ticker": "-",
    "Identifier": "912810UW6",
-   "Weight": "43.31",
-   "Market Value": "16450769.62",
+   "Weight": "43.3",
+   "Market Value": "16503738.37",
    "Shares Held": "16950000",
    "SEDOL": ""
   },
@@ -35,26 +35,17 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.64",
-   "Market Value": "244756.62",
-   "Shares Held": "244756.62",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0.01",
-   "Market Value": "4541.19",
-   "Shares Held": "4541.19",
+   "Weight": "0.9",
+   "Market Value": "341536.28",
+   "Shares Held": "341536.28",
    "SEDOL": ""
   },
   {
    "Name": "TLT 12/04/2026 81.5 C",
    "Ticker": "2TLT 261204C00081500",
    "Identifier": "2TLT 261204C00081500",
-   "Weight": "-0.23",
-   "Market Value": "-88097",
+   "Weight": "-0.19",
+   "Market Value": "-72572.88",
    "Shares Held": "-2381",
    "SEDOL": ""
   }

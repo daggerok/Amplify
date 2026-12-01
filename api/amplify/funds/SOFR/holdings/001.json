@@ -2,7 +2,7 @@
  "ticker": "SOFR",
  "page": 1,
  "pageSize": 250,
- "totalRows": 8,
+ "totalRows": 7,
  "headers": [
   "Name",
   "Ticker",
@@ -14,15 +14,6 @@
  ],
  "rows": [
   {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "93.85",
-   "Market Value": "435631826.02",
-   "Shares Held": "435631826.02",
-   "SEDOL": ""
-  },
-  {
    "Name": "SOF REPO 12/04/26 4.02% 12/04/2026",
    "Ticker": "SOF120426",
    "Identifier": "SOF120426",
@@ -32,30 +23,30 @@
    "SEDOL": ""
   },
   {
-   "Name": "SOF REPO 11/30/26 4.01% 11/30/2026",
-   "Ticker": "SOF1130263",
-   "Identifier": "SOF1130263",
-   "Weight": "29.21",
-   "Market Value": "135610000",
-   "Shares Held": "135610000",
+   "Name": "SOF REPO 12/01/26 4.06% 12/01/2026",
+   "Ticker": "SOF1201263",
+   "Identifier": "SOF1201263",
+   "Weight": "27.86",
+   "Market Value": "129340000",
+   "Shares Held": "129340000",
    "SEDOL": ""
   },
   {
-   "Name": "SOF REPO 11/30/26 4.00% 11/30/2026",
-   "Ticker": "SOF113026",
-   "Identifier": "SOF113026",
+   "Name": "SOF REPO 12/01/26 4.06% 12/01/2026",
+   "Ticker": "SOF1201262",
+   "Identifier": "SOF1201262",
    "Weight": "17.23",
    "Market Value": "79999762.5",
    "Shares Held": "79999762.5",
    "SEDOL": ""
   },
   {
-   "Name": "SOF REPO 11/30/26 4.00% 11/30/2026",
-   "Ticker": "SOF1130262",
-   "Identifier": "SOF1130262",
+   "Name": "SOF REPO 12/01/26 4.06% 12/01/2026",
+   "Ticker": "SOF1201261",
+   "Identifier": "SOF1201261",
    "Weight": "15.08",
-   "Market Value": "69998493.7",
-   "Shares Held": "69998493.7",
+   "Market Value": "69999931.93",
+   "Shares Held": "69999931.93",
    "SEDOL": ""
   },
   {
@@ -63,26 +54,26 @@
    "Ticker": "11271GMX8",
    "Identifier": "11271GMX8",
    "Weight": "7.51",
-   "Market Value": "34867991.67",
+   "Market Value": "34872250",
    "Shares Held": "35000000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Brookfield Corporate Treasury Ltd 11/30/2026",
-   "Ticker": "11271GLW1",
-   "Identifier": "11271GLW1",
-   "Weight": "6.46",
-   "Market Value": "30000000",
-   "Shares Held": "30000000",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-101.66",
-   "Market Value": "-471919446.11",
-   "Shares Held": "-471919446.11",
+   "Weight": "0",
+   "Market Value": "19548.56",
+   "Shares Held": "19548.56",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "0",
+   "Market Value": "6781.01",
+   "Shares Held": "6781.01",
    "SEDOL": ""
   }
  ]

@@ -2,7 +2,7 @@
  "ticker": "EHY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 7,
  "headers": [
   "Name",
   "Ticker",
@@ -17,45 +17,63 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "62.74",
-   "Market Value": "1858388.35",
-   "Shares Held": "1858388.35",
+   "Weight": "54.16",
+   "Market Value": "1738535.73",
+   "Shares Held": "1738535.73",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "44.08",
-   "Market Value": "1305574.3",
-   "Shares Held": "1305574.3",
+   "Weight": "28.19",
+   "Market Value": "904997.42",
+   "Shares Held": "904997.42",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Bill 03/02/2027",
+   "Ticker": "-",
+   "Identifier": "912797XB8",
+   "Weight": "26.2",
+   "Market Value": "841032.5",
+   "Shares Held": "850000",
    "SEDOL": ""
   },
   {
    "Name": "ETHA 02/19/2027 40.3 C",
    "Ticker": "4ETHA 270219C00040300",
    "Identifier": "4ETHA 270219C00040300",
-   "Weight": "10.67",
-   "Market Value": "316014.1",
-   "Shares Held": "835",
+   "Weight": "8.65",
+   "Market Value": "277542",
+   "Shares Held": "907",
    "SEDOL": ""
   },
   {
    "Name": "ETHA 12/01/2026 40.19 C",
    "Ticker": "4ETHA 261201C00040190",
    "Identifier": "4ETHA 261201C00040190",
-   "Weight": "-1.04",
-   "Market Value": "-30728",
+   "Weight": "-0.03",
+   "Market Value": "-851.7",
    "Shares Held": "-835",
+   "SEDOL": ""
+  },
+  {
+   "Name": "ETHA 12/08/2026 39.02 C",
+   "Ticker": "4ETHA 261208C00039020",
+   "Identifier": "4ETHA 261208C00039020",
+   "Weight": "-0.12",
+   "Market Value": "-3816",
+   "Shares Held": "-72",
    "SEDOL": ""
   },
   {
    "Name": "ETHA 02/19/2027 40.3 P",
    "Ticker": "4ETHA 270219P00040300",
    "Identifier": "4ETHA 270219P00040300",
-   "Weight": "-16.44",
-   "Market Value": "-487080.55",
-   "Shares Held": "-835",
+   "Weight": "-17.07",
+   "Market Value": "-547828",
+   "Shares Held": "-907",
    "SEDOL": ""
   }
  ]

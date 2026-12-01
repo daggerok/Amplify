@@ -36,23 +36,23 @@
   "net": 0.74
  },
  "nav": {
-  "display": "$25.52",
-  "value": 25.5246,
-  "asOfDate": "Nov 27 2026"
+  "display": "$25.07",
+  "value": 25.0737,
+  "asOfDate": "Nov 30 2026"
  },
  "marketPrice": {
-  "display": "$25.51",
-  "value": 25.5096,
-  "asOfDate": "Nov 27 2026"
+  "display": "$25.05",
+  "value": 25.0516,
+  "asOfDate": "Nov 30 2026"
  },
  "premiumDiscount": {
-  "display": "-0.06%",
-  "value": -0.0588
+  "display": "-0.09%",
+  "value": -0.0881
  },
  "aum": {
-  "display": "$2,552,461",
-  "value": 2552460.86,
-  "asOfDate": "Nov 27 2026",
+  "display": "$2,507,375",
+  "value": 2507374.78,
+  "asOfDate": "Nov 30 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
@@ -104,8 +104,8 @@
   ],
   "pageSize": 250,
   "totalRows": 5,
-  "asOfDate": "2026-11-30",
-  "asOf": "Nov 30 2026",
+  "asOfDate": "2026-12-01",
+  "asOf": "Dec 01 2026",
   "source": "amplifyetfs.com Firestore holdings feed (XL_Holdings.csv)",
   "status": "available"
  },
@@ -114,8 +114,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 86,
-  "asOf": "Nov 27 2026",
+  "totalRows": 87,
+  "asOf": "Nov 30 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

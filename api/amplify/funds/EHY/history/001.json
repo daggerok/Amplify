@@ -2,7 +2,7 @@
  "ticker": "EHY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 286,
+ "totalRows": 287,
  "headers": [
   "Date",
   "Close",
@@ -1725,6 +1725,12 @@
    "Close": "4.32",
    "Adj Close": "4.32",
    "Volume": "34700"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "4.225",
+   "Adj Close": "4.22",
+   "Volume": "18600"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "HYGM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 154,
+ "totalRows": 155,
  "headers": [
   "Date",
   "Close",
@@ -933,6 +933,12 @@
    "Close": "23.379999",
    "Adj Close": "23.38",
    "Volume": "400"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "23.389999",
+   "Adj Close": "23.39",
+   "Volume": "100"
   }
  ]
 }

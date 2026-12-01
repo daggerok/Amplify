@@ -2,7 +2,7 @@
  "ticker": "CPU",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 37,
+ "totalRows": 38,
  "headers": [
   "Date",
   "Close",
@@ -231,6 +231,12 @@
    "Close": "13.68",
    "Adj Close": "13.68",
    "Volume": "200"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "14.69",
+   "Adj Close": "14.69",
+   "Volume": "700"
   }
  ]
 }

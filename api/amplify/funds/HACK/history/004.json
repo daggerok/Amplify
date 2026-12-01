@@ -2,7 +2,7 @@
  "ticker": "HACK",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3028,
+ "totalRows": 3029,
  "headers": [
   "Date",
   "Close",
@@ -177,6 +177,12 @@
    "Close": "124",
    "Adj Close": "124",
    "Volume": "383200"
+  },
+  {
+   "Date": "Nov 30 2026",
+   "Close": "128.470001",
+   "Adj Close": "128.47",
+   "Volume": "775400"
   }
  ]
 }
