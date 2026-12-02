@@ -36,45 +36,45 @@
   "net": 0.39
  },
  "nav": {
-  "display": "$26.51",
-  "value": 26.5101,
-  "asOfDate": "Nov 30 2026"
+  "display": "$26.38",
+  "value": 26.3813,
+  "asOfDate": "Dec 01 2026"
  },
  "marketPrice": {
-  "display": "$26.56",
-  "value": 26.5601,
-  "asOfDate": "Nov 30 2026"
+  "display": "$26.38",
+  "value": 26.3838,
+  "asOfDate": "Dec 01 2026"
  },
  "premiumDiscount": {
-  "display": "0.19%",
-  "value": 0.1886
+  "display": "0.01%",
+  "value": 0.0095
  },
  "aum": {
-  "display": "$795,302",
-  "value": 795302.03,
-  "asOfDate": "Nov 30 2026",
+  "display": "$791,439",
+  "value": 791438.85,
+  "asOfDate": "Dec 01 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
-  "dividendYield": 2.35,
-  "dividendYieldText": "2.35%",
+  "dividendYield": 1.42,
+  "dividendYieldText": "1.42%",
   "dividendYieldKind": "trailing distribution yield published by Amplify (Firestore yields; a published 0.00% is an official zero)",
-  "secYield": 2.68,
-  "secYieldText": "2.68%",
+  "secYield": 2.71,
+  "secYieldText": "2.71%",
   "secYieldKind": "30-day SEC yield published by Amplify (Firestore yields)",
-  "unsubsidizedSecYield": 2.68
+  "unsubsidizedSecYield": 2.71
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
+   "asOfDate": "Nov 30 2026",
    "ytd": null,
    "yr1": null,
    "yr3": null,
    "yr5": null,
    "yr10": null,
    "sinceInception": null,
-   "mo1": 10.62,
-   "qtd": 9.29
+   "mo1": 1.03,
+   "qtd": 10.67
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",

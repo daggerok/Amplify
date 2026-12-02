@@ -36,23 +36,23 @@
   "net": 3.5
  },
  "nav": {
-  "display": "$13.20",
-  "value": 13.2022,
-  "asOfDate": "Nov 30 2026"
+  "display": "$13.33",
+  "value": 13.329,
+  "asOfDate": "Dec 01 2026"
  },
  "marketPrice": {
-  "display": "$13.01",
-  "value": 13.01,
-  "asOfDate": "Nov 30 2026"
+  "display": "$13.11",
+  "value": 13.11,
+  "asOfDate": "Dec 01 2026"
  },
  "premiumDiscount": {
-  "display": "-1.46%",
-  "value": -1.4558
+  "display": "-1.64%",
+  "value": -1.643
  },
  "aum": {
-  "display": "$27,065,106",
-  "value": 27065106.37,
-  "asOfDate": "Nov 30 2026",
+  "display": "$27,325,061",
+  "value": 27325061.25,
+  "asOfDate": "Dec 01 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
@@ -66,15 +66,15 @@
  },
  "returns": {
   "monthEnd": {
-   "asOfDate": "Oct 31 2026",
-   "ytd": 41.85,
-   "yr1": 52.23,
-   "yr3": 35.04,
-   "yr5": -16.36,
+   "asOfDate": "Nov 30 2026",
+   "ytd": 51,
+   "yr1": 42.6,
+   "yr3": 12.27,
+   "yr5": -13.24,
    "yr10": null,
-   "sinceInception": -7.82,
-   "mo1": -15.62,
-   "qtd": -16.05
+   "sinceInception": -7.08,
+   "mo1": 6.45,
+   "qtd": -10.4
   },
   "quarterEnd": {
    "asOfDate": "Sep 30 2026",
