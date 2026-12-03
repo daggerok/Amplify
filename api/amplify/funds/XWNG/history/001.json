@@ -2,7 +2,7 @@
  "ticker": "XWNG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 74,
+ "totalRows": 75,
  "headers": [
   "Date",
   "Close",
@@ -450,9 +450,15 @@
   },
   {
    "Date": "Dec 02 2026",
+   "Close": "19.040001",
+   "Adj Close": "19.04",
+   "Volume": "200"
+  },
+  {
+   "Date": "Dec 03 2026",
    "Close": "19.0357",
    "Adj Close": "19.04",
-   "Volume": "247"
+   "Volume": "8"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "BNAV",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 89,
+ "totalRows": 90,
  "headers": [
   "Date",
   "Close",
@@ -540,9 +540,15 @@
   },
   {
    "Date": "Dec 02 2026",
-   "Close": "25.4659",
+   "Close": "25.469999",
    "Adj Close": "25.47",
-   "Volume": "266"
+   "Volume": "300"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "23.91",
+   "Adj Close": "23.91",
+   "Volume": "2307"
   }
  ]
 }

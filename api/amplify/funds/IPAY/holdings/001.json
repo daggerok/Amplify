@@ -2,7 +2,7 @@
  "ticker": "IPAY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 43,
+ "totalRows": 42,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "Visa Inc",
    "Ticker": "V",
    "Identifier": "92826C839",
-   "Weight": "7.35",
-   "Market Value": "9306418.03",
+   "Weight": "7.44",
+   "Market Value": "9484675.89",
    "Shares Held": "21899",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "Mastercard Inc",
    "Ticker": "MA",
    "Identifier": "57636Q104",
-   "Weight": "7.31",
-   "Market Value": "9260541.42",
+   "Weight": "7.38",
+   "Market Value": "9411332.19",
    "Shares Held": "14001",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "PayPal Holdings Inc",
    "Ticker": "PYPL",
    "Identifier": "70450Y103",
-   "Weight": "6.21",
-   "Market Value": "7868007",
+   "Weight": "6.1",
+   "Market Value": "7782255.75",
    "Shares Held": "131925",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "American Express Co",
    "Ticker": "AXP",
    "Identifier": "025816109",
-   "Weight": "6.01",
-   "Market Value": "7604537.29",
+   "Weight": "6.07",
+   "Market Value": "7747676.97",
    "Shares Held": "24179",
    "SEDOL": ""
   },
@@ -53,35 +53,35 @@
    "Name": "Capital One Financial Corp",
    "Ticker": "COF",
    "Identifier": "14040H105",
-   "Weight": "5.37",
-   "Market Value": "6803813.42",
+   "Weight": "5.34",
+   "Market Value": "6816486.24",
    "Shares Held": "37273",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Fiserv Inc",
-   "Ticker": "FISV",
-   "Identifier": "337738108",
-   "Weight": "5.26",
-   "Market Value": "6663642.37",
-   "Shares Held": "115829",
    "SEDOL": ""
   },
   {
    "Name": "Corpay Inc",
    "Ticker": "CPAY",
    "Identifier": "219948106",
-   "Weight": "5.18",
-   "Market Value": "6561821.52",
+   "Weight": "5.3",
+   "Market Value": "6765380.61",
    "Shares Held": "14613",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Fiserv Inc",
+   "Ticker": "FISV",
+   "Identifier": "337738108",
+   "Weight": "5.19",
+   "Market Value": "6625418.8",
+   "Shares Held": "115829",
    "SEDOL": ""
   },
   {
    "Name": "Global Payments Inc",
    "Ticker": "GPN",
    "Identifier": "37940X102",
-   "Weight": "4.81",
-   "Market Value": "6093666.56",
+   "Weight": "4.87",
+   "Market Value": "6211591.68",
    "Shares Held": "65152",
    "SEDOL": ""
   },
@@ -89,8 +89,8 @@
    "Name": "Block Inc",
    "Ticker": "XYZ",
    "Identifier": "852234103",
-   "Weight": "4.66",
-   "Market Value": "5894155.81",
+   "Weight": "4.64",
+   "Market Value": "5916395.11",
    "Shares Held": "74131",
    "SEDOL": ""
   },
@@ -98,8 +98,8 @@
    "Name": "Toast Inc",
    "Ticker": "TOST",
    "Identifier": "888787108",
-   "Weight": "4.63",
-   "Market Value": "5859149.25",
+   "Weight": "4.57",
+   "Market Value": "5830892.36",
    "Shares Held": "166217",
    "SEDOL": ""
   },
@@ -107,8 +107,8 @@
    "Name": "Wise Group PLC",
    "Ticker": "WISE LN",
    "Identifier": "BQKY081",
-   "Weight": "4.35",
-   "Market Value": "5509015.86",
+   "Weight": "4.41",
+   "Market Value": "5623193.15",
    "Shares Held": "472117",
    "SEDOL": ""
   },
@@ -116,8 +116,8 @@
    "Name": "Affirm Holdings Inc",
    "Ticker": "AFRM",
    "Identifier": "00827B106",
-   "Weight": "4.09",
-   "Market Value": "5181194.98",
+   "Weight": "4.14",
+   "Market Value": "5281608.8",
    "Shares Held": "79066",
    "SEDOL": ""
   },
@@ -125,8 +125,8 @@
    "Name": "Adyen NV",
    "Ticker": "ADYEN NA",
    "Identifier": "BZ1HM42",
-   "Weight": "3.56",
-   "Market Value": "4512957.57",
+   "Weight": "3.58",
+   "Market Value": "4564551.83",
    "Shares Held": "4865",
    "SEDOL": ""
   },
@@ -134,8 +134,8 @@
    "Name": "WEX Inc",
    "Ticker": "WEX",
    "Identifier": "96208T104",
-   "Weight": "3.19",
-   "Market Value": "4034355.5",
+   "Weight": "3.36",
+   "Market Value": "4285580.74",
    "Shares Held": "22351",
    "SEDOL": ""
   },
@@ -144,7 +144,7 @@
    "Ticker": "FIS",
    "Identifier": "31620M106",
    "Weight": "3.11",
-   "Market Value": "3935184.3",
+   "Market Value": "3964650.3",
    "Shares Held": "147330",
    "SEDOL": ""
   },
@@ -152,8 +152,8 @@
    "Name": "Coinbase Global Inc",
    "Ticker": "COIN",
    "Identifier": "19260Q107",
-   "Weight": "2.83",
-   "Market Value": "3578771.04",
+   "Weight": "2.77",
+   "Market Value": "3530113.6",
    "Shares Held": "32656",
    "SEDOL": ""
   },
@@ -161,7 +161,7 @@
    "Name": "Remitly Global Inc",
    "Ticker": "RELY",
    "Identifier": "75960P104",
-   "Weight": "2.25",
+   "Weight": "2.23",
    "Market Value": "2847526.68",
    "Shares Held": "122002",
    "SEDOL": ""
@@ -170,8 +170,8 @@
    "Name": "ACI Worldwide Inc",
    "Ticker": "ACIW",
    "Identifier": "004498101",
-   "Weight": "2.13",
-   "Market Value": "2699121.9",
+   "Weight": "2.04",
+   "Market Value": "2603344.8",
    "Shares Held": "56010",
    "SEDOL": ""
   },
@@ -179,8 +179,8 @@
    "Name": "Nexi SpA",
    "Ticker": "NEXI IM",
    "Identifier": "BJ1F880",
-   "Weight": "1.92",
-   "Market Value": "2424967.18",
+   "Weight": "1.91",
+   "Market Value": "2440338.19",
    "Shares Held": "490833",
    "SEDOL": ""
   },
@@ -189,7 +189,7 @@
    "Ticker": "QTWO",
    "Identifier": "74736L109",
    "Weight": "1.87",
-   "Market Value": "2371284.72",
+   "Market Value": "2384081.91",
    "Shares Held": "34587",
    "SEDOL": ""
   },
@@ -197,35 +197,35 @@
    "Name": "Flywire Corp",
    "Ticker": "FLYW",
    "Identifier": "302492103",
-   "Weight": "1.52",
+   "Weight": "1.51",
    "Market Value": "1922915.26",
    "Shares Held": "81514",
-   "SEDOL": ""
-  },
-  {
-   "Name": "GMO Payment Gateway Inc",
-   "Ticker": "3769 JP",
-   "Identifier": "B06CMQ9",
-   "Weight": "1.3",
-   "Market Value": "1647968.07",
-   "Shares Held": "32946",
    "SEDOL": ""
   },
   {
    "Name": "Shift4 Payments Inc",
    "Ticker": "FOUR",
    "Identifier": "82452J109",
-   "Weight": "1.29",
-   "Market Value": "1630756.83",
+   "Weight": "1.28",
+   "Market Value": "1635195.27",
    "Shares Held": "36987",
+   "SEDOL": ""
+  },
+  {
+   "Name": "GMO Payment Gateway Inc",
+   "Ticker": "3769 JP",
+   "Identifier": "B06CMQ9",
+   "Weight": "1.27",
+   "Market Value": "1614471.79",
+   "Shares Held": "32946",
    "SEDOL": ""
   },
   {
    "Name": "Euronet Worldwide Inc",
    "Ticker": "EEFT",
    "Identifier": "298736109",
-   "Weight": "1.19",
-   "Market Value": "1501006.64",
+   "Weight": "1.2",
+   "Market Value": "1526554.76",
    "Shares Held": "21836",
    "SEDOL": ""
   },
@@ -233,8 +233,8 @@
    "Name": "Western Union Co/The",
    "Ticker": "WU",
    "Identifier": "959802109",
-   "Weight": "0.95",
-   "Market Value": "1201163.56",
+   "Weight": "0.94",
+   "Market Value": "1203073.2",
    "Shares Held": "190964",
    "SEDOL": ""
   },
@@ -242,35 +242,35 @@
    "Name": "StoneCo Ltd",
    "Ticker": "STNE",
    "Identifier": "G85158106",
-   "Weight": "0.78",
-   "Market Value": "984399.29",
+   "Weight": "0.74",
+   "Market Value": "947894.99",
    "Shares Held": "121681",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Zip Co Ltd",
-   "Ticker": "ZIPDC AU",
-   "Identifier": "BPP1Y77",
-   "Weight": "0.77",
-   "Market Value": "970746.73",
-   "Shares Held": "159754",
    "SEDOL": ""
   },
   {
    "Name": "Pagseguro Digital Ltd",
    "Ticker": "PAGS",
    "Identifier": "G68707101",
-   "Weight": "0.72",
-   "Market Value": "910768.32",
+   "Weight": "0.69",
+   "Market Value": "875982.03",
    "Shares Held": "105413",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Zip Co Ltd",
+   "Ticker": "ZIP AU",
+   "Identifier": "BPP1Y77",
+   "Weight": "0.69",
+   "Market Value": "884815.4",
+   "Shares Held": "159754.8",
    "SEDOL": ""
   },
   {
    "Name": "EVERTEC Inc",
    "Ticker": "EVTC",
    "Identifier": "30040P103",
-   "Weight": "0.65",
-   "Market Value": "828587.34",
+   "Weight": "0.66",
+   "Market Value": "844875.36",
    "Shares Held": "26271",
    "SEDOL": ""
   },
@@ -278,8 +278,8 @@
    "Name": "Marqeta Inc",
    "Ticker": "MQ",
    "Identifier": "57142B203",
-   "Weight": "0.64",
-   "Market Value": "815857.09",
+   "Weight": "0.65",
+   "Market Value": "834074.78",
    "Shares Held": "49237",
    "SEDOL": ""
   },
@@ -287,8 +287,8 @@
    "Name": "Dlocal Ltd/Uruguay",
    "Ticker": "DLO",
    "Identifier": "G29018101",
-   "Weight": "0.62",
-   "Market Value": "788331.33",
+   "Weight": "0.61",
+   "Market Value": "771920.91",
    "Shares Held": "63117",
    "SEDOL": ""
   },
@@ -296,8 +296,8 @@
    "Name": "Etoro Group Ltd",
    "Ticker": "ETOR",
    "Identifier": "G32089107",
-   "Weight": "0.58",
-   "Market Value": "736428.03",
+   "Weight": "0.57",
+   "Market Value": "731485.56",
    "Shares Held": "38019",
    "SEDOL": ""
   },
@@ -306,7 +306,7 @@
    "Ticker": "VYX",
    "Identifier": "62886E108",
    "Weight": "0.55",
-   "Market Value": "702582.32",
+   "Market Value": "698505.44",
    "Shares Held": "67948",
    "SEDOL": ""
   },
@@ -314,8 +314,8 @@
    "Name": "Ibotta Inc",
    "Ticker": "IBTA",
    "Identifier": "451051106",
-   "Weight": "0.49",
-   "Market Value": "626424.06",
+   "Weight": "0.5",
+   "Market Value": "634499.31",
    "Shares Held": "10767",
    "SEDOL": ""
   },
@@ -324,25 +324,16 @@
    "Ticker": "377300 KS",
    "Identifier": "BP8ZCS3",
    "Weight": "0.42",
-   "Market Value": "529854.44",
+   "Market Value": "538777.47",
    "Shares Held": "20472",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0.39",
-   "Market Value": "491872.39",
-   "Shares Held": "491872.39",
    "SEDOL": ""
   },
   {
    "Name": "Boku Inc",
    "Ticker": "BOKU LN",
    "Identifier": "BF0GJW7",
-   "Weight": "0.31",
-   "Market Value": "389974.6",
+   "Weight": "0.3",
+   "Market Value": "388170.5",
    "Shares Held": "261409",
    "SEDOL": ""
   },
@@ -350,8 +341,8 @@
    "Name": "PayPoint PLC",
    "Ticker": "PAY LN",
    "Identifier": "BVMTNR9",
-   "Weight": "0.28",
-   "Market Value": "354626.72",
+   "Weight": "0.27",
+   "Market Value": "348352.39",
    "Shares Held": "47460",
    "SEDOL": ""
   },
@@ -360,8 +351,17 @@
    "Ticker": "327 HK",
    "Identifier": "B3LX5R0",
    "Weight": "0.26",
-   "Market Value": "334200.08",
+   "Market Value": "335277.57",
    "Shares Held": "816000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "0.25",
+   "Market Value": "322869.49",
+   "Shares Held": "322869.49",
    "SEDOL": ""
   },
   {
@@ -369,17 +369,17 @@
    "Ticker": "WLN FP",
    "Identifier": "BQS7SF5",
    "Weight": "0.24",
-   "Market Value": "308016.34",
+   "Market Value": "307649.15",
    "Shares Held": "28329",
    "SEDOL": ""
   },
   {
-   "Name": "EURO",
+   "Name": "Cash & Other",
    "Ticker": "-",
-   "Identifier": "CASHEUR",
-   "Weight": "0.02",
-   "Market Value": "28851.64",
-   "Shares Held": "26530.24",
+   "Identifier": "Cash&Other",
+   "Weight": "0.04",
+   "Market Value": "51753.22",
+   "Shares Held": "51753.22",
    "SEDOL": ""
   },
   {
@@ -389,15 +389,6 @@
    "Weight": "0",
    "Market Value": "0",
    "Shares Held": "235051",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "-0.09",
-   "Market Value": "-112874.27",
-   "Shares Held": "-112874.27",
    "SEDOL": ""
   }
  ]

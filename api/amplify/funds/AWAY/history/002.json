@@ -2,7 +2,7 @@
  "ticker": "AWAY",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1710,
+ "totalRows": 1711,
  "headers": [
   "Date",
   "Close",
@@ -4266,9 +4266,15 @@
   },
   {
    "Date": "Dec 02 2026",
-   "Close": "16.590099",
+   "Close": "16.59",
    "Adj Close": "16.59",
-   "Volume": "2642"
+   "Volume": "2600"
+  },
+  {
+   "Date": "Dec 03 2026",
+   "Close": "16.400101",
+   "Adj Close": "16.4",
+   "Volume": "762"
   }
  ]
 }

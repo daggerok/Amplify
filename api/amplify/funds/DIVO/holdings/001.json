@@ -2,7 +2,7 @@
  "ticker": "DIVO",
  "page": 1,
  "pageSize": 250,
- "totalRows": 41,
+ "totalRows": 42,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "Amgen Inc",
    "Ticker": "AMGN",
    "Identifier": "031162100",
-   "Weight": "5.93",
-   "Market Value": "462346336.6",
+   "Weight": "6.1",
+   "Market Value": "477971568",
    "Shares Held": "990820",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "Visa Inc",
    "Ticker": "V",
    "Identifier": "92826C839",
-   "Weight": "5.75",
-   "Market Value": "448353974.25",
+   "Weight": "5.83",
+   "Market Value": "456941877.75",
    "Shares Held": "1055025",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "Microsoft Corp",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "5.51",
-   "Market Value": "429357972.02",
+   "Weight": "5.49",
+   "Market Value": "430333251.98",
    "Shares Held": "903037",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "Apple Inc",
    "Ticker": "AAPL",
    "Identifier": "037833100",
-   "Weight": "5.34",
-   "Market Value": "416023185.9",
+   "Weight": "5.3",
+   "Market Value": "415738879.5",
    "Shares Held": "1184610",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "Caterpillar Inc",
    "Ticker": "CAT",
    "Identifier": "149123101",
-   "Weight": "5.27",
-   "Market Value": "410886504.06",
+   "Weight": "5.21",
+   "Market Value": "408205340.96",
    "Shares Held": "696406",
    "SEDOL": ""
   },
@@ -62,17 +62,17 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "5.11",
-   "Market Value": "398315121.59",
-   "Shares Held": "398315121.59",
+   "Weight": "5.05",
+   "Market Value": "395600704.71",
+   "Shares Held": "395600704.71",
    "SEDOL": ""
   },
   {
    "Name": "Goldman Sachs Group Inc/The",
    "Ticker": "GS",
    "Identifier": "38141G104",
-   "Weight": "4.92",
-   "Market Value": "383080421.52",
+   "Weight": "4.9",
+   "Market Value": "384410278.2",
    "Shares Held": "453876",
    "SEDOL": ""
   },
@@ -80,8 +80,8 @@
    "Name": "JPMORGAN CHASE & CO.",
    "Ticker": "JPM",
    "Identifier": "46625H100",
-   "Weight": "4.9",
-   "Market Value": "381831722.23",
+   "Weight": "4.88",
+   "Market Value": "382998034.3",
    "Shares Held": "1178093",
    "SEDOL": ""
   },
@@ -89,35 +89,35 @@
    "Name": "Amplify Samsung SOFR ETF",
    "Ticker": "SOFR",
    "Identifier": "032108672",
-   "Weight": "4.29",
-   "Market Value": "334569900.6",
+   "Weight": "4.27",
+   "Market Value": "334670251.5",
    "Shares Held": "3345030",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Chevron Corp",
-   "Ticker": "CVX",
-   "Identifier": "166764100",
-   "Weight": "4.22",
-   "Market Value": "329007035.03",
-   "Shares Held": "1540223",
    "SEDOL": ""
   },
   {
    "Name": "American Express Co",
    "Ticker": "AXP",
    "Identifier": "025816109",
-   "Weight": "4.19",
-   "Market Value": "326316390.89",
+   "Weight": "4.24",
+   "Market Value": "332458621.77",
    "Shares Held": "1037539",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Chevron Corp",
+   "Ticker": "CVX",
+   "Identifier": "166764100",
+   "Weight": "4.24",
+   "Market Value": "332179894.41",
+   "Shares Held": "1540223",
    "SEDOL": ""
   },
   {
    "Name": "Alphabet Inc",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "4.18",
-   "Market Value": "325717054.65",
+   "Weight": "4.04",
+   "Market Value": "316655936.82",
    "Shares Held": "1085814",
    "SEDOL": ""
   },
@@ -125,8 +125,8 @@
    "Name": "CME Group Inc",
    "Ticker": "CME",
    "Identifier": "12572Q105",
-   "Weight": "3.75",
-   "Market Value": "291993760.07",
+   "Weight": "3.78",
+   "Market Value": "296389739.27",
    "Shares Held": "915829",
    "SEDOL": ""
   },
@@ -134,8 +134,8 @@
    "Name": "Merck & Co Inc",
    "Ticker": "MRK",
    "Identifier": "58933Y105",
-   "Weight": "3.48",
-   "Market Value": "271391740",
+   "Weight": "3.5",
+   "Market Value": "274507648",
    "Shares Held": "1923400",
    "SEDOL": ""
   },
@@ -143,8 +143,8 @@
    "Name": "RTX Corp",
    "Ticker": "RTX",
    "Identifier": "75513E101",
-   "Weight": "3.41",
-   "Market Value": "265859059.21",
+   "Weight": "3.45",
+   "Market Value": "270573107.76",
    "Shares Held": "1327901",
    "SEDOL": ""
   },
@@ -153,7 +153,7 @@
    "Ticker": "FDX",
    "Identifier": "31428X106",
    "Weight": "3.39",
-   "Market Value": "264221670",
+   "Market Value": "265442415.08",
    "Shares Held": "819292",
    "SEDOL": ""
   },
@@ -162,7 +162,7 @@
    "Ticker": "DUK",
    "Identifier": "26441C204",
    "Weight": "2.32",
-   "Market Value": "180657834.72",
+   "Market Value": "181862774.28",
    "Shares Held": "1384988",
    "SEDOL": ""
   },
@@ -170,8 +170,8 @@
    "Name": "UnitedHealth Group Inc",
    "Ticker": "UNH",
    "Identifier": "91324P102",
-   "Weight": "2.09",
-   "Market Value": "162802863",
+   "Weight": "2.13",
+   "Market Value": "166819533.75",
    "Shares Held": "464355",
    "SEDOL": ""
   },
@@ -179,8 +179,8 @@
    "Name": "Walmart Inc",
    "Ticker": "WMT",
    "Identifier": "931142103",
-   "Weight": "1.95",
-   "Market Value": "152182995.3",
+   "Weight": "1.93",
+   "Market Value": "151334546.72",
    "Shares Held": "1194998",
    "SEDOL": ""
   },
@@ -189,34 +189,34 @@
    "Ticker": "DIA",
    "Identifier": "78467X109",
    "Weight": "1.91",
-   "Market Value": "149017893.84",
+   "Market Value": "150027619.14",
    "Shares Held": "292674",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Marathon Petroleum Corp",
-   "Ticker": "MPC",
-   "Identifier": "56585A102",
-   "Weight": "1.85",
-   "Market Value": "144020120.4",
-   "Shares Held": "379140",
    "SEDOL": ""
   },
   {
    "Name": "Agnico Eagle Mines Ltd",
    "Ticker": "AEM",
    "Identifier": "008474108",
-   "Weight": "1.81",
-   "Market Value": "141297511.53",
+   "Weight": "1.85",
+   "Market Value": "145279600.47",
    "Shares Held": "833073",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Marathon Petroleum Corp",
+   "Ticker": "MPC",
+   "Identifier": "56585A102",
+   "Weight": "1.83",
+   "Market Value": "143595483.6",
+   "Shares Held": "379140",
    "SEDOL": ""
   },
   {
    "Name": "Archer-Daniels-Midland Co",
    "Ticker": "ADM",
    "Identifier": "039483102",
-   "Weight": "1.71",
-   "Market Value": "133104336.3",
+   "Weight": "1.68",
+   "Market Value": "132025536.05",
    "Shares Held": "1961455",
    "SEDOL": ""
   },
@@ -224,8 +224,8 @@
    "Name": "Home Depot Inc/The",
    "Ticker": "HD",
    "Identifier": "437076102",
-   "Weight": "1.57",
-   "Market Value": "122617786.4",
+   "Weight": "1.56",
+   "Market Value": "122176020",
    "Shares Held": "345130",
    "SEDOL": ""
   },
@@ -233,8 +233,8 @@
    "Name": "McDonald's Corp",
    "Ticker": "MCD",
    "Identifier": "580135101",
-   "Weight": "1.52",
-   "Market Value": "118288996.68",
+   "Weight": "1.55",
+   "Market Value": "121239476.4",
    "Shares Held": "435174",
    "SEDOL": ""
   },
@@ -242,8 +242,8 @@
    "Name": "Freeport-McMoRan Inc",
    "Ticker": "FCX",
    "Identifier": "35671D857",
-   "Weight": "1.45",
-   "Market Value": "113128912.5",
+   "Weight": "1.46",
+   "Market Value": "114574856.25",
    "Shares Held": "2158125",
    "SEDOL": ""
   },
@@ -252,7 +252,7 @@
    "Ticker": "ABBV",
    "Identifier": "00287Y109",
    "Weight": "1.24",
-   "Market Value": "96697221.53",
+   "Market Value": "97162324.2",
    "Shares Held": "339491",
    "SEDOL": ""
   },
@@ -261,7 +261,7 @@
    "Ticker": "KO",
    "Identifier": "191216100",
    "Weight": "1.19",
-   "Market Value": "92538346.8",
+   "Market Value": "93129142.8",
    "Shares Held": "984660",
    "SEDOL": ""
   },
@@ -270,26 +270,8 @@
    "Ticker": "BKNG",
    "Identifier": "09857L108",
    "Weight": "1.02",
-   "Market Value": "79264744.44",
+   "Market Value": "79590677.2",
    "Shares Held": "525698",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NVIDIA Corp",
-   "Ticker": "NVDA",
-   "Identifier": "67066G104",
-   "Weight": "1.02",
-   "Market Value": "79609489.74",
-   "Shares Held": "508947",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Salesforce Inc",
-   "Ticker": "CRM",
-   "Identifier": "79466L302",
-   "Weight": "1",
-   "Market Value": "77659468.02",
-   "Shares Held": "399298",
    "SEDOL": ""
   },
   {
@@ -297,8 +279,26 @@
    "Ticker": "CF",
    "Identifier": "125269100",
    "Weight": "0.98",
-   "Market Value": "76543325.1",
+   "Market Value": "77121610.08",
    "Shares Held": "635478",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NVIDIA Corp",
+   "Ticker": "NVDA",
+   "Identifier": "67066G104",
+   "Weight": "0.98",
+   "Market Value": "77217438.84",
+   "Shares Held": "508947",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Salesforce Inc",
+   "Ticker": "CRM",
+   "Identifier": "79466L302",
+   "Weight": "0.98",
+   "Market Value": "76812956.26",
+   "Shares Held": "399298",
    "SEDOL": ""
   },
   {
@@ -306,7 +306,7 @@
    "Ticker": "NKE",
    "Identifier": "654106103",
    "Weight": "0.95",
-   "Market Value": "74125309.44",
+   "Market Value": "74334939.84",
    "Shares Held": "2096304",
    "SEDOL": ""
   },
@@ -314,8 +314,8 @@
    "Name": "Verizon Communications Inc",
    "Ticker": "VZ",
    "Identifier": "92343V104",
-   "Weight": "0.62",
-   "Market Value": "48548682",
+   "Weight": "0.63",
+   "Market Value": "49606794.3",
    "Shares Held": "1037365",
    "SEDOL": ""
   },
@@ -323,9 +323,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.16",
-   "Market Value": "12513522.4",
-   "Shares Held": "12513522.4",
+   "Weight": "0.27",
+   "Market Value": "21353628.1",
+   "Shares Held": "21353628.1",
    "SEDOL": ""
   },
   {
@@ -333,7 +333,7 @@
    "Ticker": "CME 261218C00320000",
    "Identifier": "CME 261218C00320000",
    "Weight": "0",
-   "Market Value": "-51500",
+   "Market Value": "-73000",
    "Shares Held": "-100",
    "SEDOL": ""
   },
@@ -342,7 +342,7 @@
    "Ticker": "DUK 261218C00135000",
    "Identifier": "DUK 261218C00135000",
    "Weight": "0",
-   "Market Value": "-385000",
+   "Market Value": "-367500",
    "Shares Held": "-7000",
    "SEDOL": ""
   },
@@ -351,16 +351,7 @@
    "Ticker": "AAPL 261218C00350000",
    "Identifier": "AAPL 261218C00350000",
    "Weight": "-0.01",
-   "Market Value": "-636000",
-   "Shares Held": "-800",
-   "SEDOL": ""
-  },
-  {
-   "Name": "AMGN US 12/18/26 C475",
-   "Ticker": "AMGN 261218C00475000",
-   "Identifier": "AMGN 261218C00475000",
-   "Weight": "-0.01",
-   "Market Value": "-680000",
+   "Market Value": "-610000",
    "Shares Held": "-800",
    "SEDOL": ""
   },
@@ -369,7 +360,7 @@
    "Ticker": "DUK 261218C00130000",
    "Identifier": "DUK 261218C00130000",
    "Weight": "-0.01",
-   "Market Value": "-455000",
+   "Market Value": "-550000",
    "Shares Held": "-2000",
    "SEDOL": ""
   },
@@ -378,8 +369,26 @@
    "Ticker": "V 261218C00425000",
    "Identifier": "V 261218C00425000",
    "Weight": "-0.01",
-   "Market Value": "-694000",
+   "Market Value": "-1066000",
    "Shares Held": "-800",
+   "SEDOL": ""
+  },
+  {
+   "Name": "AMGN US 12/18/26 C475",
+   "Ticker": "AMGN 261218C00475000",
+   "Identifier": "AMGN 261218C00475000",
+   "Weight": "-0.02",
+   "Market Value": "-1384000",
+   "Shares Held": "-800",
+   "SEDOL": ""
+  },
+  {
+   "Name": "MARATHON CLL OPT 12/26 360",
+   "Ticker": "MPC 261218C00360000",
+   "Identifier": "MPC 261218C00360000",
+   "Weight": "-0.06",
+   "Market Value": "-5090000",
+   "Shares Held": "-2000",
    "SEDOL": ""
   }
  ]

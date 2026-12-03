@@ -2,7 +2,7 @@
  "ticker": "ROBX",
  "page": 1,
  "pageSize": 250,
- "totalRows": 28,
+ "totalRows": 27,
  "headers": [
   "Name",
   "Ticker",
@@ -14,47 +14,47 @@
  ],
  "rows": [
   {
-   "Name": "AutoStore Holdings Ltd",
-   "Ticker": "AUTO NO",
-   "Identifier": "BN49G27",
-   "Weight": "13.96",
-   "Market Value": "272212.1",
-   "Shares Held": "162000",
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "20.77",
+   "Market Value": "407644.68",
+   "Shares Held": "407644.68",
    "SEDOL": ""
   },
   {
-   "Name": "Hiwin Technologies Corp",
-   "Ticker": "2049 TT",
-   "Identifier": "B1YMYT5",
-   "Weight": "10.35",
-   "Market Value": "201773.2",
-   "Shares Held": "21700",
+   "Name": "AutoStore Holdings Ltd",
+   "Ticker": "AUTO NO",
+   "Identifier": "BN49G27",
+   "Weight": "13.83",
+   "Market Value": "271371.98",
+   "Shares Held": "162000",
    "SEDOL": ""
   },
   {
    "Name": "Ralliant Corp",
    "Ticker": "RAL",
    "Identifier": "750940108",
-   "Weight": "9.81",
-   "Market Value": "191254",
+   "Weight": "10.03",
+   "Market Value": "196813.4",
    "Shares Held": "2660",
    "SEDOL": ""
   },
   {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "9.7",
-   "Market Value": "189200.55",
-   "Shares Held": "189200.55",
+   "Name": "Hiwin Technologies Corp",
+   "Ticker": "2049 TT",
+   "Identifier": "B1YMYT5",
+   "Weight": "9.96",
+   "Market Value": "195415.61",
+   "Shares Held": "21700",
    "SEDOL": ""
   },
   {
    "Name": "LEADER HARMONIOUS DRIVE SYSTEMS CO., LTD.-SWAP-GOLD-L",
    "Ticker": "BMGJQ17-TRS-09/19/27-L-GS",
    "Identifier": "BMGJQ17-TRS-09/19/27-L-GS",
-   "Weight": "7.62",
-   "Market Value": "148499.64",
+   "Weight": "7.69",
+   "Market Value": "150988.57",
    "Shares Held": "3400",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "Panasonic Holdings Corp",
    "Ticker": "6752 JP",
    "Identifier": "6572707",
-   "Weight": "6.23",
-   "Market Value": "121405.51",
+   "Weight": "6.36",
+   "Market Value": "124840.86",
    "Shares Held": "6340",
    "SEDOL": ""
   },
@@ -71,8 +71,8 @@
    "Name": "Fuji Corp/Aichi",
    "Ticker": "6134 JP",
    "Identifier": "6356592",
-   "Weight": "5.83",
-   "Market Value": "113626.71",
+   "Weight": "5.81",
+   "Market Value": "113979.86",
    "Shares Held": "3570",
    "SEDOL": ""
   },
@@ -80,8 +80,8 @@
    "Name": "Leader Harmonious Drive Systems Co Ltd",
    "Ticker": "688017 C1",
    "Identifier": "BMGJQ17",
-   "Weight": "4.7",
-   "Market Value": "91720.37",
+   "Weight": "4.75",
+   "Market Value": "93257.65",
    "Shares Held": "2100",
    "SEDOL": ""
   },
@@ -89,8 +89,8 @@
    "Name": "Yamaha Motor Co Ltd",
    "Ticker": "7272 JP",
    "Identifier": "6985264",
-   "Weight": "4.57",
-   "Market Value": "89010.14",
+   "Weight": "4.58",
+   "Market Value": "89925.69",
    "Shares Held": "7884",
    "SEDOL": ""
   },
@@ -99,7 +99,7 @@
    "Ticker": "6324 JP",
    "Identifier": "6108179",
    "Weight": "4.43",
-   "Market Value": "86447.43",
+   "Market Value": "86925.86",
    "Shares Held": "3120",
    "SEDOL": ""
   },
@@ -108,8 +108,17 @@
    "Ticker": "6258 JP",
    "Identifier": "B1GZ9S6",
    "Weight": "4.41",
-   "Market Value": "86066.81",
+   "Market Value": "86487.92",
    "Shares Held": "4171",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Seiko Epson Corp",
+   "Ticker": "6724 JP",
+   "Identifier": "6616508",
+   "Weight": "4.27",
+   "Market Value": "83772.35",
+   "Shares Held": "4684",
    "SEDOL": ""
   },
   {
@@ -117,25 +126,16 @@
    "Ticker": "6108179-TRS-11/30/27-L-NBC",
    "Identifier": "6108179-TRS-11/30/27-L-NBC",
    "Weight": "4.26",
-   "Market Value": "83122.53",
+   "Market Value": "83582.55",
    "Shares Held": "3000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Seiko Epson Corp",
-   "Ticker": "6724 JP",
-   "Identifier": "6616508",
-   "Weight": "4.25",
-   "Market Value": "82824.08",
-   "Shares Held": "4684",
    "SEDOL": ""
   },
   {
    "Name": "YAMAHA MOTOR CO., LTD.-SWAP-NBCB-L",
    "Ticker": "6985264-TRS-11/30/27-L-NBC",
    "Identifier": "6985264-TRS-11/30/27-L-NBC",
-   "Weight": "4",
-   "Market Value": "77900.8",
+   "Weight": "4.01",
+   "Market Value": "78702.09",
    "Shares Held": "6900",
    "SEDOL": ""
   },
@@ -143,8 +143,8 @@
    "Name": "LEADER HARMONIOUS DRIVE SYSTEMS CO., LTD.-SWAP-MREX-L",
    "Ticker": "BMGJQ17-TRS-09/19/27-L-MX",
    "Identifier": "BMGJQ17-TRS-09/19/27-L-MX",
-   "Weight": "2.91",
-   "Market Value": "56779.27",
+   "Weight": "2.94",
+   "Market Value": "57730.92",
    "Shares Held": "1300",
    "SEDOL": ""
   },
@@ -152,8 +152,8 @@
    "Name": "SEIKO EPSON CORPORATION-SWAP-NBCB-L",
    "Ticker": "6616508-TRS-11/30/27-L-NBC",
    "Identifier": "6616508-TRS-11/30/27-L-NBC",
-   "Weight": "2.72",
-   "Market Value": "53047.02",
+   "Weight": "2.73",
+   "Market Value": "53654.37",
    "Shares Held": "3000",
    "SEDOL": ""
   },
@@ -162,7 +162,7 @@
    "Ticker": "B1GZ9S6-TRS-11/30/27-L-NBC",
    "Identifier": "B1GZ9S6-TRS-11/30/27-L-NBC",
    "Weight": "2.43",
-   "Market Value": "47459.52",
+   "Market Value": "47691.73",
    "Shares Held": "2300",
    "SEDOL": ""
   },
@@ -171,7 +171,7 @@
    "Ticker": "6616508-TRS-11/30/27-L-GS",
    "Identifier": "6616508-TRS-11/30/27-L-GS",
    "Weight": "1",
-   "Market Value": "19450.57",
+   "Market Value": "19673.27",
    "Shares Held": "1100",
    "SEDOL": ""
   },
@@ -180,7 +180,7 @@
    "Ticker": "6985264-TRS-12/31/27-L-GS",
    "Identifier": "6985264-TRS-12/31/27-L-GS",
    "Weight": "0.87",
-   "Market Value": "16934.96",
+   "Market Value": "17109.15",
    "Shares Held": "1500",
    "SEDOL": ""
   },
@@ -189,7 +189,7 @@
    "Ticker": "6108179-TRS-12/31/27-L-GS",
    "Identifier": "6108179-TRS-12/31/27-L-GS",
    "Weight": "0.85",
-   "Market Value": "16624.51",
+   "Market Value": "16716.51",
    "Shares Held": "600",
    "SEDOL": ""
   },
@@ -198,7 +198,7 @@
    "Ticker": "B1GZ9S6-TRS-11/30/27-L-GS",
    "Identifier": "B1GZ9S6-TRS-11/30/27-L-GS",
    "Weight": "0.85",
-   "Market Value": "16507.66",
+   "Market Value": "16588.43",
    "Shares Held": "800",
    "SEDOL": ""
   },
@@ -207,7 +207,7 @@
    "Ticker": "6985264-TRS-11/30/27-L-MX",
    "Identifier": "6985264-TRS-11/30/27-L-MX",
    "Weight": "0.81",
-   "Market Value": "15805.96",
+   "Market Value": "15968.54",
    "Shares Held": "1400",
    "SEDOL": ""
   },
@@ -216,7 +216,7 @@
    "Ticker": "6108179-TRS-11/30/27-L-MX",
    "Identifier": "6108179-TRS-11/30/27-L-MX",
    "Weight": "0.57",
-   "Market Value": "11083",
+   "Market Value": "11144.34",
    "Shares Held": "400",
    "SEDOL": ""
   },
@@ -224,8 +224,8 @@
    "Name": "SEIKO EPSON CORPORATION-SWAP-MREX-L",
    "Ticker": "6616508-TRS-11/30/27-L-MX",
    "Identifier": "6616508-TRS-11/30/27-L-MX",
-   "Weight": "0.45",
-   "Market Value": "8841.17",
+   "Weight": "0.46",
+   "Market Value": "8942.39",
    "Shares Held": "500",
    "SEDOL": ""
   },
@@ -234,7 +234,7 @@
    "Ticker": "B1GZ9S6-TRS-11/30/27-L-MX",
    "Identifier": "B1GZ9S6-TRS-11/30/27-L-MX",
    "Weight": "0.42",
-   "Market Value": "8253.83",
+   "Market Value": "8294.21",
    "Shares Held": "400",
    "SEDOL": ""
   },
@@ -243,26 +243,17 @@
    "Ticker": "-",
    "Identifier": "CASHJPY",
    "Weight": "0.03",
-   "Market Value": "592.6",
+   "Market Value": "592.82",
    "Shares Held": "95347",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CHINESE YUAN",
-   "Ticker": "-",
-   "Identifier": "CASHCNY",
-   "Weight": "0",
-   "Market Value": "3.13",
-   "Shares Held": "20.86",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-8.04",
-   "Market Value": "-156728.48",
-   "Shares Held": "-156728.48",
+   "Weight": "-19.12",
+   "Market Value": "-375211.67",
+   "Shares Held": "-375211.67",
    "SEDOL": ""
   }
  ]
