@@ -2,7 +2,7 @@
  "ticker": "IDVO",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1064,
+ "totalRows": 1065,
  "headers": [
   "Date",
   "Close",
@@ -390,9 +390,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "37.580002",
-   "Adj Close": "37.58",
-   "Volume": "86451"
+   "Close": "37.490002",
+   "Adj Close": "37.49",
+   "Volume": "181600"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "37.459999",
+   "Adj Close": "37.46",
+   "Volume": "201273"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "STBQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 238,
+ "totalRows": 239,
  "headers": [
   "Date",
   "Close",
@@ -1434,9 +1434,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "17.5249",
-   "Adj Close": "17.52",
-   "Volume": "2351"
+   "Close": "17.368",
+   "Adj Close": "17.37",
+   "Volume": "3800"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "16.775101",
+   "Adj Close": "16.78",
+   "Volume": "1012"
   }
  ]
 }

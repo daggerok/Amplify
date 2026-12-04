@@ -2,7 +2,7 @@
  "ticker": "ISWN",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1472,
+ "totalRows": 1473,
  "headers": [
   "Date",
   "Close",
@@ -2838,9 +2838,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "20.724899",
+   "Close": "20.725",
    "Adj Close": "20.72",
-   "Volume": "1387"
+   "Volume": "1400"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "20.700001",
+   "Adj Close": "20.7",
+   "Volume": "269"
   }
  ]
 }

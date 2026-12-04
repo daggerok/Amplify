@@ -2,7 +2,7 @@
  "ticker": "AHBM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 75,
+ "totalRows": 76,
  "headers": [
   "Date",
   "Close",
@@ -456,9 +456,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "17.578699",
-   "Adj Close": "17.58",
-   "Volume": "16"
+   "Close": "18.530001",
+   "Adj Close": "18.53",
+   "Volume": "1400"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "17.745899",
+   "Adj Close": "17.75",
+   "Volume": "273"
   }
  ]
 }

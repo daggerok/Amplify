@@ -2,7 +2,7 @@
  "ticker": "SOFR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 765,
+ "totalRows": 766,
  "headers": [
   "Date",
   "Close",
@@ -4596,9 +4596,15 @@
   },
   {
    "Date": "Dec 03 2026",
-   "Close": "100.050003",
-   "Adj Close": "100.05",
-   "Volume": "2337"
+   "Close": "100.065002",
+   "Adj Close": "100.07",
+   "Volume": "2800"
+  },
+  {
+   "Date": "Dec 04 2026",
+   "Close": "100.089996",
+   "Adj Close": "100.09",
+   "Volume": "2776"
   }
  ]
 }
