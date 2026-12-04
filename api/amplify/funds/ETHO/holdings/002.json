@@ -14,21 +14,12 @@
  ],
  "rows": [
   {
-   "Name": "Teradyne Inc",
-   "Ticker": "TER",
-   "Identifier": "880770102",
-   "Weight": "0.24",
-   "Market Value": "468986",
-   "Shares Held": "1946",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Consolidated Water Co Ltd",
-   "Ticker": "CWCO",
-   "Identifier": "G23773107",
+   "Name": "Deluxe Corp",
+   "Ticker": "DLX",
+   "Identifier": "248019101",
    "Weight": "0.23",
-   "Market Value": "439310.67",
-   "Shares Held": "17707",
+   "Market Value": "442198.4",
+   "Shares Held": "21280",
    "SEDOL": ""
   },
   {
@@ -41,11 +32,20 @@
    "SEDOL": ""
   },
   {
+   "Name": "HubSpot Inc",
+   "Ticker": "HUBS",
+   "Identifier": "443573100",
+   "Weight": "0.23",
+   "Market Value": "455388.18",
+   "Shares Held": "2379",
+   "SEDOL": ""
+  },
+  {
    "Name": "Ingles Markets Inc",
    "Ticker": "IMKTA",
    "Identifier": "457030104",
    "Weight": "0.23",
-   "Market Value": "447465",
+   "Market Value": "454403.95",
    "Shares Held": "6485",
    "SEDOL": ""
   },
@@ -54,7 +54,7 @@
    "Ticker": "PATK",
    "Identifier": "703343103",
    "Weight": "0.23",
-   "Market Value": "445343.65",
+   "Market Value": "447395.44",
    "Shares Held": "5261",
    "SEDOL": ""
   },
@@ -63,17 +63,8 @@
    "Ticker": "PLNT",
    "Identifier": "72703H101",
    "Weight": "0.23",
-   "Market Value": "451680.21",
+   "Market Value": "446534.19",
    "Shares Held": "7797",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Upwork Inc",
-   "Ticker": "UPWK",
-   "Identifier": "91688F104",
-   "Weight": "0.23",
-   "Market Value": "440867.71",
-   "Shares Held": "54361",
    "SEDOL": ""
   },
   {
@@ -81,7 +72,7 @@
    "Ticker": "VLGEA",
    "Identifier": "927107409",
    "Weight": "0.23",
-   "Market Value": "444561.48",
+   "Market Value": "455081.22",
    "Shares Held": "13662",
    "SEDOL": ""
   },
@@ -90,26 +81,8 @@
    "Ticker": "BURL",
    "Identifier": "122017106",
    "Weight": "0.22",
-   "Market Value": "424651.92",
+   "Market Value": "428994.72",
    "Shares Held": "1848",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Newmark Group Inc",
-   "Ticker": "NMRK",
-   "Identifier": "65158N102",
-   "Weight": "0.22",
-   "Market Value": "422171.25",
-   "Shares Held": "38625",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Zillow Group Inc",
-   "Ticker": "ZG",
-   "Identifier": "98954M101",
-   "Weight": "0.22",
-   "Market Value": "422333.1",
-   "Shares Held": "14031",
    "SEDOL": ""
   },
   {
@@ -117,7 +90,7 @@
    "Ticker": "DOX",
    "Identifier": "G02602103",
    "Weight": "0.21",
-   "Market Value": "407704.62",
+   "Market Value": "406597.98",
    "Shares Held": "9222",
    "SEDOL": ""
   },
@@ -126,7 +99,7 @@
    "Ticker": "BLDR",
    "Identifier": "12008R107",
    "Weight": "0.21",
-   "Market Value": "411320",
+   "Market Value": "419580",
    "Shares Held": "7000",
    "SEDOL": ""
   },
@@ -135,7 +108,7 @@
    "Ticker": "CALX",
    "Identifier": "13100M509",
    "Weight": "0.21",
-   "Market Value": "407302.02",
+   "Market Value": "407185.08",
    "Shares Held": "11694",
    "SEDOL": ""
   },
@@ -144,17 +117,8 @@
    "Ticker": "ETD",
    "Identifier": "297602104",
    "Weight": "0.21",
-   "Market Value": "415029.12",
+   "Market Value": "410349.44",
    "Shares Held": "29248",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Fair Isaac Corp",
-   "Ticker": "FICO",
-   "Identifier": "303250104",
-   "Weight": "0.21",
-   "Market Value": "397723.55",
-   "Shares Held": "581",
    "SEDOL": ""
   },
   {
@@ -162,17 +126,35 @@
    "Ticker": "LMAT",
    "Identifier": "525558201",
    "Weight": "0.21",
-   "Market Value": "399710.1",
+   "Market Value": "400584.5",
    "Shares Held": "5465",
    "SEDOL": ""
   },
   {
-   "Name": "Pegasystems Inc",
-   "Ticker": "PEGA",
-   "Identifier": "705573103",
+   "Name": "LightPath Technologies Inc",
+   "Ticker": "LPTH",
+   "Identifier": "532257805",
    "Weight": "0.21",
-   "Market Value": "405438.56",
-   "Shares Held": "13688",
+   "Market Value": "410814.18",
+   "Shares Held": "57537",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Newmark Group Inc",
+   "Ticker": "NMRK",
+   "Identifier": "65158N102",
+   "Weight": "0.21",
+   "Market Value": "417150",
+   "Shares Held": "38625",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Resideo Technologies Inc",
+   "Ticker": "REZI",
+   "Identifier": "76118Y104",
+   "Weight": "0.21",
+   "Market Value": "407069.04",
+   "Shares Held": "18872",
    "SEDOL": ""
   },
   {
@@ -180,26 +162,53 @@
    "Ticker": "SAFE",
    "Identifier": "78646V107",
    "Weight": "0.21",
-   "Market Value": "400494.4",
+   "Market Value": "407024.2",
    "Shares Held": "43532",
    "SEDOL": ""
   },
   {
-   "Name": "LightPath Technologies Inc",
-   "Ticker": "LPTH",
-   "Identifier": "532257805",
-   "Weight": "0.2",
-   "Market Value": "393553.08",
-   "Shares Held": "57537",
+   "Name": "Upwork Inc",
+   "Ticker": "UPWK",
+   "Identifier": "91688F104",
+   "Weight": "0.21",
+   "Market Value": "418036.09",
+   "Shares Held": "54361",
    "SEDOL": ""
   },
   {
-   "Name": "Resideo Technologies Inc",
-   "Ticker": "REZI",
-   "Identifier": "76118Y104",
+   "Name": "Zillow Group Inc",
+   "Ticker": "ZG",
+   "Identifier": "98954M101",
+   "Weight": "0.21",
+   "Market Value": "412371.09",
+   "Shares Held": "14031",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Fair Isaac Corp",
+   "Ticker": "FICO",
+   "Identifier": "303250104",
    "Weight": "0.2",
-   "Market Value": "396500.72",
-   "Shares Held": "18872",
+   "Market Value": "385319.2",
+   "Shares Held": "581",
+   "SEDOL": ""
+  },
+  {
+   "Name": "IPG Photonics Corp",
+   "Ticker": "IPGP",
+   "Identifier": "44980X109",
+   "Weight": "0.2",
+   "Market Value": "385598.08",
+   "Shares Held": "5312",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Pegasystems Inc",
+   "Ticker": "PEGA",
+   "Identifier": "705573103",
+   "Weight": "0.2",
+   "Market Value": "398868.32",
+   "Shares Held": "13688",
    "SEDOL": ""
   },
   {
@@ -207,7 +216,7 @@
    "Ticker": "SFM",
    "Identifier": "85208M102",
    "Weight": "0.2",
-   "Market Value": "381343.85",
+   "Market Value": "382397.91",
    "Shares Held": "7529",
    "SEDOL": ""
   },
@@ -216,35 +225,8 @@
    "Ticker": "PODD",
    "Identifier": "45784P101",
    "Weight": "0.19",
-   "Market Value": "372397.14",
+   "Market Value": "365075.19",
    "Shares Held": "2763",
-   "SEDOL": ""
-  },
-  {
-   "Name": "IPG Photonics Corp",
-   "Ticker": "IPGP",
-   "Identifier": "44980X109",
-   "Weight": "0.19",
-   "Market Value": "372849.28",
-   "Shares Held": "5312",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Netflix Inc",
-   "Ticker": "NFLX",
-   "Identifier": "64110L106",
-   "Weight": "0.19",
-   "Market Value": "363126.4",
-   "Shares Held": "6032",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NPK International Inc",
-   "Ticker": "NPKI",
-   "Identifier": "651718504",
-   "Weight": "0.19",
-   "Market Value": "361816.96",
-   "Shares Held": "40024",
    "SEDOL": ""
   },
   {
@@ -252,7 +234,7 @@
    "Ticker": "QXO",
    "Identifier": "82846H405",
    "Weight": "0.19",
-   "Market Value": "359263.92",
+   "Market Value": "364938.08",
    "Shares Held": "29864",
    "SEDOL": ""
   },
@@ -261,7 +243,7 @@
    "Ticker": "TTD",
    "Identifier": "88339J105",
    "Weight": "0.19",
-   "Market Value": "364849.92",
+   "Market Value": "369854.72",
    "Shares Held": "25024",
    "SEDOL": ""
   },
@@ -270,7 +252,7 @@
    "Ticker": "XIFR",
    "Identifier": "65341B106",
    "Weight": "0.19",
-   "Market Value": "369140.9",
+   "Market Value": "372532.7",
    "Shares Held": "56530",
    "SEDOL": ""
   },
@@ -279,8 +261,26 @@
    "Ticker": "ENPH",
    "Identifier": "29355A107",
    "Weight": "0.18",
-   "Market Value": "342174.04",
+   "Market Value": "347973.6",
    "Shares Held": "15262",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Netflix Inc",
+   "Ticker": "NFLX",
+   "Identifier": "64110L106",
+   "Weight": "0.18",
+   "Market Value": "360592.96",
+   "Shares Held": "6032",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NPK International Inc",
+   "Ticker": "NPKI",
+   "Identifier": "651718504",
+   "Weight": "0.18",
+   "Market Value": "359815.76",
+   "Shares Held": "40024",
    "SEDOL": ""
   },
   {
@@ -288,7 +288,7 @@
    "Ticker": "WINA",
    "Identifier": "974250102",
    "Weight": "0.17",
-   "Market Value": "335944.7",
+   "Market Value": "338564.8",
    "Shares Held": "1330",
    "SEDOL": ""
   },
@@ -297,7 +297,7 @@
    "Ticker": "NAGE",
    "Identifier": "171077407",
    "Weight": "0.14",
-   "Market Value": "272227.77",
+   "Market Value": "270912.66",
    "Shares Held": "131511",
    "SEDOL": ""
   },
@@ -305,8 +305,8 @@
    "Name": "Ionis Pharmaceuticals Inc",
    "Ticker": "IONS",
    "Identifier": "462222100",
-   "Weight": "0.12",
-   "Market Value": "236999.96",
+   "Weight": "0.13",
+   "Market Value": "244959.52",
    "Shares Held": "8122",
    "SEDOL": ""
   },
@@ -315,8 +315,8 @@
    "Ticker": "-",
    "Identifier": "Cash&Other",
    "Weight": "0.06",
-   "Market Value": "108687.53",
-   "Shares Held": "108687.53",
+   "Market Value": "118071.79",
+   "Shares Held": "118071.79",
    "SEDOL": ""
   },
   {
@@ -324,7 +324,7 @@
    "Ticker": "ADIG",
    "Identifier": "001026103",
    "Weight": "0.04",
-   "Market Value": "80326.8",
+   "Market Value": "83863.2",
    "Shares Held": "8420",
    "SEDOL": ""
   }

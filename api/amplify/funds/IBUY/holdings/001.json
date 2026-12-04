@@ -2,7 +2,7 @@
  "ticker": "IBUY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 80,
+ "totalRows": 81,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "Peloton Interactive Inc",
    "Ticker": "PTON",
    "Identifier": "70614W100",
-   "Weight": "3.04",
-   "Market Value": "3117616.86",
+   "Weight": "3.07",
+   "Market Value": "3109581.77",
    "Shares Held": "535673",
    "SEDOL": ""
   },
@@ -27,25 +27,16 @@
    "Ticker": "ABNB",
    "Identifier": "009066101",
    "Weight": "2.98",
-   "Market Value": "3056762.88",
+   "Market Value": "3021273.12",
    "Shares Held": "16584",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Figs Inc",
-   "Ticker": "FIGS",
-   "Identifier": "30260D103",
-   "Weight": "2.92",
-   "Market Value": "2995453.23",
-   "Shares Held": "133309",
    "SEDOL": ""
   },
   {
    "Name": "MSC Industrial Direct Co Inc",
    "Ticker": "MSM",
    "Identifier": "553530106",
-   "Weight": "2.9",
-   "Market Value": "2977498.15",
+   "Weight": "2.94",
+   "Market Value": "2981026.29",
    "Shares Held": "25201",
    "SEDOL": ""
   },
@@ -53,9 +44,18 @@
    "Name": "Spotify Technology SA",
    "Ticker": "SPOT",
    "Identifier": "L8681T102",
-   "Weight": "2.88",
-   "Market Value": "2958168",
+   "Weight": "2.9",
+   "Market Value": "2935287.4",
    "Shares Held": "4660",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Figs Inc",
+   "Ticker": "FIGS",
+   "Identifier": "30260D103",
+   "Weight": "2.84",
+   "Market Value": "2874142.04",
+   "Shares Held": "133309",
    "SEDOL": ""
   },
   {
@@ -63,16 +63,25 @@
    "Ticker": "AMZN",
    "Identifier": "023135106",
    "Weight": "2.81",
-   "Market Value": "2885857.65",
+   "Market Value": "2845286.1",
    "Shares Held": "10995",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Revolve Group Inc",
+   "Ticker": "RVLV",
+   "Identifier": "76156B107",
+   "Weight": "2.8",
+   "Market Value": "2839888.4",
+   "Shares Held": "146386",
    "SEDOL": ""
   },
   {
    "Name": "PayPal Holdings Inc",
    "Ticker": "PYPL",
    "Identifier": "70450Y103",
-   "Weight": "2.79",
-   "Market Value": "2865970.16",
+   "Weight": "2.78",
+   "Market Value": "2812527.76",
    "Shares Held": "48584",
    "SEDOL": ""
   },
@@ -80,18 +89,9 @@
    "Name": "Maplebear Inc",
    "Ticker": "CART",
    "Identifier": "565394103",
-   "Weight": "2.75",
-   "Market Value": "2820548.68",
+   "Weight": "2.77",
+   "Market Value": "2806226.16",
    "Shares Held": "49388",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Revolve Group Inc",
-   "Ticker": "RVLV",
-   "Identifier": "76156B107",
-   "Weight": "2.73",
-   "Market Value": "2800364.18",
-   "Shares Held": "146386",
    "SEDOL": ""
   },
   {
@@ -99,7 +99,7 @@
    "Ticker": "UBER",
    "Identifier": "90353T100",
    "Weight": "2.7",
-   "Market Value": "2768135.67",
+   "Market Value": "2735067.06",
    "Shares Held": "41859",
    "SEDOL": ""
   },
@@ -107,8 +107,8 @@
    "Name": "Carvana Co",
    "Ticker": "CVNA",
    "Identifier": "146869102",
-   "Weight": "2.67",
-   "Market Value": "2739558.85",
+   "Weight": "2.64",
+   "Market Value": "2678847.36",
    "Shares Held": "37709",
    "SEDOL": ""
   },
@@ -116,116 +116,116 @@
    "Name": "Lyft Inc",
    "Ticker": "LYFT",
    "Identifier": "55087P104",
-   "Weight": "2.65",
-   "Market Value": "2718774.24",
+   "Weight": "2.62",
+   "Market Value": "2656345.44",
    "Shares Held": "156072",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Copart Inc",
-   "Ticker": "CPRT",
-   "Identifier": "217204106",
-   "Weight": "2.59",
-   "Market Value": "2659374.92",
-   "Shares Held": "89662",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Booking Holdings Inc",
-   "Ticker": "BKNG",
-   "Identifier": "09857L108",
-   "Weight": "2.53",
-   "Market Value": "2589848.4",
-   "Shares Held": "17106",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Affirm Holdings Inc",
-   "Ticker": "AFRM",
-   "Identifier": "00827B106",
-   "Weight": "2.52",
-   "Market Value": "2584625.6",
-   "Shares Held": "38692",
    "SEDOL": ""
   },
   {
    "Name": "DoorDash Inc",
    "Ticker": "DASH",
    "Identifier": "25809K105",
-   "Weight": "2.52",
-   "Market Value": "2587738.01",
+   "Weight": "2.54",
+   "Market Value": "2570652.37",
    "Shares Held": "14729",
-   "SEDOL": ""
-  },
-  {
-   "Name": "eBay Inc",
-   "Ticker": "EBAY",
-   "Identifier": "278642103",
-   "Weight": "2.49",
-   "Market Value": "2548498.5",
-   "Shares Held": "23370",
    "SEDOL": ""
   },
   {
    "Name": "Chewy Inc",
    "Ticker": "CHWY",
    "Identifier": "16679L109",
-   "Weight": "2.41",
-   "Market Value": "2474821.8",
+   "Weight": "2.52",
+   "Market Value": "2553566.13",
    "Shares Held": "124991",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Booking Holdings Inc",
+   "Ticker": "BKNG",
+   "Identifier": "09857L108",
+   "Weight": "2.5",
+   "Market Value": "2530319.52",
+   "Shares Held": "17106",
+   "SEDOL": ""
+  },
+  {
+   "Name": "eBay Inc",
+   "Ticker": "EBAY",
+   "Identifier": "278642103",
+   "Weight": "2.47",
+   "Market Value": "2502459.6",
+   "Shares Held": "23370",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Copart Inc",
+   "Ticker": "CPRT",
+   "Identifier": "217204106",
+   "Weight": "2.46",
+   "Market Value": "2489913.74",
+   "Shares Held": "89662",
    "SEDOL": ""
   },
   {
    "Name": "Etsy Inc",
    "Ticker": "ETSY",
    "Identifier": "29786A106",
-   "Weight": "2.41",
-   "Market Value": "2472226.5",
+   "Weight": "2.46",
+   "Market Value": "2495626.8",
    "Shares Held": "30390",
    "SEDOL": ""
   },
   {
-   "Name": "Expedia Group Inc",
-   "Ticker": "EXPE",
-   "Identifier": "30212P303",
-   "Weight": "2.3",
-   "Market Value": "2356021.8",
-   "Shares Held": "9260",
+   "Name": "Affirm Holdings Inc",
+   "Ticker": "AFRM",
+   "Identifier": "00827B106",
+   "Weight": "2.45",
+   "Market Value": "2480544.12",
+   "Shares Held": "38692",
    "SEDOL": ""
   },
   {
    "Name": "Wayfair Inc",
    "Ticker": "W",
    "Identifier": "94419L101",
-   "Weight": "2.29",
-   "Market Value": "2347827.3",
+   "Weight": "2.32",
+   "Market Value": "2347590.6",
    "Shares Held": "23670",
    "SEDOL": ""
   },
   {
-   "Name": "Upwork Inc",
-   "Ticker": "UPWK",
-   "Identifier": "91688F104",
-   "Weight": "2.24",
-   "Market Value": "2296216.74",
-   "Shares Held": "283134",
+   "Name": "Expedia Group Inc",
+   "Ticker": "EXPE",
+   "Identifier": "30212P303",
+   "Weight": "2.31",
+   "Market Value": "2342409.6",
+   "Shares Held": "9260",
    "SEDOL": ""
   },
   {
    "Name": "TripAdvisor Inc",
    "Ticker": "TRIP",
    "Identifier": "896945201",
-   "Weight": "2.22",
-   "Market Value": "2273856.13",
+   "Weight": "2.2",
+   "Market Value": "2230844.98",
    "Shares Held": "286741",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Upwork Inc",
+   "Ticker": "UPWK",
+   "Identifier": "91688F104",
+   "Weight": "2.15",
+   "Market Value": "2177300.46",
+   "Shares Held": "283134",
    "SEDOL": ""
   },
   {
    "Name": "Liquidity Services Inc",
    "Ticker": "LQDT",
    "Identifier": "53635B107",
-   "Weight": "2.07",
-   "Market Value": "2119785.61",
+   "Weight": "2.06",
+   "Market Value": "2086634.64",
    "Shares Held": "62549",
    "SEDOL": ""
   },
@@ -233,8 +233,8 @@
    "Name": "Hims & Hers Health Inc",
    "Ticker": "HIMS",
    "Identifier": "433000106",
-   "Weight": "1.62",
-   "Market Value": "1663142.96",
+   "Weight": "1.67",
+   "Market Value": "1688375.34",
    "Shares Held": "109706",
    "SEDOL": ""
   },
@@ -242,8 +242,8 @@
    "Name": "Silicon2 Co Ltd",
    "Ticker": "257720 KS",
    "Identifier": "BLH03L1",
-   "Weight": "0.98",
-   "Market Value": "1007062.14",
+   "Weight": "1.02",
+   "Market Value": "1030259",
    "Shares Held": "42941",
    "SEDOL": ""
   },
@@ -252,7 +252,7 @@
    "Ticker": "ALE PW",
    "Identifier": "BMBQDF6",
    "Weight": "0.96",
-   "Market Value": "984672.45",
+   "Market Value": "976463.27",
    "Shares Held": "57516",
    "SEDOL": ""
   },
@@ -260,18 +260,9 @@
    "Name": "ASOS PLC",
    "Ticker": "ASC LN",
    "Identifier": "3092725",
-   "Weight": "0.91",
-   "Market Value": "931494.6",
+   "Weight": "0.92",
+   "Market Value": "936157.96",
    "Shares Held": "155971",
-   "SEDOL": ""
-  },
-  {
-   "Name": "MakeMyTrip Ltd",
-   "Ticker": "MMYT",
-   "Identifier": "V5633W109",
-   "Weight": "0.91",
-   "Market Value": "930102.8",
-   "Shares Held": "17470",
    "SEDOL": ""
   },
   {
@@ -279,34 +270,34 @@
    "Ticker": "PDD",
    "Identifier": "722304102",
    "Weight": "0.91",
-   "Market Value": "937782.72",
+   "Market Value": "921052.02",
    "Shares Held": "10794",
+   "SEDOL": ""
+  },
+  {
+   "Name": "MakeMyTrip Ltd",
+   "Ticker": "MMYT",
+   "Identifier": "V5633W109",
+   "Weight": "0.9",
+   "Market Value": "911759.3",
+   "Shares Held": "17470",
    "SEDOL": ""
   },
   {
    "Name": "Boozt AB",
    "Ticker": "BOOZT SS",
    "Identifier": "BZ30KS9",
-   "Weight": "0.88",
-   "Market Value": "905969.85",
+   "Weight": "0.89",
+   "Market Value": "902609.94",
    "Shares Held": "52532",
-   "SEDOL": ""
-  },
-  {
-   "Name": "KE Holdings Inc",
-   "Ticker": "BEKE",
-   "Identifier": "482497104",
-   "Weight": "0.88",
-   "Market Value": "898636.18",
-   "Shares Held": "47749",
    "SEDOL": ""
   },
   {
    "Name": "Zalando SE",
    "Ticker": "ZAL GR",
    "Identifier": "BQV0SV7",
-   "Weight": "0.88",
-   "Market Value": "904861.61",
+   "Weight": "0.89",
+   "Market Value": "897023.63",
    "Shares Held": "28753",
    "SEDOL": ""
   },
@@ -315,8 +306,26 @@
    "Ticker": "3092 JP",
    "Identifier": "B292RC1",
    "Weight": "0.88",
-   "Market Value": "899155.6",
+   "Market Value": "889146.57",
    "Shares Held": "122600",
+   "SEDOL": ""
+  },
+  {
+   "Name": "DocMorris AG",
+   "Ticker": "DOCM SW",
+   "Identifier": "B92M6T7",
+   "Weight": "0.87",
+   "Market Value": "880623.81",
+   "Shares Held": "44616",
+   "SEDOL": ""
+  },
+  {
+   "Name": "KE Holdings Inc",
+   "Ticker": "BEKE",
+   "Identifier": "482497104",
+   "Weight": "0.87",
+   "Market Value": "881446.54",
+   "Shares Held": "47749",
    "SEDOL": ""
   },
   {
@@ -324,53 +333,44 @@
    "Ticker": "2678 JP",
    "Identifier": "6294498",
    "Weight": "0.86",
-   "Market Value": "878091.09",
+   "Market Value": "875834.6",
    "Shares Held": "117000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "DocMorris AG",
-   "Ticker": "DOCM SW",
-   "Identifier": "B92M6T7",
-   "Weight": "0.85",
-   "Market Value": "872401.91",
-   "Shares Held": "44616",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Mercari Inc",
-   "Ticker": "4385 JP",
-   "Identifier": "BG0GM14",
-   "Weight": "0.85",
-   "Market Value": "866865.23",
-   "Shares Held": "40200",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Trip.com Group Ltd",
-   "Ticker": "9961 HK",
-   "Identifier": "BNYK8H9",
-   "Weight": "0.85",
-   "Market Value": "870689.12",
-   "Shares Held": "21350",
    "SEDOL": ""
   },
   {
    "Name": "Coupang Inc",
    "Ticker": "CPNG",
    "Identifier": "22266T109",
-   "Weight": "0.84",
-   "Market Value": "862796.13",
+   "Weight": "0.86",
+   "Market Value": "867476.76",
    "Shares Held": "52007",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Trip.com Group Ltd",
+   "Ticker": "9961 HK",
+   "Identifier": "BNYK8H9",
+   "Weight": "0.86",
+   "Market Value": "874955.32",
+   "Shares Held": "21350",
    "SEDOL": ""
   },
   {
    "Name": "Delivery Hero SE",
    "Ticker": "DHER GR",
    "Identifier": "BZCNB42",
-   "Weight": "0.83",
-   "Market Value": "854453.37",
+   "Weight": "0.85",
+   "Market Value": "860130.28",
    "Shares Held": "21331",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Mercari Inc",
+   "Ticker": "4385 JP",
+   "Identifier": "BG0GM14",
+   "Weight": "0.84",
+   "Market Value": "848501.29",
+   "Shares Held": "40200",
    "SEDOL": ""
   },
   {
@@ -378,7 +378,7 @@
    "Ticker": "9618 HK",
    "Identifier": "BKPQZT6",
    "Weight": "0.82",
-   "Market Value": "839526.09",
+   "Market Value": "826183.48",
    "Shares Held": "65400",
    "SEDOL": ""
   },
@@ -387,7 +387,7 @@
    "Ticker": "SHOP",
    "Identifier": "82509L107",
    "Weight": "0.81",
-   "Market Value": "825992.64",
+   "Market Value": "816490.48",
    "Shares Held": "5794",
    "SEDOL": ""
   },
@@ -395,18 +395,9 @@
    "Name": "Vipshop Holdings Ltd",
    "Ticker": "VIPS",
    "Identifier": "92763W103",
-   "Weight": "0.8",
-   "Market Value": "816503.24",
+   "Weight": "0.79",
+   "Market Value": "798473.2",
    "Shares Held": "64393",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Meituan",
-   "Ticker": "3690 HK",
-   "Identifier": "BGJW376",
-   "Weight": "0.77",
-   "Market Value": "786610.69",
-   "Shares Held": "92700",
    "SEDOL": ""
   },
   {
@@ -414,17 +405,35 @@
    "Ticker": "7685 JP",
    "Identifier": "BL0HBV5",
    "Weight": "0.76",
-   "Market Value": "774257.73",
+   "Market Value": "772370.49",
    "Shares Held": "56600",
    "SEDOL": ""
   },
   {
-   "Name": "MercadoLibre Inc",
-   "Ticker": "MELI",
-   "Identifier": "58733R102",
+   "Name": "JD Health International Inc",
+   "Ticker": "6618 HK",
+   "Identifier": "BMW8R04",
    "Weight": "0.76",
-   "Market Value": "777260.4",
-   "Shares Held": "510",
+   "Market Value": "769727.94",
+   "Shares Held": "173750",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Meituan",
+   "Ticker": "3690 HK",
+   "Identifier": "BGJW376",
+   "Weight": "0.76",
+   "Market Value": "768673.4",
+   "Shares Held": "92700",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Sea Ltd",
+   "Ticker": "SE",
+   "Identifier": "81141R100",
+   "Weight": "0.76",
+   "Market Value": "774100.57",
+   "Shares Held": "11057",
    "SEDOL": ""
   },
   {
@@ -432,26 +441,17 @@
    "Ticker": "9988 HK",
    "Identifier": "BK6YZP5",
    "Weight": "0.75",
-   "Market Value": "765567.8",
+   "Market Value": "761546.32",
    "Shares Held": "69200",
    "SEDOL": ""
   },
   {
-   "Name": "JD Health International Inc",
-   "Ticker": "6618 HK",
-   "Identifier": "BMW8R04",
+   "Name": "MercadoLibre Inc",
+   "Ticker": "MELI",
+   "Identifier": "58733R102",
    "Weight": "0.75",
-   "Market Value": "770660.41",
-   "Shares Held": "173750",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Sea Ltd",
-   "Ticker": "SE",
-   "Identifier": "81141R100",
-   "Weight": "0.75",
-   "Market Value": "773105.44",
-   "Shares Held": "11057",
+   "Market Value": "763209.9",
+   "Shares Held": "510",
    "SEDOL": ""
   },
   {
@@ -459,26 +459,44 @@
    "Ticker": "SMG SW",
    "Identifier": "BMYF0H1",
    "Weight": "0.75",
-   "Market Value": "768264.33",
+   "Market Value": "761495.33",
    "Shares Held": "22260",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Global-e Online Ltd",
-   "Ticker": "GLBE",
-   "Identifier": "M5216V106",
-   "Weight": "0.73",
-   "Market Value": "750324.7",
-   "Shares Held": "19735",
    "SEDOL": ""
   },
   {
    "Name": "Fiverr International Ltd",
    "Ticker": "FVRR",
    "Identifier": "M4R82T106",
-   "Weight": "0.72",
+   "Weight": "0.73",
    "Market Value": "740093.27",
    "Shares Held": "101801",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Global-e Online Ltd",
+   "Ticker": "GLBE",
+   "Identifier": "M5216V106",
+   "Weight": "0.72",
+   "Market Value": "729405.6",
+   "Shares Held": "19735",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Redcare Pharmacy NV",
+   "Ticker": "RDC GR",
+   "Identifier": "BYYH7G9",
+   "Weight": "0.72",
+   "Market Value": "729840.87",
+   "Shares Held": "10857",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Kohl's Corp",
+   "Ticker": "KSS",
+   "Identifier": "500255104",
+   "Weight": "0.71",
+   "Market Value": "717011.66",
+   "Shares Held": "26419",
    "SEDOL": ""
   },
   {
@@ -486,7 +504,7 @@
    "Ticker": "TGT",
    "Identifier": "87612E106",
    "Weight": "0.71",
-   "Market Value": "724076.08",
+   "Market Value": "722802.6",
    "Shares Held": "4108",
    "SEDOL": ""
   },
@@ -495,26 +513,8 @@
    "Ticker": "PRX NA",
    "Identifier": "BJDS7L3",
    "Weight": "0.7",
-   "Market Value": "713997.35",
+   "Market Value": "705175.08",
    "Shares Held": "21334",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Redcare Pharmacy NV",
-   "Ticker": "RDC GR",
-   "Identifier": "BYYH7G9",
-   "Weight": "0.7",
-   "Market Value": "715989.92",
-   "Shares Held": "10857",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Kohl's Corp",
-   "Ticker": "KSS",
-   "Identifier": "500255104",
-   "Weight": "0.69",
-   "Market Value": "703273.78",
-   "Shares Held": "26419",
    "SEDOL": ""
   },
   {
@@ -522,7 +522,7 @@
    "Ticker": "TPR",
    "Identifier": "876030107",
    "Weight": "0.69",
-   "Market Value": "703825.61",
+   "Market Value": "703010.19",
    "Shares Held": "5347",
    "SEDOL": ""
   },
@@ -530,8 +530,8 @@
    "Name": "Best Buy Co Inc",
    "Ticker": "BBY",
    "Identifier": "086516101",
-   "Weight": "0.67",
-   "Market Value": "686250.2",
+   "Weight": "0.68",
+   "Market Value": "690282.3",
    "Shares Held": "6610",
    "SEDOL": ""
   },
@@ -540,25 +540,16 @@
    "Ticker": "AAPL",
    "Identifier": "037833100",
    "Weight": "0.66",
-   "Market Value": "672771.15",
+   "Market Value": "664911.45",
    "Shares Held": "1917",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Auto1 Group SE",
-   "Ticker": "AG1 GR",
-   "Identifier": "BL5C4C7",
-   "Weight": "0.66",
-   "Market Value": "676110.92",
-   "Shares Held": "42601",
    "SEDOL": ""
   },
   {
    "Name": "Dick's Sporting Goods Inc",
    "Ticker": "DKS",
    "Identifier": "253393102",
-   "Weight": "0.65",
-   "Market Value": "671079.44",
+   "Weight": "0.66",
+   "Market Value": "670625.64",
    "Shares Held": "4538",
    "SEDOL": ""
   },
@@ -566,8 +557,8 @@
    "Name": "Home Depot Inc/The",
    "Ticker": "HD",
    "Identifier": "437076102",
-   "Weight": "0.65",
-   "Market Value": "667290",
+   "Weight": "0.66",
+   "Market Value": "668929.95",
    "Shares Held": "1885",
    "SEDOL": ""
   },
@@ -575,9 +566,27 @@
    "Name": "HBX Group International PLC",
    "Ticker": "HBX SM",
    "Identifier": "BNXJB67",
-   "Weight": "0.64",
-   "Market Value": "659072.78",
+   "Weight": "0.65",
+   "Market Value": "662475.56",
    "Shares Held": "97141",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Walmart Inc",
+   "Ticker": "WMT",
+   "Identifier": "931142103",
+   "Weight": "0.65",
+   "Market Value": "653769.48",
+   "Shares Held": "5187",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Auto1 Group SE",
+   "Ticker": "AG1 GR",
+   "Identifier": "BL5C4C7",
+   "Weight": "0.64",
+   "Market Value": "652533.75",
+   "Shares Held": "42601",
    "SEDOL": ""
   },
   {
@@ -585,25 +594,16 @@
    "Ticker": "ULTA",
    "Identifier": "90384S303",
    "Weight": "0.64",
-   "Market Value": "658917.7",
+   "Market Value": "645996.75",
    "Shares Held": "1015",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Walmart Inc",
-   "Ticker": "WMT",
-   "Identifier": "931142103",
-   "Weight": "0.64",
-   "Market Value": "656881.68",
-   "Shares Held": "5187",
    "SEDOL": ""
   },
   {
    "Name": "Gap Inc/The",
    "Ticker": "GAP",
    "Identifier": "364760108",
-   "Weight": "0.62",
-   "Market Value": "634138.32",
+   "Weight": "0.61",
+   "Market Value": "613827.84",
    "Shares Held": "28209",
    "SEDOL": ""
   },
@@ -612,7 +612,7 @@
    "Ticker": "LULU",
    "Identifier": "550021109",
    "Weight": "0.61",
-   "Market Value": "621277.89",
+   "Market Value": "616674.06",
    "Shares Held": "5979",
    "SEDOL": ""
   },
@@ -621,25 +621,16 @@
    "Ticker": "KMX",
    "Identifier": "143130102",
    "Weight": "0.6",
-   "Market Value": "611266.5",
+   "Market Value": "607743",
    "Shares Held": "12150",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Victoria's Secret & Co",
-   "Ticker": "VSXY",
-   "Identifier": "926400102",
-   "Weight": "0.58",
-   "Market Value": "594274.5",
-   "Shares Held": "6150",
    "SEDOL": ""
   },
   {
    "Name": "NIKE Inc",
    "Ticker": "NKE",
    "Identifier": "654106103",
-   "Weight": "0.57",
-   "Market Value": "586756.62",
+   "Weight": "0.59",
+   "Market Value": "596850.29",
    "Shares Held": "16547",
    "SEDOL": ""
   },
@@ -648,7 +639,7 @@
    "Ticker": "M",
    "Identifier": "55616P104",
    "Weight": "0.53",
-   "Market Value": "546687.9",
+   "Market Value": "532870.8",
    "Shares Held": "26070",
    "SEDOL": ""
   },
@@ -656,16 +647,25 @@
    "Name": "Williams-Sonoma Inc",
    "Ticker": "WSM",
    "Identifier": "969904101",
-   "Weight": "0.46",
-   "Market Value": "476376.81",
+   "Weight": "0.47",
+   "Market Value": "478708.95",
    "Shares Held": "2481",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Victoria's Secret & Co",
+   "Ticker": "VSXY",
+   "Identifier": "926400102",
+   "Weight": "0.42",
+   "Market Value": "425949",
+   "Shares Held": "6150",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "0.4",
+   "Weight": "0.41",
    "Market Value": "413450.84",
    "Shares Held": "413450.84",
    "SEDOL": ""
@@ -675,7 +675,7 @@
    "Ticker": "HMB SS",
    "Identifier": "5687431",
    "Weight": "0.11",
-   "Market Value": "109927.3",
+   "Market Value": "110392.45",
    "Shares Held": "6222",
    "SEDOL": ""
   },
@@ -684,7 +684,7 @@
    "Ticker": "ITX SM",
    "Identifier": "BP9DL90",
    "Weight": "0.11",
-   "Market Value": "110186.52",
+   "Market Value": "111597.31",
    "Shares Held": "1728",
    "SEDOL": ""
   },
@@ -693,7 +693,7 @@
    "Ticker": "NXT LN",
    "Identifier": "3208986",
    "Weight": "0.11",
-   "Market Value": "112490",
+   "Market Value": "111423.51",
    "Shares Held": "546",
    "SEDOL": ""
   },
@@ -702,7 +702,7 @@
    "Ticker": "9992 HK",
    "Identifier": "BN6PP37",
    "Weight": "0.11",
-   "Market Value": "113862.07",
+   "Market Value": "111477.38",
    "Shares Held": "6600",
    "SEDOL": ""
   },
@@ -710,9 +710,18 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.03",
-   "Market Value": "30456.9",
-   "Shares Held": "30456.9",
+   "Weight": "0.04",
+   "Market Value": "38269.68",
+   "Shares Held": "38269.68",
+   "SEDOL": ""
+  },
+  {
+   "Name": "EURO",
+   "Ticker": "-",
+   "Identifier": "CASHEUR",
+   "Weight": "0",
+   "Market Value": "3948.51",
+   "Shares Held": "3647.59",
    "SEDOL": ""
   },
   {
@@ -729,7 +738,7 @@
    "Ticker": "-",
    "Identifier": "CASHSEK",
    "Weight": "0",
-   "Market Value": "142.09",
+   "Market Value": "141.64",
    "Shares Held": "1466.52",
    "SEDOL": ""
   }

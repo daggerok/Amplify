@@ -2,7 +2,7 @@
  "ticker": "BLOK",
  "page": 1,
  "pageSize": 250,
- "totalRows": 49,
+ "totalRows": 48,
  "headers": [
   "Name",
   "Ticker",
@@ -17,44 +17,53 @@
    "Name": "Figure Technology Solutions Inc",
    "Ticker": "FIGR",
    "Identifier": "349381103",
-   "Weight": "5.4",
-   "Market Value": "41360687.5",
+   "Weight": "5.26",
+   "Market Value": "39194891.5",
    "Shares Held": "1504025",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Robinhood Markets Inc",
-   "Ticker": "HOOD",
-   "Identifier": "770700102",
-   "Weight": "3.75",
-   "Market Value": "28722047.76",
-   "Shares Held": "380828",
    "SEDOL": ""
   },
   {
    "Name": "Terawulf Inc",
    "Ticker": "WULF",
    "Identifier": "88080T104",
-   "Weight": "3.72",
-   "Market Value": "28507864.28",
+   "Weight": "3.78",
+   "Market Value": "28158610.2",
    "Shares Held": "2182838",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Robinhood Markets Inc",
+   "Ticker": "HOOD",
+   "Identifier": "770700102",
+   "Weight": "3.74",
+   "Market Value": "27876609.6",
+   "Shares Held": "380828",
    "SEDOL": ""
   },
   {
    "Name": "HUT 8 CORP",
    "Ticker": "HUT",
    "Identifier": "44812J104",
-   "Weight": "3.55",
-   "Market Value": "27212929.51",
+   "Weight": "3.45",
+   "Market Value": "25715998.25",
    "Shares Held": "400249",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Advanced Micro Devices Inc",
+   "Ticker": "AMD",
+   "Identifier": "007903107",
+   "Weight": "3.35",
+   "Market Value": "24952097.54",
+   "Shares Held": "50878",
    "SEDOL": ""
   },
   {
    "Name": "Block Inc",
    "Ticker": "XYZ",
    "Identifier": "852234103",
-   "Weight": "3.26",
-   "Market Value": "24952596.5",
+   "Weight": "3.28",
+   "Market Value": "24424218",
    "Shares Held": "312650",
    "SEDOL": ""
   },
@@ -62,72 +71,81 @@
    "Name": "Riot Platforms Inc",
    "Ticker": "RIOT",
    "Identifier": "767292105",
-   "Weight": "3.2",
-   "Market Value": "24538699.12",
+   "Weight": "3.25",
+   "Market Value": "24183237.52",
    "Shares Held": "1184872",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Coinbase Global Inc",
-   "Ticker": "COIN",
-   "Identifier": "19260Q107",
-   "Weight": "3.08",
-   "Market Value": "23624390.2",
-   "Shares Held": "218542",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Advanced Micro Devices Inc",
-   "Ticker": "AMD",
-   "Identifier": "007903107",
-   "Weight": "3.04",
-   "Market Value": "23289404.5",
-   "Shares Held": "50878",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Circle Internet Group Inc",
-   "Ticker": "CRCL",
-   "Identifier": "172573107",
-   "Weight": "3.02",
-   "Market Value": "23145185.19",
-   "Shares Held": "459321",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Galaxy Digital Inc",
-   "Ticker": "GLXY",
-   "Identifier": "36317J209",
-   "Weight": "2.98",
-   "Market Value": "22792543.12",
-   "Shares Held": "1832198",
    "SEDOL": ""
   },
   {
    "Name": "International Business Machines Corp",
    "Ticker": "IBM",
    "Identifier": "459200101",
-   "Weight": "2.9",
-   "Market Value": "22194159.72",
+   "Weight": "3.24",
+   "Market Value": "24127562.14",
    "Shares Held": "87842",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Galaxy Digital Inc",
+   "Ticker": "GLXY",
+   "Identifier": "36317J209",
+   "Weight": "2.9",
+   "Market Value": "21583292.44",
+   "Shares Held": "1832198",
    "SEDOL": ""
   },
   {
    "Name": "Core Scientific Inc",
    "Ticker": "CORZ",
    "Identifier": "21874A106",
-   "Weight": "2.87",
-   "Market Value": "21984258.26",
+   "Weight": "2.89",
+   "Market Value": "21524479.04",
    "Shares Held": "1702886.000001",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Coinbase Global Inc",
+   "Ticker": "COIN",
+   "Identifier": "19260Q107",
+   "Weight": "2.86",
+   "Market Value": "21281619.96",
+   "Shares Held": "218542",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Dell Technologies Inc",
+   "Ticker": "DELL",
+   "Identifier": "24703L202",
+   "Weight": "2.84",
+   "Market Value": "21197743",
+   "Shares Held": "56350",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Circle Internet Group Inc",
+   "Ticker": "CRCL",
+   "Identifier": "172573107",
+   "Weight": "2.81",
+   "Market Value": "20949630.81",
+   "Shares Held": "459321",
    "SEDOL": ""
   },
   {
    "Name": "Opera Ltd",
    "Ticker": "OPRA",
    "Identifier": "68373M107",
-   "Weight": "2.71",
-   "Market Value": "20759239.65",
+   "Weight": "2.77",
+   "Market Value": "20606934.15",
    "Shares Held": "1523055",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cipher Digital Inc",
+   "Ticker": "CIFR",
+   "Identifier": "17253J106",
+   "Weight": "2.76",
+   "Market Value": "20598376.09",
+   "Shares Held": "2787331",
    "SEDOL": ""
   },
   {
@@ -135,52 +153,34 @@
    "Ticker": "NU",
    "Identifier": "G6683N103",
    "Weight": "2.68",
-   "Market Value": "20508212.5",
+   "Market Value": "19950389.12",
    "Shares Held": "1640657",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Dell Technologies Inc",
-   "Ticker": "DELL",
-   "Identifier": "24703L202",
-   "Weight": "2.63",
-   "Market Value": "20125402.5",
-   "Shares Held": "56350",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cipher Digital Inc",
-   "Ticker": "CIFR",
-   "Identifier": "17253J106",
-   "Weight": "2.56",
-   "Market Value": "19622810.24",
-   "Shares Held": "2787331",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Hyperliquid Strategies Inc",
-   "Ticker": "PURR",
-   "Identifier": "44916Y106",
-   "Weight": "2.55",
-   "Market Value": "19564477.22",
-   "Shares Held": "2439461",
    "SEDOL": ""
   },
   {
    "Name": "Broadridge Financial Solutions Inc",
    "Ticker": "BR",
    "Identifier": "11133T103",
-   "Weight": "2.44",
-   "Market Value": "18664796.5",
+   "Weight": "2.46",
+   "Market Value": "18335851.75",
    "Shares Held": "102475",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Hyperliquid Strategies Inc",
+   "Ticker": "PURR",
+   "Identifier": "44916Y106",
+   "Weight": "2.46",
+   "Market Value": "18320352.11",
+   "Shares Held": "2439461",
    "SEDOL": ""
   },
   {
    "Name": "Broadcom Inc",
    "Ticker": "AVGO",
    "Identifier": "11135F101",
-   "Weight": "2.34",
-   "Market Value": "17925740.12",
+   "Weight": "2.43",
+   "Market Value": "18121661.36",
    "Shares Held": "52667",
    "SEDOL": ""
   },
@@ -188,8 +188,8 @@
    "Name": "WisdomTree Inc",
    "Ticker": "WT",
    "Identifier": "97717P104",
-   "Weight": "2.31",
-   "Market Value": "17713420.34",
+   "Weight": "2.37",
+   "Market Value": "17646671.7",
    "Shares Held": "834358",
    "SEDOL": ""
   },
@@ -197,8 +197,8 @@
    "Name": "Blackrock Inc",
    "Ticker": "BLK",
    "Identifier": "09290D101",
-   "Weight": "2.21",
-   "Market Value": "16932680.22",
+   "Weight": "2.25",
+   "Market Value": "16798536.72",
    "Shares Held": "14502",
    "SEDOL": ""
   },
@@ -206,8 +206,8 @@
    "Name": "PayPal Holdings Inc",
    "Ticker": "PYPL",
    "Identifier": "70450Y103",
-   "Weight": "2.2",
-   "Market Value": "16880932.34",
+   "Weight": "2.22",
+   "Market Value": "16566149.74",
    "Shares Held": "286166",
    "SEDOL": ""
   },
@@ -215,62 +215,35 @@
    "Name": "Taiwan Semiconductor Manufacturing Co Ltd",
    "Ticker": "TSM",
    "Identifier": "874039100",
-   "Weight": "2.1",
-   "Market Value": "16110787.31",
+   "Weight": "2.19",
+   "Market Value": "16347269.55",
    "Shares Held": "43471",
-   "SEDOL": ""
-  },
-  {
-   "Name": "VanEck Bitcoin ETF/US",
-   "Ticker": "HODL",
-   "Identifier": "92189K105",
-   "Weight": "2.02",
-   "Market Value": "15452687.12",
-   "Shares Held": "917618",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Customers Bancorp Inc",
-   "Ticker": "CUBI",
-   "Identifier": "23204G100",
-   "Weight": "2.01",
-   "Market Value": "15388760.88",
-   "Shares Held": "194499",
-   "SEDOL": ""
-  },
-  {
-   "Name": "ARK 21Shares Bitcoin ETF",
-   "Ticker": "ARKB",
-   "Identifier": "040919102",
-   "Weight": "1.91",
-   "Market Value": "14631805.76",
-   "Shares Held": "740476",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Grayscale Bitcoin Mini Trust ETF",
-   "Ticker": "BTC",
-   "Identifier": "389930207",
-   "Weight": "1.9",
-   "Market Value": "14567862.4",
-   "Shares Held": "553280",
    "SEDOL": ""
   },
   {
    "Name": "Applied Digital Corp",
    "Ticker": "APLD",
    "Identifier": "038169207",
-   "Weight": "1.88",
-   "Market Value": "14405130.21",
+   "Weight": "1.99",
+   "Market Value": "14845822.53",
    "Shares Held": "918109",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Customers Bancorp Inc",
+   "Ticker": "CUBI",
+   "Identifier": "23204G100",
+   "Weight": "1.92",
+   "Market Value": "14280116.58",
+   "Shares Held": "194499",
    "SEDOL": ""
   },
   {
    "Name": "SBI Holdings Inc",
    "Ticker": "8473 JP",
    "Identifier": "6309466",
-   "Weight": "1.85",
-   "Market Value": "14147415.05",
+   "Weight": "1.91",
+   "Market Value": "14221045.97",
    "Shares Held": "827418",
    "SEDOL": ""
   },
@@ -278,17 +251,26 @@
    "Name": "MercadoLibre Inc",
    "Ticker": "MELI",
    "Identifier": "58733R102",
-   "Weight": "1.84",
-   "Market Value": "14063841.12",
+   "Weight": "1.85",
+   "Market Value": "13809609.72",
    "Shares Held": "9228",
+   "SEDOL": ""
+  },
+  {
+   "Name": "VanEck Bitcoin ETF/US",
+   "Ticker": "HODL",
+   "Identifier": "92189K105",
+   "Weight": "1.83",
+   "Market Value": "13617451.12",
+   "Shares Held": "917618",
    "SEDOL": ""
   },
   {
    "Name": "Cleanspark Inc",
    "Ticker": "CLSK",
    "Identifier": "18452B209",
-   "Weight": "1.8",
-   "Market Value": "13812618.47",
+   "Weight": "1.79",
+   "Market Value": "13337141.07",
    "Shares Held": "2377387",
    "SEDOL": ""
   },
@@ -296,53 +278,71 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "1.74",
-   "Market Value": "13363431.58",
-   "Shares Held": "13363431.58",
+   "Weight": "1.76",
+   "Market Value": "13121902.57",
+   "Shares Held": "13121902.57",
    "SEDOL": ""
   },
   {
-   "Name": "Webull Corp",
-   "Ticker": "BULL",
-   "Identifier": "G9572D103",
+   "Name": "ARK 21Shares Bitcoin ETF",
+   "Ticker": "ARKB",
+   "Identifier": "040919102",
    "Weight": "1.73",
-   "Market Value": "13227088.32",
-   "Shares Held": "3061826",
+   "Market Value": "12884282.4",
+   "Shares Held": "740476",
    "SEDOL": ""
   },
   {
-   "Name": "Strategy Inc",
-   "Ticker": "MSTR",
-   "Identifier": "594972408",
-   "Weight": "1.71",
-   "Market Value": "13127449.95",
-   "Shares Held": "156335",
+   "Name": "Grayscale Bitcoin Mini Trust ETF",
+   "Ticker": "BTC",
+   "Identifier": "389930207",
+   "Weight": "1.72",
+   "Market Value": "12825030.4",
+   "Shares Held": "553280",
    "SEDOL": ""
   },
   {
    "Name": "NVIDIA Corp",
    "Ticker": "NVDA",
    "Identifier": "67066G104",
-   "Weight": "1.69",
-   "Market Value": "12917592.52",
+   "Weight": "1.72",
+   "Market Value": "12819680.37",
    "Shares Held": "85141",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Webull Corp",
+   "Ticker": "BULL",
+   "Identifier": "G9572D103",
+   "Weight": "1.69",
+   "Market Value": "12614723.12",
+   "Shares Held": "3061826",
    "SEDOL": ""
   },
   {
    "Name": "Grayscale Ethereum Staking Mini ETF",
    "Ticker": "ETH",
    "Identifier": "38964R203",
-   "Weight": "1.53",
-   "Market Value": "11720199.43",
+   "Weight": "1.52",
+   "Market Value": "11303561.76",
    "Shares Held": "734952",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Strategy Inc",
+   "Ticker": "MSTR",
+   "Identifier": "594972408",
+   "Weight": "1.49",
+   "Market Value": "11093531.6",
+   "Shares Held": "156335",
    "SEDOL": ""
   },
   {
    "Name": "Neighborhood Intelligence Inc",
    "Ticker": "NXH",
    "Identifier": "690370101",
-   "Weight": "1.36",
-   "Market Value": "10430587.2",
+   "Weight": "1.38",
+   "Market Value": "10272548",
    "Shares Held": "7901960",
    "SEDOL": ""
   },
@@ -351,7 +351,7 @@
    "Ticker": "ETOR",
    "Identifier": "G32089107",
    "Weight": "1.35",
-   "Market Value": "10377132.48",
+   "Market Value": "10096669.44",
    "Shares Held": "539352",
    "SEDOL": ""
   },
@@ -359,8 +359,8 @@
    "Name": "Mastercard Inc",
    "Ticker": "MA",
    "Identifier": "57636Q104",
-   "Weight": "1.23",
-   "Market Value": "9417381.9",
+   "Weight": "1.25",
+   "Market Value": "9342288.3",
    "Shares Held": "14010",
    "SEDOL": ""
   },
@@ -368,8 +368,8 @@
    "Name": "Visa Inc",
    "Ticker": "V",
    "Identifier": "92826C839",
-   "Weight": "1.16",
-   "Market Value": "8886984.09",
+   "Weight": "1.18",
+   "Market Value": "8829941.27",
    "Shares Held": "20519",
    "SEDOL": ""
   },
@@ -377,8 +377,8 @@
    "Name": "Bullish",
    "Ticker": "BLSH",
    "Identifier": "G16910120",
-   "Weight": "1.08",
-   "Market Value": "8304588.4",
+   "Weight": "0.97",
+   "Market Value": "7252952.08",
    "Shares Held": "417316",
    "SEDOL": ""
   },
@@ -386,26 +386,26 @@
    "Name": "Bitgo Holdings Inc",
    "Ticker": "BTGO",
    "Identifier": "091947101",
-   "Weight": "0.84",
-   "Market Value": "6436872.24",
+   "Weight": "0.81",
+   "Market Value": "6038893.58",
    "Shares Held": "1730342",
    "SEDOL": ""
   },
   {
-   "Name": "Metaplanet Inc",
-   "Ticker": "3350 JP",
-   "Identifier": "B03BJ91",
-   "Weight": "0.69",
-   "Market Value": "5318092.21",
-   "Shares Held": "4972880",
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "0.79",
+   "Market Value": "5868598.37",
+   "Shares Held": "5868598.37",
    "SEDOL": ""
   },
   {
    "Name": "Anthropic PBC",
    "Ticker": "ANT",
    "Identifier": "03703U107",
-   "Weight": "0.62",
-   "Market Value": "4724046.36",
+   "Weight": "0.69",
+   "Market Value": "5115392.48",
    "Shares Held": "42262",
    "SEDOL": ""
   },
@@ -413,8 +413,8 @@
    "Name": "Bakkt Inc",
    "Ticker": "BKKT",
    "Identifier": "05759B305",
-   "Weight": "0.26",
-   "Market Value": "1984876.74",
+   "Weight": "0.23",
+   "Market Value": "1714211.73",
    "Shares Held": "820197",
    "SEDOL": ""
   },
@@ -431,18 +431,9 @@
    "Name": "Orion Digital Corp",
    "Ticker": "ORIO",
    "Identifier": "68627G104",
-   "Weight": "0.07",
+   "Weight": "0.08",
    "Market Value": "573740.78",
    "Shares Held": "486221",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "0.04",
-   "Market Value": "328896.75",
-   "Shares Held": "328896.75",
    "SEDOL": ""
   },
   {
@@ -450,7 +441,7 @@
    "Ticker": "SRGE CN",
    "Identifier": "BV8CY13",
    "Weight": "0.01",
-   "Market Value": "65148.08",
+   "Market Value": "69311.14",
    "Shares Held": "618277",
    "SEDOL": ""
   }

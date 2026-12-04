@@ -14,11 +14,20 @@
  ],
  "rows": [
   {
+   "Name": "Advanced Micro Devices Inc",
+   "Ticker": "AMD",
+   "Identifier": "007903107",
+   "Weight": "9.97",
+   "Market Value": "3741980.9",
+   "Shares Held": "7630",
+   "SEDOL": ""
+  },
+  {
    "Name": "Meta Platforms Inc",
    "Ticker": "META",
    "Identifier": "30303M102",
-   "Weight": "10.19",
-   "Market Value": "3853240.6",
+   "Weight": "9.97",
+   "Market Value": "3741214.62",
    "Shares Held": "5962",
    "SEDOL": ""
   },
@@ -26,26 +35,17 @@
    "Name": "Microsoft Corp",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "9.83",
-   "Market Value": "3717488.54",
+   "Weight": "9.71",
+   "Market Value": "3643925.11",
    "Shares Held": "7801",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Advanced Micro Devices Inc",
-   "Ticker": "AMD",
-   "Identifier": "007903107",
-   "Weight": "9.23",
-   "Market Value": "3492632.5",
-   "Shares Held": "7630",
    "SEDOL": ""
   },
   {
    "Name": "Tencent Holdings Ltd",
    "Ticker": "700 HK",
    "Identifier": "BMMV2K8",
-   "Weight": "8.26",
-   "Market Value": "3124297.39",
+   "Weight": "8.25",
+   "Market Value": "3096918.85",
    "Shares Held": "70970",
    "SEDOL": ""
   },
@@ -54,7 +54,7 @@
    "Ticker": "NVDA",
    "Identifier": "67066G104",
    "Weight": "7.06",
-   "Market Value": "2669665.12",
+   "Market Value": "2649429.72",
    "Shares Held": "17596",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "AppLovin Corp",
    "Ticker": "APP",
    "Identifier": "03831W108",
-   "Weight": "6.82",
-   "Market Value": "2579413.59",
+   "Weight": "6.52",
+   "Market Value": "2447868.81",
    "Shares Held": "6107",
    "SEDOL": ""
   },
@@ -71,8 +71,8 @@
    "Name": "Sony Group Corp",
    "Ticker": "6758 JP",
    "Identifier": "6821506",
-   "Weight": "5.76",
-   "Market Value": "2178278.87",
+   "Weight": "5.85",
+   "Market Value": "2195082.29",
    "Shares Held": "81300",
    "SEDOL": ""
   },
@@ -80,8 +80,8 @@
    "Name": "Nintendo Co Ltd",
    "Ticker": "7974 JT",
    "Identifier": "6639550",
-   "Weight": "5.27",
-   "Market Value": "1994942.23",
+   "Weight": "5.24",
+   "Market Value": "1968780.46",
    "Shares Held": "37031",
    "SEDOL": ""
   },
@@ -90,7 +90,7 @@
    "Ticker": "NTES",
    "Identifier": "64110W102",
    "Weight": "4.59",
-   "Market Value": "1735144.79",
+   "Market Value": "1721937.45",
    "Shares Held": "16613",
    "SEDOL": ""
   },
@@ -98,8 +98,8 @@
    "Name": "Konami Group Corp",
    "Ticker": "9766 JP",
    "Identifier": "6496681",
-   "Weight": "3.75",
-   "Market Value": "1419682.26",
+   "Weight": "3.74",
+   "Market Value": "1405520.11",
    "Shares Held": "7413",
    "SEDOL": ""
   },
@@ -107,8 +107,8 @@
    "Name": "Bandai Namco Holdings Inc",
    "Ticker": "7832 JP",
    "Identifier": "B0JDQD4",
-   "Weight": "3.41",
-   "Market Value": "1290585.05",
+   "Weight": "3.39",
+   "Market Value": "1271494.73",
    "Shares Held": "28270",
    "SEDOL": ""
   },
@@ -116,8 +116,8 @@
    "Name": "Sea Ltd",
    "Ticker": "SE",
    "Identifier": "81141R100",
-   "Weight": "3.3",
-   "Market Value": "1247372.8",
+   "Weight": "3.33",
+   "Market Value": "1248978.4",
    "Shares Held": "17840",
    "SEDOL": ""
   },
@@ -125,8 +125,8 @@
    "Name": "ROBLOX Corp",
    "Ticker": "RBLX",
    "Identifier": "771049103",
-   "Weight": "3.28",
-   "Market Value": "1240673.94",
+   "Weight": "3.26",
+   "Market Value": "1222054.2",
    "Shares Held": "21402",
    "SEDOL": ""
   },
@@ -134,8 +134,8 @@
    "Name": "Unity Software Inc",
    "Ticker": "U",
    "Identifier": "91332U101",
-   "Weight": "3.2",
-   "Market Value": "1211572.04",
+   "Weight": "3.07",
+   "Market Value": "1153573.68",
    "Shares Held": "22834",
    "SEDOL": ""
   },
@@ -143,8 +143,8 @@
    "Name": "International Games System Co Ltd",
    "Ticker": "3293 TT",
    "Identifier": "6744807",
-   "Weight": "2.81",
-   "Market Value": "1063415.67",
+   "Weight": "2.84",
+   "Market Value": "1064660.01",
    "Shares Held": "43000",
    "SEDOL": ""
   },
@@ -152,8 +152,8 @@
    "Name": "Take-Two Interactive Software Inc",
    "Ticker": "TTWO",
    "Identifier": "874054109",
-   "Weight": "2.81",
-   "Market Value": "1063523.54",
+   "Weight": "2.7",
+   "Market Value": "1014439.2",
    "Shares Held": "4426",
    "SEDOL": ""
   },
@@ -162,7 +162,7 @@
    "Ticker": "ALL AU",
    "Identifier": "6253983",
    "Weight": "2.65",
-   "Market Value": "1000889.64",
+   "Market Value": "995281.41",
    "Shares Held": "22421",
    "SEDOL": ""
   },
@@ -170,8 +170,8 @@
    "Name": "Nexon Co Ltd",
    "Ticker": "3659 JP",
    "Identifier": "B63QM77",
-   "Weight": "2.55",
-   "Market Value": "965241.72",
+   "Weight": "2.57",
+   "Market Value": "965667.53",
    "Shares Held": "47400",
    "SEDOL": ""
   },
@@ -179,8 +179,8 @@
    "Name": "Capcom Co Ltd",
    "Ticker": "9697 JP",
    "Identifier": "6173694",
-   "Weight": "2.52",
-   "Market Value": "954498.37",
+   "Weight": "2.54",
+   "Market Value": "952144.61",
    "Shares Held": "35200",
    "SEDOL": ""
   },
@@ -188,8 +188,8 @@
    "Name": "Asustek Computer Inc",
    "Ticker": "2357 TT",
    "Identifier": "6051046",
-   "Weight": "2",
-   "Market Value": "756326.43",
+   "Weight": "2.05",
+   "Market Value": "769426.83",
    "Shares Held": "31000",
    "SEDOL": ""
   },
@@ -207,8 +207,8 @@
    "Ticker": "-",
    "Identifier": "Cash&Other",
    "Weight": "0.13",
-   "Market Value": "49093.34",
-   "Shares Held": "49093.34",
+   "Market Value": "47058.02",
+   "Shares Held": "47058.02",
    "SEDOL": ""
   },
   {
@@ -216,7 +216,7 @@
    "Ticker": "-",
    "Identifier": "CASHJPY",
    "Weight": "0.05",
-   "Market Value": "19610.44",
+   "Market Value": "19625.08",
    "Shares Held": "3153849",
    "SEDOL": ""
   },

@@ -17,35 +17,35 @@
    "Name": "Taiwan Semiconductor Manufacturing Co Ltd",
    "Ticker": "TSM",
    "Identifier": "874039100",
-   "Weight": "5.39",
-   "Market Value": "65776604.02",
+   "Weight": "5.47",
+   "Market Value": "66742106.1",
    "Shares Held": "177482",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Teva Pharmaceutical Industries Ltd",
-   "Ticker": "TEVA",
-   "Identifier": "M8769Q102",
-   "Weight": "3.67",
-   "Market Value": "44712180.45",
-   "Shares Held": "1116409",
    "SEDOL": ""
   },
   {
    "Name": "Mitsubishi UFJ Financial Group Inc",
    "Ticker": "MUFG",
    "Identifier": "606822104",
-   "Weight": "3.66",
-   "Market Value": "44656503.21",
+   "Weight": "3.65",
+   "Market Value": "44591374.62",
    "Shares Held": "2170953",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Teva Pharmaceutical Industries Ltd",
+   "Ticker": "TEVA",
+   "Identifier": "M8769Q102",
+   "Weight": "3.63",
+   "Market Value": "44343765.48",
+   "Shares Held": "1116409",
    "SEDOL": ""
   },
   {
    "Name": "Bank of Montreal",
    "Ticker": "BMO",
    "Identifier": "063671101",
-   "Weight": "3.63",
-   "Market Value": "44252572.05",
+   "Weight": "3.6",
+   "Market Value": "43915533.85",
    "Shares Held": "271805",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "Sumitomo Mitsui Financial Group Inc",
    "Ticker": "SMFG",
    "Identifier": "86562M209",
-   "Weight": "3.41",
-   "Market Value": "41618424.32",
+   "Weight": "3.38",
+   "Market Value": "41320899.84",
    "Shares Held": "1750144",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "SAP SE",
    "Ticker": "SAP",
    "Identifier": "803054204",
-   "Weight": "3.17",
-   "Market Value": "38664424.32",
+   "Weight": "3.12",
+   "Market Value": "38054646.6",
    "Shares Held": "188203",
    "SEDOL": ""
   },
@@ -71,8 +71,8 @@
    "Name": "Siemens AG",
    "Ticker": "SIEGY",
    "Identifier": "826197501",
-   "Weight": "3.03",
-   "Market Value": "36976594.98",
+   "Weight": "3.12",
+   "Market Value": "38060906.52",
    "Shares Held": "261911",
    "SEDOL": ""
   },
@@ -80,8 +80,8 @@
    "Name": "Agnico Eagle Mines Ltd",
    "Ticker": "AEM",
    "Identifier": "008474108",
-   "Weight": "2.97",
-   "Market Value": "36259517.58",
+   "Weight": "3.05",
+   "Market Value": "37174374.38",
    "Shares Held": "207922",
    "SEDOL": ""
   },
@@ -89,17 +89,26 @@
    "Name": "Fomento Economico Mexicano SAB de CV",
    "Ticker": "FMX",
    "Identifier": "344419106",
-   "Weight": "2.84",
-   "Market Value": "34605952.92",
+   "Weight": "2.86",
+   "Market Value": "34972153.48",
    "Shares Held": "273284",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "2.72",
+   "Market Value": "33177589.65",
+   "Shares Held": "33177589.65",
    "SEDOL": ""
   },
   {
    "Name": "ASML Holding NV",
    "Ticker": "ASML",
    "Identifier": "N07059210",
-   "Weight": "2.57",
-   "Market Value": "31344966.45",
+   "Weight": "2.68",
+   "Market Value": "32701826.22",
    "Shares Held": "23901",
    "SEDOL": ""
   },
@@ -107,35 +116,44 @@
    "Name": "BBB Foods Inc",
    "Ticker": "TBBB",
    "Identifier": "G0896C103",
-   "Weight": "2.56",
-   "Market Value": "31245156.62",
+   "Weight": "2.55",
+   "Market Value": "31120692.29",
    "Shares Held": "460979",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Banco Santander SA",
-   "Ticker": "SAN",
-   "Identifier": "05964H105",
-   "Weight": "2.54",
-   "Market Value": "30909812.36",
-   "Shares Held": "2604028",
    "SEDOL": ""
   },
   {
    "Name": "Cameco Corp",
    "Ticker": "CCJ",
    "Identifier": "13321L108",
-   "Weight": "2.48",
-   "Market Value": "30280526.18",
+   "Weight": "2.51",
+   "Market Value": "30663424.83",
    "Shares Held": "450469",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Banco Santander SA",
+   "Ticker": "SAN",
+   "Identifier": "05964H105",
+   "Weight": "2.48",
+   "Market Value": "30310885.92",
+   "Shares Held": "2604028",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Wheaton Precious Metals Corp",
+   "Ticker": "WPM",
+   "Identifier": "962879102",
+   "Weight": "2.46",
+   "Market Value": "30075267.53",
+   "Shares Held": "219961",
    "SEDOL": ""
   },
   {
    "Name": "British American Tobacco PLC",
    "Ticker": "BTI",
    "Identifier": "110448107",
-   "Weight": "2.46",
-   "Market Value": "30050388.6",
+   "Weight": "2.44",
+   "Market Value": "29737983.57",
    "Shares Held": "495881",
    "SEDOL": ""
   },
@@ -143,45 +161,27 @@
    "Name": "Banco Bilbao Vizcaya Argentaria SA",
    "Ticker": "BBVA",
    "Identifier": "05946K101",
-   "Weight": "2.43",
-   "Market Value": "29661276",
+   "Weight": "2.4",
+   "Market Value": "29281944.5",
    "Shares Held": "1223650",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Vodafone Group PLC",
-   "Ticker": "VOD",
-   "Identifier": "92857W308",
-   "Weight": "2.41",
-   "Market Value": "29406379.51",
-   "Shares Held": "2087039",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Wheaton Precious Metals Corp",
-   "Ticker": "WPM",
-   "Identifier": "962879102",
-   "Weight": "2.39",
-   "Market Value": "29096441.08",
-   "Shares Held": "219961",
    "SEDOL": ""
   },
   {
    "Name": "Embraer SA",
    "Ticker": "EMBJ",
    "Identifier": "29082A107",
-   "Weight": "2.38",
-   "Market Value": "28999731.67",
+   "Weight": "2.36",
+   "Market Value": "28750618.26",
    "Shares Held": "1465373",
    "SEDOL": ""
   },
   {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "2.26",
-   "Market Value": "27585230.81",
-   "Shares Held": "27585230.81",
+   "Name": "Vodafone Group PLC",
+   "Ticker": "VOD",
+   "Identifier": "92857W308",
+   "Weight": "2.34",
+   "Market Value": "28529823.13",
+   "Shares Held": "2087039",
    "SEDOL": ""
   },
   {
@@ -189,7 +189,7 @@
    "Ticker": "SOFR",
    "Identifier": "032108672",
    "Weight": "2.16",
-   "Market Value": "26321454.15",
+   "Market Value": "26325400.4",
    "Shares Held": "263083",
    "SEDOL": ""
   },
@@ -198,7 +198,7 @@
    "Ticker": "NVS",
    "Identifier": "66987V109",
    "Weight": "2.12",
-   "Market Value": "25798774.44",
+   "Market Value": "25911410.82",
    "Shares Held": "168114",
    "SEDOL": ""
   },
@@ -206,8 +206,8 @@
    "Name": "Imperial Oil Ltd",
    "Ticker": "IMO",
    "Identifier": "453038408",
-   "Weight": "2.1",
-   "Market Value": "25642786.53",
+   "Weight": "2.09",
+   "Market Value": "25463979.15",
    "Shares Held": "205305",
    "SEDOL": ""
   },
@@ -215,18 +215,18 @@
    "Name": "Sasol Ltd",
    "Ticker": "SSL",
    "Identifier": "803866300",
-   "Weight": "2.05",
-   "Market Value": "24998772.98",
+   "Weight": "2.07",
+   "Market Value": "25307654.03",
    "Shares Held": "2059207",
    "SEDOL": ""
   },
   {
-   "Name": "Alibaba Group Holding Ltd",
-   "Ticker": "BABA",
-   "Identifier": "01609W102",
-   "Weight": "1.98",
-   "Market Value": "24085372.72",
-   "Shares Held": "272953",
+   "Name": "ASE Technology Holding Co Ltd",
+   "Ticker": "ASX",
+   "Identifier": "00215W100",
+   "Weight": "1.97",
+   "Market Value": "23997777.55",
+   "Shares Held": "672395",
    "SEDOL": ""
   },
   {
@@ -234,16 +234,25 @@
    "Ticker": "UL",
    "Identifier": "904767803",
    "Weight": "1.97",
-   "Market Value": "24065991.33",
+   "Market Value": "24109954.17",
    "Shares Held": "366357",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Alibaba Group Holding Ltd",
+   "Ticker": "BABA",
+   "Identifier": "01609W102",
+   "Weight": "1.95",
+   "Market Value": "23817878.78",
+   "Shares Held": "272953",
    "SEDOL": ""
   },
   {
    "Name": "Eni SpA",
    "Ticker": "E",
    "Identifier": "26874R108",
-   "Weight": "1.96",
-   "Market Value": "23914300.88",
+   "Weight": "1.93",
+   "Market Value": "23565123.28",
    "Shares Held": "436472",
    "SEDOL": ""
   },
@@ -257,20 +266,11 @@
    "SEDOL": ""
   },
   {
-   "Name": "ASE Technology Holding Co Ltd",
-   "Ticker": "ASX",
-   "Identifier": "00215W100",
-   "Weight": "1.87",
-   "Market Value": "22834534.2",
-   "Shares Held": "672395",
-   "SEDOL": ""
-  },
-  {
    "Name": "AstraZeneca PLC",
    "Ticker": "AZN",
    "Identifier": "G0593M107",
    "Weight": "1.87",
-   "Market Value": "22795892.49",
+   "Market Value": "22778772.03",
    "Shares Held": "122289",
    "SEDOL": ""
   },
@@ -279,34 +279,34 @@
    "Ticker": "CP",
    "Identifier": "13646K108",
    "Weight": "1.86",
-   "Market Value": "22692251.53",
+   "Market Value": "22689888",
    "Shares Held": "236353",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Barclays PLC",
-   "Ticker": "BCS",
-   "Identifier": "06738E204",
-   "Weight": "1.78",
-   "Market Value": "21679087.46",
-   "Shares Held": "1002733",
    "SEDOL": ""
   },
   {
    "Name": "Diageo PLC",
    "Ticker": "DEO",
    "Identifier": "25243Q205",
-   "Weight": "1.78",
-   "Market Value": "21756000",
+   "Weight": "1.79",
+   "Market Value": "21879900",
    "Shares Held": "210000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Barclays PLC",
+   "Ticker": "BCS",
+   "Identifier": "06738E204",
+   "Weight": "1.77",
+   "Market Value": "21578814.16",
+   "Shares Held": "1002733",
    "SEDOL": ""
   },
   {
    "Name": "Southern Copper Corp",
    "Ticker": "SCCO",
    "Identifier": "84265V105",
-   "Weight": "1.57",
-   "Market Value": "19081768.33",
+   "Weight": "1.58",
+   "Market Value": "19295857.08",
    "Shares Held": "126679.734",
    "SEDOL": ""
   },
@@ -315,7 +315,7 @@
    "Ticker": "MO",
    "Identifier": "02209S103",
    "Weight": "1.52",
-   "Market Value": "18561600",
+   "Market Value": "18511200",
    "Shares Held": "240000",
    "SEDOL": ""
   },
@@ -323,8 +323,8 @@
    "Name": "Grupo Cibest SA",
    "Ticker": "CIB",
    "Identifier": "40090E106",
-   "Weight": "1.5",
-   "Market Value": "18286319.3",
+   "Weight": "1.43",
+   "Market Value": "17504206.98",
    "Shares Held": "222191",
    "SEDOL": ""
   },
@@ -332,8 +332,8 @@
    "Name": "Anheuser-Busch InBev SA/NV",
    "Ticker": "BUD",
    "Identifier": "03524A108",
-   "Weight": "1.44",
-   "Market Value": "17501787.4",
+   "Weight": "1.42",
+   "Market Value": "17395366.6",
    "Shares Held": "221710",
    "SEDOL": ""
   },
@@ -341,8 +341,8 @@
    "Name": "Takeda Pharmaceutical Co Ltd",
    "Ticker": "TAK",
    "Identifier": "874060205",
-   "Weight": "1.23",
-   "Market Value": "14967967.8",
+   "Weight": "1.24",
+   "Market Value": "15148546.5",
    "Shares Held": "668810",
    "SEDOL": ""
   },
@@ -351,7 +351,7 @@
    "Ticker": "ENLAY",
    "Identifier": "29265W207",
    "Weight": "1.18",
-   "Market Value": "14347916.99",
+   "Market Value": "14361363.96",
    "Shares Held": "1344697",
    "SEDOL": ""
   },
@@ -359,8 +359,8 @@
    "Name": "Tenaris SA",
    "Ticker": "TS",
    "Identifier": "88031M109",
-   "Weight": "1.15",
-   "Market Value": "14047207.46",
+   "Weight": "1.14",
+   "Market Value": "13881153.44",
    "Shares Held": "240658",
    "SEDOL": ""
   },
@@ -368,8 +368,8 @@
    "Name": "America Movil SAB de CV",
    "Ticker": "AMX",
    "Identifier": "02390A101",
-   "Weight": "1.11",
-   "Market Value": "13490666.2",
+   "Weight": "1.08",
+   "Market Value": "13185035.05",
    "Shares Held": "536195",
    "SEDOL": ""
   },
@@ -377,8 +377,8 @@
    "Name": "Petroleo Brasileiro SA - Petrobras",
    "Ticker": "PBR",
    "Identifier": "71654V408",
-   "Weight": "1.03",
-   "Market Value": "12557260.8",
+   "Weight": "1.01",
+   "Market Value": "12318074.88",
    "Shares Held": "747456",
    "SEDOL": ""
   },
@@ -386,8 +386,8 @@
    "Name": "ICICI Bank Ltd",
    "Ticker": "IBN",
    "Identifier": "45104G104",
-   "Weight": "0.98",
-   "Market Value": "11948800",
+   "Weight": "0.96",
+   "Market Value": "11731200",
    "Shares Held": "320000",
    "SEDOL": ""
   },
@@ -395,8 +395,8 @@
    "Name": "RWE AG",
    "Ticker": "RWEOY",
    "Identifier": "74975E303",
-   "Weight": "0.84",
-   "Market Value": "10250043.76",
+   "Weight": "0.85",
+   "Market Value": "10325089.84",
    "Shares Held": "156346",
    "SEDOL": ""
   },
@@ -404,53 +404,44 @@
    "Name": "ArcelorMittal SA",
    "Ticker": "MT",
    "Identifier": "03938L203",
-   "Weight": "0.76",
-   "Market Value": "9250160.68",
+   "Weight": "0.77",
+   "Market Value": "9360354.52",
    "Shares Held": "153047",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "0.68",
-   "Market Value": "8260927.6",
-   "Shares Held": "8260927.6",
    "SEDOL": ""
   },
   {
    "Name": "TotalEnergies SE",
    "Ticker": "TTE",
    "Identifier": "F92124100",
-   "Weight": "0.64",
-   "Market Value": "7757433.32",
+   "Weight": "0.62",
+   "Market Value": "7606930.24",
    "Shares Held": "86996",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Itau Unibanco Holding SA",
-   "Ticker": "ITUB",
-   "Identifier": "465562106",
-   "Weight": "0.54",
-   "Market Value": "6636564.9",
-   "Shares Held": "902934",
    "SEDOL": ""
   },
   {
    "Name": "STMicroelectronics NV",
    "Ticker": "STM",
    "Identifier": "861012102",
-   "Weight": "0.51",
-   "Market Value": "6225254.62",
+   "Weight": "0.54",
+   "Market Value": "6585223.32",
    "Shares Held": "146926",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Itau Unibanco Holding SA",
+   "Ticker": "ITUB",
+   "Identifier": "465562106",
+   "Weight": "0.53",
+   "Market Value": "6437919.42",
+   "Shares Held": "902934",
    "SEDOL": ""
   },
   {
    "Name": "SK hynix Inc",
    "Ticker": "SKHY",
    "Identifier": "78392B206",
-   "Weight": "0.48",
-   "Market Value": "5861650.08",
+   "Weight": "0.51",
+   "Market Value": "6264978.72",
    "Shares Held": "44616",
    "SEDOL": ""
   },
@@ -458,8 +449,8 @@
    "Name": "Banco Macro SA",
    "Ticker": "BMA",
    "Identifier": "05961W105",
-   "Weight": "0.47",
-   "Market Value": "5751382.56",
+   "Weight": "0.46",
+   "Market Value": "5609345.28",
    "Shares Held": "112728",
    "SEDOL": ""
   },
@@ -468,7 +459,7 @@
    "Ticker": "RIO",
    "Identifier": "767204100",
    "Weight": "0.39",
-   "Market Value": "4699431.88",
+   "Market Value": "4790886.1",
    "Shares Held": "59774",
    "SEDOL": ""
   },
@@ -476,8 +467,8 @@
    "Name": "YPF SA",
    "Ticker": "YPF",
    "Identifier": "984245100",
-   "Weight": "0.35",
-   "Market Value": "4297584.6",
+   "Weight": "0.34",
+   "Market Value": "4091018.4",
    "Shares Held": "125955",
    "SEDOL": ""
   },
@@ -486,17 +477,17 @@
    "Ticker": "NOK",
    "Identifier": "654902204",
    "Weight": "0.28",
-   "Market Value": "3363570",
+   "Market Value": "3473160",
    "Shares Held": "421500",
    "SEDOL": ""
   },
   {
-   "Name": "AEM US 12/18/26 C190",
-   "Ticker": "AEM 261218C00190000",
-   "Identifier": "AEM 261218C00190000",
-   "Weight": "0",
-   "Market Value": "-44437.5",
-   "Shares Held": "-225",
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "0.26",
+   "Market Value": "3223683.49",
+   "Shares Held": "3223683.49",
    "SEDOL": ""
   },
   {
@@ -504,7 +495,7 @@
    "Ticker": "ASML 261218C01600000",
    "Identifier": "ASML 261218C01600000",
    "Weight": "0",
-   "Market Value": "-12937.5",
+   "Market Value": "-28875",
    "Shares Held": "-75",
    "SEDOL": ""
   },
@@ -513,7 +504,7 @@
    "Ticker": "ASX 261218C00042500",
    "Identifier": "ASX 261218C00042500",
    "Weight": "0",
-   "Market Value": "-20000.01",
+   "Market Value": "-45000",
    "Shares Held": "-2000",
    "SEDOL": ""
   },
@@ -522,7 +513,7 @@
    "Ticker": "ASX 261218C00045000",
    "Identifier": "ASX 261218C00045000",
    "Weight": "0",
-   "Market Value": "-6000.01",
+   "Market Value": "-9000",
    "Shares Held": "-1200",
    "SEDOL": ""
   },
@@ -531,7 +522,7 @@
    "Ticker": "IMO 261218C00135000",
    "Identifier": "IMO 261218C00135000",
    "Weight": "0",
-   "Market Value": "-52500",
+   "Market Value": "-41250",
    "Shares Held": "-500",
    "SEDOL": ""
   },
@@ -540,26 +531,8 @@
    "Ticker": "MT 261218C00065000",
    "Identifier": "MT 261218C00065000",
    "Weight": "0",
-   "Market Value": "-28000",
+   "Market Value": "-37000",
    "Shares Held": "-400",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NOK US 12/18/26 C8.5",
-   "Ticker": "NOK 261218C00008500",
-   "Identifier": "NOK 261218C00008500",
-   "Weight": "0",
-   "Market Value": "-51000",
-   "Shares Held": "-3000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "STM US 12/18/26 C46.5",
-   "Ticker": "STM 261218C00046500",
-   "Identifier": "STM 261218C00046500",
-   "Weight": "0",
-   "Market Value": "-49500",
-   "Shares Held": "-900",
    "SEDOL": ""
   },
   {
@@ -572,11 +545,20 @@
    "SEDOL": ""
   },
   {
+   "Name": "AEM US 12/18/26 C190",
+   "Ticker": "AEM 261218C00190000",
+   "Identifier": "AEM 261218C00190000",
+   "Weight": "-0.01",
+   "Market Value": "-75375",
+   "Shares Held": "-225",
+   "SEDOL": ""
+  },
+  {
    "Name": "CCJ US 12/18/26 C75",
    "Ticker": "CCJ 261218C00075000",
    "Identifier": "CCJ 261218C00075000",
    "Weight": "-0.01",
-   "Market Value": "-68000",
+   "Market Value": "-77000",
    "Shares Held": "-1000",
    "SEDOL": ""
   },
@@ -585,7 +567,7 @@
    "Ticker": "EMBJ 261218C00020000",
    "Identifier": "EMBJ 261218C00020000",
    "Weight": "-0.01",
-   "Market Value": "-76312.5",
+   "Market Value": "-67155",
    "Shares Held": "-1221",
    "SEDOL": ""
   },
@@ -594,8 +576,17 @@
    "Ticker": "IBN 261218C00036000",
    "Identifier": "IBN 261218C00036000",
    "Weight": "-0.01",
-   "Market Value": "-126000",
+   "Market Value": "-76000",
    "Shares Held": "-800",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NOK US 12/18/26 C8.5",
+   "Ticker": "NOK 261218C00008500",
+   "Identifier": "NOK 261218C00008500",
+   "Weight": "-0.01",
+   "Market Value": "-79500",
+   "Shares Held": "-3000",
    "SEDOL": ""
   },
   {
@@ -603,17 +594,8 @@
    "Ticker": "RIO 261218C00080000",
    "Identifier": "RIO 261218C00080000",
    "Weight": "-0.01",
-   "Market Value": "-78750",
+   "Market Value": "-111250",
    "Shares Held": "-500",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SKHY US 12/18/26 C130",
-   "Ticker": "SKHY 261218C00130000",
-   "Identifier": "SKHY 261218C00130000",
-   "Weight": "-0.01",
-   "Market Value": "-181000",
-   "Shares Held": "-200",
    "SEDOL": ""
   },
   {
@@ -621,17 +603,35 @@
    "Ticker": "STM 261218C00042000",
    "Identifier": "STM 261218C00042000",
    "Weight": "-0.01",
-   "Market Value": "-89000",
+   "Market Value": "-150000",
    "Shares Held": "-400",
    "SEDOL": ""
   },
   {
-   "Name": "ASX US 12/18/26 C35",
-   "Ticker": "ASX 261218C00035000",
-   "Identifier": "ASX 261218C00035000",
-   "Weight": "-0.02",
-   "Market Value": "-213750",
-   "Shares Held": "-1500",
+   "Name": "STM US 12/18/26 C46.5",
+   "Ticker": "STM 261218C00046500",
+   "Identifier": "STM 261218C00046500",
+   "Weight": "-0.01",
+   "Market Value": "-117000",
+   "Shares Held": "-900",
+   "SEDOL": ""
+  },
+  {
+   "Name": "TS US 12/18/26 C57.5",
+   "Ticker": "TS 261218C00057500",
+   "Identifier": "TS 261218C00057500",
+   "Weight": "-0.01",
+   "Market Value": "-156000",
+   "Shares Held": "-1200",
+   "SEDOL": ""
+  },
+  {
+   "Name": "YPF US 12/18/26 C33",
+   "Ticker": "YPF 261218C00033000",
+   "Identifier": "YPF 261218C00033000",
+   "Weight": "-0.01",
+   "Market Value": "-120000",
+   "Shares Held": "-1000",
    "SEDOL": ""
   },
   {
@@ -639,43 +639,43 @@
    "Ticker": "MT 261218C00060000",
    "Identifier": "MT 261218C00060000",
    "Weight": "-0.02",
-   "Market Value": "-267500",
+   "Market Value": "-282500",
    "Shares Held": "-1000",
    "SEDOL": ""
   },
   {
-   "Name": "TS US 12/18/26 C57.5",
-   "Ticker": "TS 261218C00057500",
-   "Identifier": "TS 261218C00057500",
+   "Name": "SKHY US 12/18/26 C130",
+   "Ticker": "SKHY 261218C00130000",
+   "Identifier": "SKHY 261218C00130000",
    "Weight": "-0.02",
-   "Market Value": "-237000",
-   "Shares Held": "-1200",
+   "Market Value": "-297500",
+   "Shares Held": "-200",
+   "SEDOL": ""
+  },
+  {
+   "Name": "ASX US 12/18/26 C35",
+   "Ticker": "ASX 261218C00035000",
+   "Identifier": "ASX 261218C00035000",
+   "Weight": "-0.03",
+   "Market Value": "-341250",
+   "Shares Held": "-1500",
    "SEDOL": ""
   },
   {
    "Name": "WPM US 12/18/26 C135",
    "Ticker": "WPM 261218C00135000",
    "Identifier": "WPM 261218C00135000",
-   "Weight": "-0.02",
-   "Market Value": "-258750",
+   "Weight": "-0.03",
+   "Market Value": "-391000",
    "Shares Held": "-575",
-   "SEDOL": ""
-  },
-  {
-   "Name": "YPF US 12/18/26 C33",
-   "Ticker": "YPF 261218C00033000",
-   "Identifier": "YPF 261218C00033000",
-   "Weight": "-0.02",
-   "Market Value": "-247500",
-   "Shares Held": "-1000",
    "SEDOL": ""
   },
   {
    "Name": "ASML US 12/18/26 C1300",
    "Ticker": "ASML 261218C01300000",
    "Identifier": "ASML 261218C01300000",
-   "Weight": "-0.03",
-   "Market Value": "-316250",
+   "Weight": "-0.04",
+   "Market Value": "-490500",
    "Shares Held": "-50",
    "SEDOL": ""
   },
@@ -684,16 +684,16 @@
    "Ticker": "SCCO 261218C00145000",
    "Identifier": "SCCO 261218C00145000",
    "Weight": "-0.05",
-   "Market Value": "-579000",
+   "Market Value": "-666000",
    "Shares Held": "-600",
    "SEDOL": ""
   },
   {
-   "Name": "SASOL LT CLL OPT 12/26 10",
+   "Name": "SSL US 12/18/26 C10",
    "Ticker": "SSL 261218C00010000",
    "Identifier": "SSL 261218C00010000",
    "Weight": "-0.08",
-   "Market Value": "-987500",
+   "Market Value": "-1025000",
    "Shares Held": "-5000",
    "SEDOL": ""
   }

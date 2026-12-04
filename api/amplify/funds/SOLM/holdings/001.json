@@ -2,7 +2,7 @@
  "ticker": "SOLM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 10,
+ "totalRows": 9,
  "headers": [
   "Name",
   "Ticker",
@@ -17,7 +17,7 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "48.78",
+   "Weight": "51.48",
    "Market Value": "750709.04",
    "Shares Held": "750709.04",
    "SEDOL": ""
@@ -26,8 +26,8 @@
    "Name": "United States Treasury Bill 02/16/2027",
    "Ticker": "-",
    "Identifier": "912797WZ6",
-   "Weight": "16.11",
-   "Market Value": "247833.33",
+   "Weight": "17",
+   "Market Value": "247863.25",
    "Shares Held": "250000",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "United States Treasury Bill 03/02/2027",
    "Ticker": "-",
    "Identifier": "912797XB8",
-   "Weight": "16.08",
-   "Market Value": "247419.93",
+   "Weight": "16.97",
+   "Market Value": "247445.45",
    "Shares Held": "250000",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "United States Treasury Bill 02/23/2027",
    "Ticker": "-",
    "Identifier": "912797XA0",
-   "Weight": "12.87",
-   "Market Value": "198106.03",
+   "Weight": "13.59",
+   "Market Value": "198128",
    "Shares Held": "200000",
    "SEDOL": ""
   },
@@ -53,26 +53,17 @@
    "Name": "BSOL 02/19/2027 9.95 C",
    "Ticker": "2BSOL 270219C00009950",
    "Identifier": "2BSOL 270219C00009950",
-   "Weight": "12.07",
-   "Market Value": "185719.68",
+   "Weight": "10.15",
+   "Market Value": "147990.24",
    "Shares Held": "1368",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Bill 12/03/2026",
-   "Ticker": "-",
-   "Identifier": "912797VA2",
-   "Weight": "9.75",
-   "Market Value": "150000",
-   "Shares Held": "150000",
    "SEDOL": ""
   },
   {
    "Name": "Grayscale Solana Staking ETF",
    "Ticker": "GSOL",
    "Identifier": "38965D104",
-   "Weight": "6.97",
-   "Market Value": "107191.56",
+   "Weight": "6.95",
+   "Market Value": "101394",
    "Shares Held": "19650",
    "SEDOL": ""
   },
@@ -80,27 +71,27 @@
    "Name": "BSOL 12/08/2026 10.89 C",
    "Ticker": "2BSOL 261208C00010890",
    "Identifier": "2BSOL 261208C00010890",
-   "Weight": "-0.71",
-   "Market Value": "-10889.75",
+   "Weight": "-0.32",
+   "Market Value": "-4644",
    "Shares Held": "-1075",
-   "SEDOL": ""
-  },
-  {
-   "Name": "BSOL 02/19/2027 9.95 P",
-   "Ticker": "2BSOL 270219P00009950",
-   "Identifier": "2BSOL 270219P00009950",
-   "Weight": "-10.4",
-   "Market Value": "-160083.36",
-   "Shares Held": "-1368",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-11.51",
-   "Market Value": "-177106.51",
-   "Shares Held": "-177106.51",
+   "Weight": "-1.87",
+   "Market Value": "-27252.76",
+   "Shares Held": "-27252.76",
+   "SEDOL": ""
+  },
+  {
+   "Name": "BSOL 02/19/2027 9.95 P",
+   "Ticker": "2BSOL 270219P00009950",
+   "Identifier": "2BSOL 270219P00009950",
+   "Weight": "-13.94",
+   "Market Value": "-203243.76",
+   "Shares Held": "-1368",
    "SEDOL": ""
   }
  ]
