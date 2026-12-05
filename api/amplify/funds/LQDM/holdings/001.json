@@ -2,7 +2,7 @@
  "ticker": "LQDM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 3,
+ "totalRows": 4,
  "headers": [
   "Name",
   "Ticker",
@@ -17,27 +17,36 @@
    "Name": "iShares iBoxx USD Investment Grade Corporate Bond ETF",
    "Ticker": "LQD",
    "Identifier": "464287242",
-   "Weight": "99.6",
-   "Market Value": "6336053.01",
-   "Shares Held": "61533",
+   "Weight": "100.13",
+   "Market Value": "6386839.36",
+   "Shares Held": "61864",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "0.35",
+   "Market Value": "22109.49",
+   "Shares Held": "22109.49",
+   "SEDOL": ""
+  },
+  {
+   "Name": "LQD 12/11/2026 103.24 C",
+   "Ticker": "4LQD 261211C00103240",
+   "Identifier": "4LQD 261211C00103240",
+   "Weight": "-0.14",
+   "Market Value": "-8640",
+   "Shares Held": "-216",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.41",
-   "Market Value": "25947.95",
-   "Shares Held": "25947.95",
-   "SEDOL": ""
-  },
-  {
-   "Name": "LQD 12/04/2026 103.6 C",
-   "Ticker": "4LQD 261204C00103600",
-   "Identifier": "4LQD 261204C00103600",
-   "Weight": "-0.01",
-   "Market Value": "-694.12",
-   "Shares Held": "-268",
+   "Weight": "-0.35",
+   "Market Value": "-22020.1",
+   "Shares Held": "-22020.1",
    "SEDOL": ""
   }
  ]
