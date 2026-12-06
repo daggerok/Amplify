@@ -761,6 +761,27 @@ describe('pipeline', () => {
 });
 
 describe('pipeline 2', () => {
+  test('ranges.json (shared price-ranges block) comes from the Yahoo daily chart of the run: nine windows, a rerun and a failed chart change nothing', async () => {
+    const w = baseWorld();
+    stubWorld(w);
+    const first = await runLogged({});
+    const dir = first.dir;
+    try {
+      const ranges = JSON.parse(readFileSync(join(dir, 'ranges.json'), 'utf8'));
+      expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AAA', 'BBB', 'CCC']]);
+      expect(ranges.ranges.AAA).toEqual({ asOf: '2026-09-30', close: 11.002, since: '2024-01-02', low: [10.995, 10.971, 10.91, 10.818, 10.637, 10.272, null, null, null], high: [11.002, 11.002, 11.002, 11.002, 11.002, 11.002, null, null, null] });
+      const before = readFileSync(join(dir, 'ranges.json'), 'utf8');
+      stubWorld(w);
+      await runLogged({}, dir);
+      expect(readFileSync(join(dir, 'ranges.json'), 'utf8')).toBe(before);
+      // a failed chart keeps the published entry of the fund
+      w.fail = url => url.includes('/chart/BBB') ? 500 : 0;
+      stubWorld(w);
+      await runLogged({}, dir);
+      expect(readFileSync(join(dir, 'ranges.json'), 'utf8')).toBe(before);
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+  });
+
   test('a renamed Firestore weight field fails the holdings guard: the fund stays exactly as published, the others update, exit 1', async () => {
     const w = baseWorld();
     stubWorld(w);
