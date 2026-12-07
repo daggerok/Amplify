@@ -2,7 +2,7 @@
  "ticker": "QDVO",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 574,
+ "totalRows": 575,
  "headers": [
   "Date",
   "Close",
@@ -3453,6 +3453,12 @@
    "Close": "27.08",
    "Adj Close": "27.08",
    "Volume": "104900"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "26.6301",
+   "Adj Close": "26.63",
+   "Volume": "169652"
   }
  ]
 }

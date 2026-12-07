@@ -2,7 +2,7 @@
  "ticker": "XRPM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 263,
+ "totalRows": 264,
  "headers": [
   "Date",
   "Close",
@@ -1587,6 +1587,12 @@
    "Close": "4.108",
    "Adj Close": "4.11",
    "Volume": "19100"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "4.1999",
+   "Adj Close": "4.2",
+   "Volume": "23595"
   }
  ]
 }

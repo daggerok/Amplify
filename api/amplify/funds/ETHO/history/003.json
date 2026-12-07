@@ -2,7 +2,7 @@
  "ticker": "ETHO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2776,
+ "totalRows": 2777,
  "headers": [
   "Date",
   "Close",
@@ -4665,6 +4665,12 @@
    "Close": "79.513",
    "Adj Close": "79.51",
    "Volume": "1000"
+  },
+  {
+   "Date": "Dec 07 2026",
+   "Close": "78.394997",
+   "Adj Close": "78.39",
+   "Volume": "5103"
   }
  ]
 }
