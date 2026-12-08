@@ -770,15 +770,22 @@ describe('pipeline 2', () => {
       const ranges = JSON.parse(readFileSync(join(dir, 'ranges.json'), 'utf8'));
       expect([ranges.windows, ranges.counts, Object.keys(ranges.ranges)]).toEqual([['1W', '1M', '1Q', '6M', '1Y', '2Y', '3Y', '5Y', '10Y'], { symbols: 3 }, ['AAA', 'BBB', 'CCC']]);
       expect(ranges.ranges.AAA).toEqual({ asOf: '2026-09-30', close: 11.002, since: '2024-01-02', low: [10.995, 10.971, 10.91, 10.818, 10.637, 10.272, null, null, null], high: [11.002, 11.002, 11.002, 11.002, 11.002, 11.002, null, null, null] });
+      const candles = JSON.parse(readFileSync(join(dir, 'candles.json'), 'utf8'));
+      expect([candles.timeframes, candles.counts, Object.keys(candles.candles)]).toEqual([['D', 'W', 'M', 'Q', 'Y'], { symbols: 3 }, ['AAA', 'BBB', 'CCC']]);
+      // one close a calendar day rising 0.001: every candle's low is its first bar and its high and close its last, W starts on Mondays, ath is the close of 07-31 and 08-31
+      expect(candles.candles.AAA).toEqual({ asOf: '2026-09-30', close: 11.002, since: '2024-01-02', D: [['2026-09-28', 11, 11, 11], ['2026-09-29', 11.001, 11.001, 11.001], ['2026-09-30', 11.002, 11.002, 11.002]], W: [['2026-09-14', 10.986, 10.992, 10.992], ['2026-09-21', 10.993, 10.999, 10.999], ['2026-09-28', 11, 11.002, 11.002]], M: [['2026-07-01', 10.911, 10.941, 10.941], ['2026-08-01', 10.942, 10.972, 10.972], ['2026-09-01', 10.973, 11.002, 11.002]], Q: [['2026-01-01', 10.73, 10.819, 10.819], ['2026-04-01', 10.82, 10.91, 10.91], ['2026-07-01', 10.911, 11.002, 11.002]], Y: [['2024-01-01', 10, 10.364, 10.364], ['2025-01-01', 10.365, 10.729, 10.729], ['2026-01-01', 10.73, 11.002, 11.002]], ath: [[10.941, '2026-07-31'], [10.972, '2026-08-31']] });
       const before = readFileSync(join(dir, 'ranges.json'), 'utf8');
+      const candlesBefore = readFileSync(join(dir, 'candles.json'), 'utf8');
       stubWorld(w);
       await runLogged({}, dir);
       expect(readFileSync(join(dir, 'ranges.json'), 'utf8')).toBe(before);
+      expect(readFileSync(join(dir, 'candles.json'), 'utf8')).toBe(candlesBefore);
       // a failed chart keeps the published entry of the fund
       w.fail = url => url.includes('/chart/BBB') ? 500 : 0;
       stubWorld(w);
       await runLogged({}, dir);
       expect(readFileSync(join(dir, 'ranges.json'), 'utf8')).toBe(before);
+      expect(readFileSync(join(dir, 'candles.json'), 'utf8')).toBe(candlesBefore);
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
 
