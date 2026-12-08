@@ -2,7 +2,7 @@
  "ticker": "LQDM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 4,
+ "totalRows": 3,
  "headers": [
   "Name",
   "Ticker",
@@ -18,35 +18,26 @@
    "Ticker": "LQD",
    "Identifier": "464287242",
    "Weight": "100.13",
-   "Market Value": "6386839.36",
+   "Market Value": "6384983.44",
    "Shares Held": "61864",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0.35",
-   "Market Value": "22109.49",
-   "Shares Held": "22109.49",
-   "SEDOL": ""
-  },
-  {
-   "Name": "LQD 12/11/2026 103.24 C",
-   "Ticker": "4LQD 261211C00103240",
-   "Identifier": "4LQD 261211C00103240",
-   "Weight": "-0.14",
-   "Market Value": "-8640",
-   "Shares Held": "-216",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-0.35",
-   "Market Value": "-22020.1",
-   "Shares Held": "-22020.1",
+   "Weight": "0",
+   "Market Value": "5.44",
+   "Shares Held": "5.44",
+   "SEDOL": ""
+  },
+  {
+   "Name": "LQD 12/11/2026 103.24 C",
+   "Ticker": "4LQD 261211C00103240",
+   "Identifier": "4LQD 261211C00103240",
+   "Weight": "-0.13",
+   "Market Value": "-8309.52",
+   "Shares Held": "-216",
    "SEDOL": ""
   }
  ]

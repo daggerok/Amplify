@@ -2,7 +2,7 @@
  "ticker": "BNAV",
  "page": 1,
  "pageSize": 250,
- "totalRows": 5,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -17,26 +17,35 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "88.04",
-   "Market Value": "1957842.94",
-   "Shares Held": "1957842.94",
+   "Weight": "84.82",
+   "Market Value": "1858850.23",
+   "Shares Held": "1858850.23",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 02/16/2027",
    "Ticker": "-",
    "Identifier": "912797WZ6",
-   "Weight": "37.91",
-   "Market Value": "843026.23",
+   "Weight": "38.47",
+   "Market Value": "843106.54",
    "Shares Held": "850000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Bill 03/04/2027",
+   "Ticker": "-",
+   "Identifier": "912797WD5",
+   "Weight": "4.52",
+   "Market Value": "98988.01",
+   "Shares Held": "100000",
    "SEDOL": ""
   },
   {
    "Name": "MBTX 03/19/2027 143.59 C",
    "Ticker": "4MBTX 270319C00143590",
    "Identifier": "4MBTX 270319C00143590",
-   "Weight": "4.54",
-   "Market Value": "101029.95",
+   "Weight": "3.49",
+   "Market Value": "76399.2",
    "Shares Held": "135",
    "SEDOL": ""
   },
@@ -44,17 +53,17 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-9.9",
-   "Market Value": "-220059.78",
-   "Shares Held": "-220059.78",
+   "Weight": "-10.04",
+   "Market Value": "-220079.08",
+   "Shares Held": "-220079.08",
    "SEDOL": ""
   },
   {
    "Name": "MBTX 03/19/2027 143.59 P",
    "Ticker": "4MBTX 270319P00143590",
    "Identifier": "4MBTX 270319P00143590",
-   "Weight": "-20.56",
-   "Market Value": "-457215.3",
+   "Weight": "-21.24",
+   "Market Value": "-465463.8",
    "Shares Held": "-135",
    "SEDOL": ""
   }
