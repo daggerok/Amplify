@@ -869,7 +869,9 @@ describe('pipeline 2', () => {
       expect(rowOf(dir, 'CCC')).toMatchObject({ dataFile: './funds/CCC/meta.json', name: 'CCC Fund', asOfDate: 'Sep 30 2026', holdings: 2 });
       const scratch = (await runLogged({})).dir;
       try {
-        const published = (root: string) => ({ ...snapshot(root), 'index.json': readIndex(root).funds });
+        // generatedAt is the clock of each run (to the second): the two runs may fall in different seconds
+        const runTime = (text: string) => text.replace(/"generatedAt": ?"[^"]*"/g, '"generatedAt": "<run time>"');
+        const published = (root: string) => ({ ...Object.fromEntries(Object.entries(snapshot(root)).map(([path, text]) => [path, runTime(text)])), 'index.json': readIndex(root).funds });
         expect(published(dir)).toEqual(published(scratch));
       } finally { rmSync(scratch, { recursive: true, force: true }); }
     } finally { rmSync(dir, { recursive: true, force: true }); }
