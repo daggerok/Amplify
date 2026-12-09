@@ -2,7 +2,7 @@
  "ticker": "EHY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 7,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -17,7 +17,7 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "70.62",
+   "Weight": "71.85",
    "Market Value": "2036042.42",
    "Shares Held": "2036042.42",
    "SEDOL": ""
@@ -26,8 +26,8 @@
    "Name": "United States Treasury Bill 03/02/2027",
    "Ticker": "-",
    "Identifier": "912797XB8",
-   "Weight": "29.2",
-   "Market Value": "841687.36",
+   "Weight": "29.7",
+   "Market Value": "841764.66",
    "Shares Held": "850000",
    "SEDOL": ""
   },
@@ -35,44 +35,35 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "22.08",
-   "Market Value": "636657.03",
-   "Shares Held": "636657.03",
+   "Weight": "23.58",
+   "Market Value": "668216.61",
+   "Shares Held": "668216.61",
    "SEDOL": ""
   },
   {
    "Name": "ETHA 02/19/2027 40.3 C",
    "Ticker": "4ETHA 270219C00040300",
    "Identifier": "4ETHA 270219C00040300",
-   "Weight": "6.31",
-   "Market Value": "181907.92",
+   "Weight": "5.53",
+   "Market Value": "156693.32",
    "Shares Held": "907",
    "SEDOL": ""
   },
   {
-   "Name": "ETHA 12/08/2026 39.02 C",
-   "Ticker": "4ETHA 261208C00039020",
-   "Identifier": "4ETHA 261208C00039020",
-   "Weight": "0",
-   "Market Value": "-22.32",
-   "Shares Held": "-72",
-   "SEDOL": ""
-  },
-  {
-   "Name": "ETHA 12/08/2026 40.47 C",
-   "Ticker": "4ETHA 261208C00040470",
-   "Identifier": "4ETHA 261208C00040470",
-   "Weight": "0",
-   "Market Value": "-116.9",
-   "Shares Held": "-835",
+   "Name": "ETHA 12/15/2026 35.33 C",
+   "Ticker": "4ETHA 261215C00035330",
+   "Identifier": "4ETHA 261215C00035330",
+   "Weight": "-1.15",
+   "Market Value": "-32652",
+   "Shares Held": "-907",
    "SEDOL": ""
   },
   {
    "Name": "ETHA 02/19/2027 40.3 P",
    "Ticker": "4ETHA 270219P00040300",
    "Identifier": "4ETHA 270219P00040300",
-   "Weight": "-28.2",
-   "Market Value": "-813016.66",
+   "Weight": "-29.55",
+   "Market Value": "-837297.05",
    "Shares Held": "-907",
    "SEDOL": ""
   }

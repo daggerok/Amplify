@@ -17,8 +17,8 @@
    "Name": "Williams Cos Inc/The",
    "Ticker": "WMB",
    "Identifier": "969457100",
-   "Weight": "8.7",
-   "Market Value": "873257.7",
+   "Weight": "8.76",
+   "Market Value": "884565.9",
    "Shares Held": "12030",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "Solaris Energy Infrastructure Inc",
    "Ticker": "SEI",
    "Identifier": "83418M103",
-   "Weight": "8.42",
-   "Market Value": "845171.55",
+   "Weight": "8.32",
+   "Market Value": "839610.36",
    "Shares Held": "12933",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "Kinder Morgan Inc",
    "Ticker": "KMI",
    "Identifier": "49456B101",
-   "Weight": "7.9",
-   "Market Value": "792720",
+   "Weight": "7.91",
+   "Market Value": "798480",
    "Shares Held": "24000",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "Bloom Energy Corp",
    "Ticker": "BE",
    "Identifier": "093712107",
-   "Weight": "6.6",
-   "Market Value": "661965.3",
+   "Weight": "6.34",
+   "Market Value": "639828.6",
    "Shares Held": "3390",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "MPLX LP",
    "Ticker": "MPLX",
    "Identifier": "55336V100",
-   "Weight": "5.85",
-   "Market Value": "586838.7",
+   "Weight": "6.02",
+   "Market Value": "608036.1",
    "Shares Held": "10290",
    "SEDOL": ""
   },
@@ -62,36 +62,45 @@
    "Name": "Targa Resources Corp",
    "Ticker": "TRGP",
    "Identifier": "87612G101",
-   "Weight": "5.18",
-   "Market Value": "519758.4",
+   "Weight": "5.24",
+   "Market Value": "528578.4",
    "Shares Held": "1680",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Enbridge Inc",
-   "Ticker": "ENB",
-   "Identifier": "29250N105",
-   "Weight": "4.53",
-   "Market Value": "454115.43",
-   "Shares Held": "9369",
    "SEDOL": ""
   },
   {
    "Name": "Plains GP Holdings LP",
    "Ticker": "PAGP",
    "Identifier": "72651A207",
-   "Weight": "4.52",
-   "Market Value": "453165.9",
+   "Weight": "4.55",
+   "Market Value": "458762.7",
    "Shares Held": "17490",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Enbridge Inc",
+   "Ticker": "ENB",
+   "Identifier": "29250N105",
+   "Weight": "4.52",
+   "Market Value": "456363.99",
+   "Shares Held": "9369",
    "SEDOL": ""
   },
   {
    "Name": "Energy Transfer LP",
    "Ticker": "ET",
    "Identifier": "29273V100",
-   "Weight": "4.45",
-   "Market Value": "445992.9",
+   "Weight": "4.46",
+   "Market Value": "449770.5",
    "Shares Held": "23610",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cheniere Energy Inc",
+   "Ticker": "LNG",
+   "Identifier": "16411R208",
+   "Weight": "4.45",
+   "Market Value": "449590.2",
+   "Shares Held": "1380",
    "SEDOL": ""
   },
   {
@@ -99,25 +108,16 @@
    "Ticker": "TRP",
    "Identifier": "87807B107",
    "Weight": "4.42",
-   "Market Value": "443489.4",
+   "Market Value": "445820.4",
    "Shares Held": "6660",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cheniere Energy Inc",
-   "Ticker": "LNG",
-   "Identifier": "16411R208",
-   "Weight": "4.41",
-   "Market Value": "442372.8",
-   "Shares Held": "1380",
    "SEDOL": ""
   },
   {
    "Name": "Western Midstream Partners LP",
    "Ticker": "WES",
    "Identifier": "958669103",
-   "Weight": "3.99",
-   "Market Value": "400600.2",
+   "Weight": "4.01",
+   "Market Value": "405140.4",
    "Shares Held": "9660",
    "SEDOL": ""
   },
@@ -126,7 +126,7 @@
    "Ticker": "DTM",
    "Identifier": "23345M107",
    "Weight": "3.63",
-   "Market Value": "364140",
+   "Market Value": "366810",
    "Shares Held": "3000",
    "SEDOL": ""
   },
@@ -134,35 +134,35 @@
    "Name": "GE Vernova Inc",
    "Ticker": "GEV",
    "Identifier": "36828A101",
-   "Weight": "3.06",
-   "Market Value": "307196.4",
+   "Weight": "3.08",
+   "Market Value": "310611",
    "Shares Held": "420",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Kodiak Gas Services Inc",
-   "Ticker": "KGS",
-   "Identifier": "50012A108",
-   "Weight": "2.97",
-   "Market Value": "297924",
-   "Shares Held": "6600",
    "SEDOL": ""
   },
   {
    "Name": "Archrock Inc",
    "Ticker": "AROC",
    "Identifier": "03957W106",
-   "Weight": "2.96",
-   "Market Value": "296478",
+   "Weight": "2.99",
+   "Market Value": "302233.8",
    "Shares Held": "10860",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Kodiak Gas Services Inc",
+   "Ticker": "KGS",
+   "Identifier": "50012A108",
+   "Weight": "2.96",
+   "Market Value": "298584",
+   "Shares Held": "6600",
    "SEDOL": ""
   },
   {
    "Name": "Venture Global Inc",
    "Ticker": "VG",
    "Identifier": "92333F101",
-   "Weight": "2.92",
-   "Market Value": "293185.2",
+   "Weight": "2.84",
+   "Market Value": "286413.6",
    "Shares Held": "25080",
    "SEDOL": ""
   },
@@ -171,44 +171,44 @@
    "Ticker": "KNTK",
    "Identifier": "02215L209",
    "Weight": "2.11",
-   "Market Value": "211716",
+   "Market Value": "213336",
    "Shares Held": "3600",
-   "SEDOL": ""
-  },
-  {
-   "Name": "PPL Corp",
-   "Ticker": "PPL",
-   "Identifier": "69351T106",
-   "Weight": "2.06",
-   "Market Value": "206239.8",
-   "Shares Held": "5790",
    "SEDOL": ""
   },
   {
    "Name": "Golar LNG Ltd",
    "Ticker": "GLNG",
    "Identifier": "G9456A100",
-   "Weight": "1.95",
-   "Market Value": "195762",
+   "Weight": "2.02",
+   "Market Value": "203583",
    "Shares Held": "4740",
    "SEDOL": ""
   },
   {
-   "Name": "FLEX LNG Ltd",
-   "Ticker": "FLNG",
-   "Identifier": "G35947202",
-   "Weight": "1.93",
-   "Market Value": "194058.6",
-   "Shares Held": "8430",
+   "Name": "PPL Corp",
+   "Ticker": "PPL",
+   "Identifier": "69351T106",
+   "Weight": "2.02",
+   "Market Value": "204039.6",
+   "Shares Held": "5790",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "1.87",
-   "Market Value": "187737.33",
-   "Shares Held": "187737.33",
+   "Weight": "2",
+   "Market Value": "201665.41",
+   "Shares Held": "201665.41",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FLEX LNG Ltd",
+   "Ticker": "FLNG",
+   "Identifier": "G35947202",
+   "Weight": "1.94",
+   "Market Value": "195491.7",
+   "Shares Held": "8430",
    "SEDOL": ""
   },
   {
@@ -216,7 +216,7 @@
    "Ticker": "WOR",
    "Identifier": "981811102",
    "Weight": "1.8",
-   "Market Value": "180465",
+   "Market Value": "181800.6",
    "Shares Held": "3180",
    "SEDOL": ""
   },
@@ -224,8 +224,8 @@
    "Name": "Air Products and Chemicals Inc",
    "Ticker": "APD",
    "Identifier": "009158106",
-   "Weight": "1.69",
-   "Market Value": "169576.2",
+   "Weight": "1.66",
+   "Market Value": "167697",
    "Shares Held": "540",
    "SEDOL": ""
   },
@@ -234,7 +234,7 @@
    "Ticker": "PR",
    "Identifier": "71424F105",
    "Weight": "0.97",
-   "Market Value": "97470",
+   "Market Value": "98145",
    "Shares Held": "4500",
    "SEDOL": ""
   },
@@ -242,8 +242,8 @@
    "Name": "ONEOK Inc",
    "Ticker": "OKE",
    "Identifier": "30609A109",
-   "Weight": "0.88",
-   "Market Value": "88320",
+   "Weight": "0.89",
+   "Market Value": "89846.4",
    "Shares Held": "960",
    "SEDOL": ""
   },
@@ -251,9 +251,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.22",
-   "Market Value": "22023.94",
-   "Shares Held": "22023.94",
+   "Weight": "0.08",
+   "Market Value": "7970.72",
+   "Shares Held": "7970.72",
    "SEDOL": ""
   }
  ]
