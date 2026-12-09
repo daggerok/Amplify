@@ -1136,10 +1136,10 @@ describe('pipeline 4', () => {
       windowed(300, 1, 1);
       await runLogged({ TICKERS: 'AAA', HISTORY_RANGE: '1y' }, dir);
       expect(snapshot(dir)).toEqual(first);
-      // the closes did not join (doubled): no answer to merge, the fund is kept exactly as published
+      // the closes did not join (doubled): the history stays as published and the fund is no longer failed
       windowed(300, 1, 2);
       const broken = await runLogged({ TICKERS: 'AAA', HISTORY_RANGE: '1y' }, dir);
-      expect(broken.lines.some((line) => /\] AAA +kept .*chart does not join/.test(line))).toBe(true);
+      expect(broken.lines.some((line) => /^\[ chart    \] AAA: .*kept the published history/.test(line))).toBe(true); // no longer a failed fund (joinWindowedChart)
       expect(snapshot(dir)).toEqual(first);
       // a truncated default-range (`max`) answer never shrinks the history either (Yahoo served 2 bars for Franklin DVAL and USFI on 2026-10-29):
       // one that joins the published days keeps them all, one that does not join keeps the fund as published
@@ -1239,6 +1239,30 @@ describe('pipeline 5', () => {
       w.fail = () => 0;
       stubWorld(w);
       expect(newFunds((await runLogged({}, dir)).lines)).toEqual(['NEW FUNDS: DDD']);
+    } finally { rmSync(dir, { recursive: true, force: true }); }
+  });
+
+  test('a chart that does not join is asked once more from the last published day minus 10 days: not joined twice keeps the history and updates the fund', async () => {
+    const w = baseWorld();
+    stubWorld(w);
+    const { dir } = await runLogged({ TICKERS: 'AAA' });
+    try {
+      const history = () => readFileSync(join(dir, 'funds/AAA/history/001.json'), 'utf8');
+      const published = history();
+      const meta = JSON.stringify(readMeta(dir, 'AAA'));
+      // Yahoo answers ONE bar 13 days after the last published day, the retry too: no overlap twice; the issuer NAV changes
+      w.yahoo = { from: '2026-10-13', to: '2026-10-13', divs: [] };
+      w.nav = 10.6;
+      const calls = stubWorld(w);
+      const run = await runLogged({ TICKERS: 'AAA' }, dir);
+      expect(run.code).toBe(0);
+      expect(history()).toBe(published);
+      expect(JSON.stringify(readMeta(dir, 'AAA'))).not.toBe(meta);
+      const from = Date.parse('2026-09-20T00:00:00Z') / 1000; // last published day Sep 30 minus 10 days
+      expect(calls.some((url) => url.includes('/chart/AAA?') && url.includes(`period1=${from}&`))).toBe(true);
+      const lines = run.lines.filter((line) => line.startsWith('[ chart    ] AAA:'));
+      expect(lines).toHaveLength(1);
+      expect(lines[0]).toContain('kept the published history');
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
 });
