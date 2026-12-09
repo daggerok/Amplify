@@ -2,7 +2,7 @@
  "ticker": "GAMR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2703,
+ "totalRows": 2704,
  "headers": [
   "Date",
   "Close",
@@ -4227,6 +4227,12 @@
    "Close": "93.228996",
    "Adj Close": "93.23",
    "Volume": "400"
+  },
+  {
+   "Date": "Dec 09 2026",
+   "Close": "94.120499",
+   "Adj Close": "94.12",
+   "Volume": "396"
   }
  ]
 }
