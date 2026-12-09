@@ -236,7 +236,7 @@ describe('controls', () => {
     expect(resolveControls(defaults, {}, {}, {})).toEqual(defaults);
     const config = readConfig(resolveControls(defaults));
     expect([config.maxFetches, config.requestSleepSeconds, config.concurrency, config.holdingsPageSize, config.historyPageSize, config.maxRetries]).toEqual([0, 0, 6, 250, 1000, 2]);
-    expect([config.historyRange, config.skipYahoo, config.edgarFallback, config.secUa]).toEqual(['max', false, true, 'daggerok ETF feed daggerok@gmail.com']);
+    expect([config.historyRange, config.skipYahoo, config.edgarFallback, config.secUa]).toEqual(['max', false, true, '']);
     expect(config.tickers).toEqual([]); expect(config.categories).toEqual([]);
     expect([config.aumRange, config.terRange, config.dividendYieldRange, config.secYieldRange]).toEqual([undefined, undefined, undefined, undefined]);
     expect(config.performanceRanges).toEqual({}); expect(config.totalReturnRanges).toEqual({});
