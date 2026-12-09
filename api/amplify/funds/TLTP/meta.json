@@ -36,23 +36,23 @@
   "net": 0.39
  },
  "nav": {
-  "display": "$19.14",
-  "value": 19.1421,
-  "asOfDate": "Dec 07 2026"
+  "display": "$19.13",
+  "value": 19.1271,
+  "asOfDate": "Dec 08 2026"
  },
  "marketPrice": {
-  "display": "$19.15",
-  "value": 19.149,
-  "asOfDate": "Dec 07 2026"
+  "display": "$19.10",
+  "value": 19.099,
+  "asOfDate": "Dec 08 2026"
  },
  "premiumDiscount": {
-  "display": "0.04%",
-  "value": 0.036
+  "display": "-0.15%",
+  "value": -0.1469
  },
  "aum": {
-  "display": "$43,835,442",
-  "value": 43835442.49,
-  "asOfDate": "Dec 07 2026",
+  "display": "$43,801,017",
+  "value": 43801017.32,
+  "asOfDate": "Dec 08 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
@@ -215,8 +215,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 528,
-  "asOf": "Dec 07 2026",
+  "totalRows": 529,
+  "asOf": "Dec 08 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

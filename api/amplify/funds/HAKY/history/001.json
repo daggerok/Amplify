@@ -2,7 +2,7 @@
  "ticker": "HAKY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 222,
+ "totalRows": 223,
  "headers": [
   "Date",
   "Close",
@@ -1341,6 +1341,12 @@
    "Close": "33.279999",
    "Adj Close": "33.28",
    "Volume": "52700"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "34.9035",
+   "Adj Close": "34.9",
+   "Volume": "50405"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "IPAY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2866,
+ "totalRows": 2867,
  "headers": [
   "Date",
   "Close",
@@ -5205,6 +5205,12 @@
    "Close": "48.18",
    "Adj Close": "48.18",
    "Volume": "25700"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "48.09",
+   "Adj Close": "48.09",
+   "Volume": "21686"
   }
  ]
 }

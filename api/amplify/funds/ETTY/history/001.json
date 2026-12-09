@@ -2,7 +2,7 @@
  "ticker": "ETTY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 292,
+ "totalRows": 293,
  "headers": [
   "Date",
   "Close",
@@ -1761,6 +1761,12 @@
    "Close": "4.665",
    "Adj Close": "4.66",
    "Volume": "11100"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "4.5899",
+   "Adj Close": "4.59",
+   "Volume": "5820"
   }
  ]
 }

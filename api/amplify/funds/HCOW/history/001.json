@@ -2,7 +2,7 @@
  "ticker": "HCOW",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 807,
+ "totalRows": 808,
  "headers": [
   "Date",
   "Close",
@@ -4851,6 +4851,12 @@
    "Close": "25.535",
    "Adj Close": "25.53",
    "Volume": "6400"
+  },
+  {
+   "Date": "Dec 08 2026",
+   "Close": "25.667299",
+   "Adj Close": "25.67",
+   "Volume": "5377"
   }
  ]
 }
