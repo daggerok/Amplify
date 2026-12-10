@@ -2,7 +2,7 @@
  "ticker": "ROBX",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 79,
+ "totalRows": 80,
  "headers": [
   "Date",
   "Close",
@@ -480,9 +480,15 @@
   },
   {
    "Date": "Dec 09 2026",
-   "Close": "19.670601",
+   "Close": "19.67",
    "Adj Close": "19.67",
-   "Volume": "511"
+   "Volume": "500"
+  },
+  {
+   "Date": "Dec 10 2026",
+   "Close": "19.24",
+   "Adj Close": "19.24",
+   "Volume": "11665"
   }
  ]
 }
