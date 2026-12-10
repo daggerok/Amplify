@@ -2,7 +2,7 @@
  "ticker": "SLJY",
  "page": 1,
  "pageSize": 250,
- "totalRows": 96,
+ "totalRows": 97,
  "headers": [
   "Name",
   "Ticker",
@@ -18,7 +18,7 @@
    "Ticker": "SILJ",
    "Identifier": "032108649",
    "Weight": "24.38",
-   "Market Value": "16775757.06",
+   "Market Value": "17345443.18",
    "Shares Held": "749587",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "COEUR MINING INC.",
    "Ticker": "CDE",
    "Identifier": "192108504",
-   "Weight": "7.93",
-   "Market Value": "5455535.86",
+   "Weight": "7.89",
+   "Market Value": "5615871.88",
    "Shares Held": "411118",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "Hecla Mining Co",
    "Ticker": "HL",
    "Identifier": "422704106",
-   "Weight": "6.42",
-   "Market Value": "4414904.47",
+   "Weight": "6.33",
+   "Market Value": "4506528.16",
    "Shares Held": "339347",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "United States Treasury Bill 12/10/2026",
    "Ticker": "-",
    "Identifier": "912797VG9",
-   "Weight": "6.05",
-   "Market Value": "4164556.89",
+   "Weight": "5.85",
+   "Market Value": "4165000",
    "Shares Held": "4165000",
    "SEDOL": ""
   },
@@ -53,17 +53,26 @@
    "Name": "Skeena Resources Ltd",
    "Ticker": "SKE",
    "Identifier": "83056P715",
-   "Weight": "5.81",
-   "Market Value": "3994886.22",
+   "Weight": "5.72",
+   "Market Value": "4067496.94",
    "Shares Held": "129662",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Bill 10/28/2027",
+   "Ticker": "-",
+   "Identifier": "912797WT0",
+   "Weight": "5.62",
+   "Market Value": "3999521.3",
+   "Shares Held": "4165000",
    "SEDOL": ""
   },
   {
    "Name": "First Majestic Silver Corp",
    "Ticker": "AG",
    "Identifier": "32076V103",
-   "Weight": "5.56",
-   "Market Value": "3825961.76",
+   "Weight": "5.52",
+   "Market Value": "3925533.32",
    "Shares Held": "301732",
    "SEDOL": ""
   },
@@ -71,8 +80,8 @@
    "Name": "Franco-Nevada Corp",
    "Ticker": "FNV",
    "Identifier": "351858105",
-   "Weight": "5.19",
-   "Market Value": "3568287.69",
+   "Weight": "5.12",
+   "Market Value": "3640106.33",
    "Shares Held": "13399",
    "SEDOL": ""
   },
@@ -80,8 +89,8 @@
    "Name": "Wheaton Precious Metals Corp",
    "Ticker": "WPM",
    "Identifier": "962879102",
-   "Weight": "5.09",
-   "Market Value": "3500514.57",
+   "Weight": "5.1",
+   "Market Value": "3629133.78",
    "Shares Held": "25269",
    "SEDOL": ""
   },
@@ -89,8 +98,8 @@
    "Name": "OR Royalties Inc",
    "Ticker": "OR",
    "Identifier": "68390D106",
-   "Weight": "4.64",
-   "Market Value": "3189208.55",
+   "Weight": "4.57",
+   "Market Value": "3254012.3",
    "Shares Held": "86405",
    "SEDOL": ""
   },
@@ -98,8 +107,8 @@
    "Name": "Aya Gold & Silver Inc",
    "Ticker": "AYA",
    "Identifier": "05466C109",
-   "Weight": "4.26",
-   "Market Value": "2932997.76",
+   "Weight": "4.29",
+   "Market Value": "3052378.56",
    "Shares Held": "125664",
    "SEDOL": ""
   },
@@ -107,8 +116,8 @@
    "Name": "Pan American Silver Corp",
    "Ticker": "PAAS",
    "Identifier": "697900108",
-   "Weight": "3.49",
-   "Market Value": "2400630.78",
+   "Weight": "3.46",
+   "Market Value": "2463646.5",
    "Shares Held": "67038",
    "SEDOL": ""
   },
@@ -116,8 +125,8 @@
    "Name": "Perpetua Resources Corp",
    "Ticker": "PPTA",
    "Identifier": "714266103",
-   "Weight": "3.13",
-   "Market Value": "2152270.02",
+   "Weight": "3.16",
+   "Market Value": "2246901.96",
    "Shares Held": "121323",
    "SEDOL": ""
   },
@@ -125,9 +134,18 @@
    "Name": "Triple Flag Precious Metals Corp",
    "Ticker": "TFPM",
    "Identifier": "89679M104",
-   "Weight": "3.07",
-   "Market Value": "2114100.45",
+   "Weight": "3.04",
+   "Market Value": "2162313.3",
    "Shares Held": "66045",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SILJ US 12/18/26 C20",
+   "Ticker": "SILJ 261218C00020000",
+   "Identifier": "SILJ 261218C00020000",
+   "Weight": "3.03",
+   "Market Value": "2154825",
+   "Shares Held": "7065",
    "SEDOL": ""
   },
   {
@@ -135,25 +153,16 @@
    "Ticker": "SA",
    "Identifier": "811927102",
    "Weight": "2.89",
-   "Market Value": "1985664.88",
+   "Market Value": "2056860.56",
    "Shares Held": "86824",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SILJ US 12/18/26 C20",
-   "Ticker": "SILJ 261218C00020000",
-   "Identifier": "SILJ 261218C00020000",
-   "Weight": "2.72",
-   "Market Value": "1868692.5",
-   "Shares Held": "7065",
    "SEDOL": ""
   },
   {
    "Name": "Cia de Minas Buenaventura SAA",
    "Ticker": "BVN",
    "Identifier": "204448104",
-   "Weight": "2.46",
-   "Market Value": "1694593.38",
+   "Weight": "2.51",
+   "Market Value": "1783214.68",
    "Shares Held": "77062",
    "SEDOL": ""
   },
@@ -161,8 +170,8 @@
    "Name": "United States Treasury Bill 02/18/2027",
    "Ticker": "-",
    "Identifier": "912797TV9",
-   "Weight": "2.27",
-   "Market Value": "1559071.6",
+   "Weight": "2.19",
+   "Market Value": "1559236.88",
    "Shares Held": "1572000",
    "SEDOL": ""
   },
@@ -170,26 +179,17 @@
    "Name": "Royal Gold Inc",
    "Ticker": "RGLD",
    "Identifier": "780287108",
-   "Weight": "2.18",
-   "Market Value": "1500652.98",
+   "Weight": "2.17",
+   "Market Value": "1541456.92",
    "Shares Held": "5683",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "2.15",
-   "Market Value": "1479664.88",
-   "Shares Held": "1479664.88",
    "SEDOL": ""
   },
   {
    "Name": "SSR Mining Inc",
    "Ticker": "SSRM",
    "Identifier": "784730103",
-   "Weight": "2.05",
-   "Market Value": "1410519.92",
+   "Weight": "2.1",
+   "Market Value": "1492931.06",
    "Shares Held": "56062",
    "SEDOL": ""
   },
@@ -197,8 +197,8 @@
    "Name": "Hycroft Mining Holding Corp",
    "Ticker": "HYMC",
    "Identifier": "44862P208",
-   "Weight": "1.82",
-   "Market Value": "1249446.45",
+   "Weight": "1.84",
+   "Market Value": "1309643.87",
    "Shares Held": "69997",
    "SEDOL": ""
   },
@@ -206,8 +206,8 @@
    "Name": "United States Treasury Bill 07/08/2027",
    "Ticker": "-",
    "Identifier": "912797VQ7",
-   "Weight": "1.54",
-   "Market Value": "1059533.86",
+   "Weight": "1.49",
+   "Market Value": "1059585.4",
    "Shares Held": "1087000",
    "SEDOL": ""
   },
@@ -215,53 +215,53 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "1.16",
-   "Market Value": "796319.78",
-   "Shares Held": "796319.78",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Note/Bond 2.375% 05/15/2027",
-   "Ticker": "-",
-   "Identifier": "912828X88",
-   "Weight": "0.91",
-   "Market Value": "628271.14",
-   "Shares Held": "634000",
+   "Weight": "1.12",
+   "Market Value": "797648.07",
+   "Shares Held": "797648.07",
    "SEDOL": ""
   },
   {
    "Name": "SLV US 12/18/26 C38.5",
    "Ticker": "SLV 261218C00038500",
    "Identifier": "SLV 261218C00038500",
-   "Weight": "0.75",
-   "Market Value": "517671",
+   "Weight": "1.1",
+   "Market Value": "779625",
    "Shares Held": "1782",
    "SEDOL": ""
   },
   {
-   "Name": "AG US 12/18/26 C11.5",
-   "Ticker": "AG 261218C00011500",
-   "Identifier": "AG 261218C00011500",
-   "Weight": "0.57",
-   "Market Value": "390912.5",
-   "Shares Held": "2843",
+   "Name": "United States Treasury Note/Bond 2.375% 05/15/2027",
+   "Ticker": "-",
+   "Identifier": "912828X88",
+   "Weight": "0.88",
+   "Market Value": "628267.38",
+   "Shares Held": "634000",
    "SEDOL": ""
   },
   {
    "Name": "WPM US 12/18/26 C125",
    "Ticker": "WPM 261218C00125000",
    "Identifier": "WPM 261218C00125000",
-   "Weight": "0.52",
-   "Market Value": "357460",
+   "Weight": "0.66",
+   "Market Value": "472140",
    "Shares Held": "244",
+   "SEDOL": ""
+  },
+  {
+   "Name": "AG US 12/18/26 C11.5",
+   "Ticker": "AG 261218C00011500",
+   "Identifier": "AG 261218C00011500",
+   "Weight": "0.59",
+   "Market Value": "416499.5",
+   "Shares Held": "2843",
    "SEDOL": ""
   },
   {
    "Name": "HL US 12/18/26 C12.5",
    "Ticker": "HL 261218C00012500",
    "Identifier": "HL 261218C00012500",
-   "Weight": "0.42",
-   "Market Value": "288816",
+   "Weight": "0.47",
+   "Market Value": "336405",
    "Shares Held": "3282",
    "SEDOL": ""
   },
@@ -269,8 +269,8 @@
    "Name": "SA US 12/18/26 C20",
    "Ticker": "SA 261218C00020000",
    "Identifier": "SA 261218C00020000",
-   "Weight": "0.42",
-   "Market Value": "285950",
+   "Weight": "0.39",
+   "Market Value": "275737.5",
    "Shares Held": "817",
    "SEDOL": ""
   },
@@ -278,80 +278,89 @@
    "Name": "PAAS US 12/18/26 C32.5",
    "Ticker": "PAAS 261218C00032500",
    "Identifier": "PAAS 261218C00032500",
-   "Weight": "0.34",
-   "Market Value": "233840",
+   "Weight": "0.38",
+   "Market Value": "268600",
    "Shares Held": "632",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CDE US 12/18/26 C14",
-   "Ticker": "CDE 261218C00014000",
-   "Identifier": "CDE 261218C00014000",
-   "Weight": "0.23",
-   "Market Value": "159040",
-   "Shares Held": "3976",
    "SEDOL": ""
   },
   {
    "Name": "SLV 01/15/2027 47.01 C",
    "Ticker": "2SLV 270115C00047010",
    "Identifier": "2SLV 270115C00047010",
-   "Weight": "0.2",
-   "Market Value": "140845.68",
+   "Weight": "0.33",
+   "Market Value": "233742.69",
    "Shares Held": "1887",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CDE US 12/18/26 C14",
+   "Ticker": "CDE 261218C00014000",
+   "Identifier": "CDE 261218C00014000",
+   "Weight": "0.28",
+   "Market Value": "198800",
+   "Shares Held": "3976",
    "SEDOL": ""
   },
   {
    "Name": "HYMC US 12/18/26 C18",
    "Ticker": "HYMC 261218C00018000",
    "Identifier": "HYMC 261218C00018000",
-   "Weight": "0.12",
-   "Market Value": "79547.5",
+   "Weight": "0.15",
+   "Market Value": "108320",
    "Shares Held": "677",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FNV US 12/18/26 C280",
-   "Ticker": "FNV 261218C00280000",
-   "Identifier": "FNV 261218C00280000",
-   "Weight": "0.05",
-   "Market Value": "32895",
-   "Shares Held": "129",
    "SEDOL": ""
   },
   {
    "Name": "PPTA US 12/18/26 C19",
    "Ticker": "PPTA 261218C00019000",
    "Identifier": "PPTA 261218C00019000",
-   "Weight": "0.05",
-   "Market Value": "35190",
+   "Weight": "0.12",
+   "Market Value": "87975",
    "Shares Held": "1173",
-   "SEDOL": ""
-  },
-  {
-   "Name": "RGLD US 12/18/26 C270",
-   "Ticker": "RGLD 261218C00270000",
-   "Identifier": "RGLD 261218C00270000",
-   "Weight": "0.04",
-   "Market Value": "27540",
-   "Shares Held": "54",
    "SEDOL": ""
   },
   {
    "Name": "SKE US 12/18/26 C35",
    "Ticker": "SKE 261218C00035000",
    "Identifier": "SKE 261218C00035000",
-   "Weight": "0.04",
-   "Market Value": "28440",
+   "Weight": "0.12",
+   "Market Value": "88480",
    "Shares Held": "1264",
+   "SEDOL": ""
+  },
+  {
+   "Name": "BVN US 12/18/26 C24",
+   "Ticker": "BVN 261218C00024000",
+   "Identifier": "BVN 261218C00024000",
+   "Weight": "0.11",
+   "Market Value": "75100",
+   "Shares Held": "751",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FNV US 12/18/26 C280",
+   "Ticker": "FNV 261218C00280000",
+   "Identifier": "FNV 261218C00280000",
+   "Weight": "0.07",
+   "Market Value": "51600",
+   "Shares Held": "129",
+   "SEDOL": ""
+  },
+  {
+   "Name": "RGLD US 12/18/26 C270",
+   "Ticker": "RGLD 261218C00270000",
+   "Identifier": "RGLD 261218C00270000",
+   "Weight": "0.07",
+   "Market Value": "49950",
+   "Shares Held": "54",
    "SEDOL": ""
   },
   {
    "Name": "OR US 12/18/26 C40",
    "Ticker": "OR 261218C00040000",
    "Identifier": "OR 261218C00040000",
-   "Weight": "0.03",
-   "Market Value": "21600",
+   "Weight": "0.05",
+   "Market Value": "32400",
    "Shares Held": "864",
    "SEDOL": ""
   },
@@ -365,12 +374,30 @@
    "SEDOL": ""
   },
   {
-   "Name": "BVN US 12/18/26 C24",
-   "Ticker": "BVN 261218C00024000",
-   "Identifier": "BVN 261218C00024000",
+   "Name": "SILJ US 12/18/26 C25",
+   "Ticker": "SILJ 261218C00025000",
+   "Identifier": "SILJ 261218C00025000",
    "Weight": "0.02",
-   "Market Value": "16897.5",
-   "Shares Held": "751",
+   "Market Value": "10750",
+   "Shares Held": "430",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SSRM US 12/18/26 C30",
+   "Ticker": "SSRM 261218C00030000",
+   "Identifier": "SSRM 261218C00030000",
+   "Weight": "0.02",
+   "Market Value": "12600",
+   "Shares Held": "560",
+   "SEDOL": ""
+  },
+  {
+   "Name": "AG US 12/18/26 C13",
+   "Ticker": "AG 261218C00013000",
+   "Identifier": "AG 261218C00013000",
+   "Weight": "0.01",
+   "Market Value": "4462.5",
+   "Shares Held": "75",
    "SEDOL": ""
   },
   {
@@ -378,7 +405,7 @@
    "Ticker": "PAAS 261218C00034000",
    "Identifier": "PAAS 261218C00034000",
    "Weight": "0.01",
-   "Market Value": "3760",
+   "Market Value": "4880",
    "Shares Held": "16",
    "SEDOL": ""
   },
@@ -387,7 +414,7 @@
    "Ticker": "RGLD 261218C00250000",
    "Identifier": "RGLD 261218C00250000",
    "Weight": "0.01",
-   "Market Value": "3460",
+   "Market Value": "4690",
    "Shares Held": "2",
    "SEDOL": ""
   },
@@ -396,17 +423,8 @@
    "Ticker": "SA 261218C00022000",
    "Identifier": "SA 261218C00022000",
    "Weight": "0.01",
-   "Market Value": "8032.5",
+   "Market Value": "7267.5",
    "Shares Held": "51",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SILJ US 12/18/26 C25",
-   "Ticker": "SILJ 261218C00025000",
-   "Identifier": "SILJ 261218C00025000",
-   "Weight": "0.01",
-   "Market Value": "9460",
-   "Shares Held": "430",
    "SEDOL": ""
   },
   {
@@ -414,7 +432,7 @@
    "Ticker": "SKE 261218C00030000",
    "Identifier": "SKE 261218C00030000",
    "Weight": "0.01",
-   "Market Value": "6240",
+   "Market Value": "7760",
    "Shares Held": "32",
    "SEDOL": ""
   },
@@ -423,17 +441,8 @@
    "Ticker": "SLV 261218C00042500",
    "Identifier": "SLV 261218C00042500",
    "Weight": "0.01",
-   "Market Value": "3712.5",
+   "Market Value": "7425",
    "Shares Held": "45",
-   "SEDOL": ""
-  },
-  {
-   "Name": "AG US 12/18/26 C13",
-   "Ticker": "AG 261218C00013000",
-   "Identifier": "AG 261218C00013000",
-   "Weight": "0",
-   "Market Value": "2887.5",
-   "Shares Held": "75",
    "SEDOL": ""
   },
   {
@@ -441,7 +450,7 @@
    "Ticker": "AG 261218C00014000",
    "Identifier": "AG 261218C00014000",
    "Weight": "0",
-   "Market Value": "-1683",
+   "Market Value": "-2326.5",
    "Shares Held": "-99",
    "SEDOL": ""
   },
@@ -450,17 +459,8 @@
    "Ticker": "AG 261218C00015000",
    "Identifier": "AG 261218C00015000",
    "Weight": "0",
-   "Market Value": "544.5",
+   "Market Value": "792",
    "Shares Held": "99",
-   "SEDOL": ""
-  },
-  {
-   "Name": "BVN US 12/18/26 C21",
-   "Ticker": "BVN 261218C00021000",
-   "Identifier": "BVN 261218C00021000",
-   "Weight": "0",
-   "Market Value": "-2802.5",
-   "Shares Held": "-19",
    "SEDOL": ""
   },
   {
@@ -468,17 +468,8 @@
    "Ticker": "BVN 261218C00022000",
    "Identifier": "BVN 261218C00022000",
    "Weight": "0",
-   "Market Value": "1757.5",
+   "Market Value": "3372.5",
    "Shares Held": "19",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CDE US 12/18/26 C14.5",
-   "Ticker": "CDE 261218C00014500",
-   "Identifier": "CDE 261218C00014500",
-   "Weight": "0",
-   "Market Value": "-3037.5",
-   "Shares Held": "-135",
    "SEDOL": ""
   },
   {
@@ -486,17 +477,8 @@
    "Ticker": "CDE 261218C00015000",
    "Identifier": "CDE 261218C00015000",
    "Weight": "0",
-   "Market Value": "1687.5",
+   "Market Value": "2700",
    "Shares Held": "135",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FNV US 12/18/26 C270",
-   "Ticker": "FNV 261218C00270000",
-   "Identifier": "FNV 261218C00270000",
-   "Weight": "0",
-   "Market Value": "-2340",
-   "Shares Held": "-4",
    "SEDOL": ""
   },
   {
@@ -504,7 +486,7 @@
    "Ticker": "FNV 261218C00290000",
    "Identifier": "FNV 261218C00290000",
    "Weight": "0",
-   "Market Value": "430",
+   "Market Value": "650",
    "Shares Held": "4",
    "SEDOL": ""
   },
@@ -513,7 +495,7 @@
    "Ticker": "HL 261218C00014000",
    "Identifier": "HL 261218C00014000",
    "Weight": "0",
-   "Market Value": "2275.5",
+   "Market Value": "3496.5",
    "Shares Held": "111",
    "SEDOL": ""
   },
@@ -522,7 +504,7 @@
    "Ticker": "HYMC 261218C00020000",
    "Identifier": "HYMC 261218C00020000",
    "Weight": "0",
-   "Market Value": "-1155",
+   "Market Value": "-1320",
    "Shares Held": "-22",
    "SEDOL": ""
   },
@@ -531,7 +513,7 @@
    "Ticker": "HYMC 261218C00021000",
    "Identifier": "HYMC 261218C00021000",
    "Weight": "0",
-   "Market Value": "605",
+   "Market Value": "715",
    "Shares Held": "22",
    "SEDOL": ""
   },
@@ -540,7 +522,7 @@
    "Ticker": "PAAS 261218C00037000",
    "Identifier": "PAAS 261218C00037000",
    "Weight": "0",
-   "Market Value": "-1650",
+   "Market Value": "-2805",
    "Shares Held": "-22",
    "SEDOL": ""
   },
@@ -549,7 +531,7 @@
    "Ticker": "PAAS 261218C00038000",
    "Identifier": "PAAS 261218C00038000",
    "Weight": "0",
-   "Market Value": "1155",
+   "Market Value": "1815",
    "Shares Held": "22",
    "SEDOL": ""
   },
@@ -558,7 +540,7 @@
    "Ticker": "PPTA 261218C00020000",
    "Identifier": "PPTA 261218C00020000",
    "Weight": "0",
-   "Market Value": "-1200",
+   "Market Value": "-1500",
    "Shares Held": "-40",
    "SEDOL": ""
   },
@@ -567,17 +549,8 @@
    "Ticker": "PPTA 261218C00021000",
    "Identifier": "PPTA 261218C00021000",
    "Weight": "0",
-   "Market Value": "400",
+   "Market Value": "600",
    "Shares Held": "40",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SLV US 12/18/26 C44",
-   "Ticker": "SLV 261218C00044000",
-   "Identifier": "SLV 261218C00044000",
-   "Weight": "0",
-   "Market Value": "-2760",
-   "Shares Held": "-60",
    "SEDOL": ""
   },
   {
@@ -585,17 +558,8 @@
    "Ticker": "SLV 261218C00046000",
    "Identifier": "SLV 261218C00046000",
    "Weight": "0",
-   "Market Value": "1320",
+   "Market Value": "3210",
    "Shares Held": "60",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SSRM US 12/18/26 C30",
-   "Ticker": "SSRM 261218C00030000",
-   "Identifier": "SSRM 261218C00030000",
-   "Weight": "0",
-   "Market Value": "2800",
-   "Shares Held": "560",
    "SEDOL": ""
   },
   {
@@ -612,7 +576,7 @@
    "Ticker": "WPM 261218C00145000",
    "Identifier": "WPM 261218C00145000",
    "Weight": "0",
-   "Market Value": "-2120",
+   "Market Value": "-3520",
    "Shares Held": "-8",
    "SEDOL": ""
   },
@@ -621,7 +585,7 @@
    "Ticker": "WPM 261218C00150000",
    "Identifier": "WPM 261218C00150000",
    "Weight": "0",
-   "Market Value": "1080",
+   "Market Value": "2020",
    "Shares Held": "8",
    "SEDOL": ""
   },
@@ -630,8 +594,35 @@
    "Ticker": "AG 261218C00012000",
    "Identifier": "AG 261218C00012000",
    "Weight": "-0.01",
-   "Market Value": "-7312.5",
+   "Market Value": "-9300",
    "Shares Held": "-75",
+   "SEDOL": ""
+  },
+  {
+   "Name": "BVN US 12/18/26 C21",
+   "Ticker": "BVN 261218C00021000",
+   "Identifier": "BVN 261218C00021000",
+   "Weight": "-0.01",
+   "Market Value": "-4655",
+   "Shares Held": "-19",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CDE US 12/18/26 C14.5",
+   "Ticker": "CDE 261218C00014500",
+   "Identifier": "CDE 261218C00014500",
+   "Weight": "-0.01",
+   "Market Value": "-4050",
+   "Shares Held": "-135",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FNV US 12/18/26 C270",
+   "Ticker": "FNV 261218C00270000",
+   "Identifier": "FNV 261218C00270000",
+   "Weight": "-0.01",
+   "Market Value": "-3560",
+   "Shares Held": "-4",
    "SEDOL": ""
   },
   {
@@ -639,7 +630,7 @@
    "Ticker": "HL 261218C00013500",
    "Identifier": "HL 261218C00013500",
    "Weight": "-0.01",
-   "Market Value": "-4162.5",
+   "Market Value": "-5827.5",
    "Shares Held": "-111",
    "SEDOL": ""
   },
@@ -648,7 +639,7 @@
    "Ticker": "PAAS 261218C00033000",
    "Identifier": "PAAS 261218C00033000",
    "Weight": "-0.01",
-   "Market Value": "-5360",
+   "Market Value": "-6240",
    "Shares Held": "-16",
    "SEDOL": ""
   },
@@ -657,17 +648,26 @@
    "Ticker": "RGLD 261218C00240000",
    "Identifier": "RGLD 261218C00240000",
    "Weight": "-0.01",
-   "Market Value": "-5140",
+   "Market Value": "-6560",
    "Shares Held": "-2",
    "SEDOL": ""
   },
   {
-   "Name": "SLV US 12/18/26 C40.5",
-   "Ticker": "SLV 261218C00040500",
-   "Identifier": "SLV 261218C00040500",
+   "Name": "SLV US 12/18/26 C44",
+   "Ticker": "SLV 261218C00044000",
+   "Identifier": "SLV 261218C00044000",
    "Weight": "-0.01",
-   "Market Value": "-7425",
-   "Shares Held": "-45",
+   "Market Value": "-6210",
+   "Shares Held": "-60",
+   "SEDOL": ""
+  },
+  {
+   "Name": "TFPM US 12/18/26 C35",
+   "Ticker": "TFPM 261218C00035000",
+   "Identifier": "TFPM 261218C00035000",
+   "Weight": "-0.01",
+   "Market Value": "-9900",
+   "Shares Held": "-660",
    "SEDOL": ""
   },
   {
@@ -675,17 +675,8 @@
    "Ticker": "SA 261218C00021000",
    "Identifier": "SA 261218C00021000",
    "Weight": "-0.02",
-   "Market Value": "-13770",
+   "Market Value": "-12367.5",
    "Shares Held": "-51",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SILJ US 12/18/26 C24",
-   "Ticker": "SILJ 261218C00024000",
-   "Identifier": "SILJ 261218C00024000",
-   "Weight": "-0.02",
-   "Market Value": "-14620",
-   "Shares Held": "-430",
    "SEDOL": ""
   },
   {
@@ -693,97 +684,106 @@
    "Ticker": "SKE 261218C00027500",
    "Identifier": "SKE 261218C00027500",
    "Weight": "-0.02",
-   "Market Value": "-12160",
+   "Market Value": "-13280",
    "Shares Held": "-32",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SLV US 12/18/26 C40.5",
+   "Ticker": "SLV 261218C00040500",
+   "Identifier": "SLV 261218C00040500",
+   "Weight": "-0.02",
+   "Market Value": "-12757.5",
+   "Shares Held": "-45",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SILJ US 12/18/26 C24",
+   "Ticker": "SILJ 261218C00024000",
+   "Identifier": "SILJ 261218C00024000",
+   "Weight": "-0.04",
+   "Market Value": "-27950",
+   "Shares Held": "-430",
    "SEDOL": ""
   },
   {
    "Name": "SSRM US 12/18/26 C28",
    "Ticker": "SSRM 261218C00028000",
    "Identifier": "SSRM 261218C00028000",
-   "Weight": "-0.02",
-   "Market Value": "-11200",
+   "Weight": "-0.05",
+   "Market Value": "-32200",
    "Shares Held": "-560",
-   "SEDOL": ""
-  },
-  {
-   "Name": "TFPM US 12/18/26 C35",
-   "Ticker": "TFPM 261218C00035000",
-   "Identifier": "TFPM 261218C00035000",
-   "Weight": "-0.04",
-   "Market Value": "-26400",
-   "Shares Held": "-660",
-   "SEDOL": ""
-  },
-  {
-   "Name": "BVN US 12/18/26 C23",
-   "Ticker": "BVN 261218C00023000",
-   "Identifier": "BVN 261218C00023000",
-   "Weight": "-0.06",
-   "Market Value": "-39427.5",
-   "Shares Held": "-751",
    "SEDOL": ""
   },
   {
    "Name": "RGLD US 12/18/26 C260",
    "Ticker": "RGLD 261218C00260000",
    "Identifier": "RGLD 261218C00260000",
-   "Weight": "-0.08",
-   "Market Value": "-55620",
+   "Weight": "-0.11",
+   "Market Value": "-81810",
    "Shares Held": "-54",
-   "SEDOL": ""
-  },
-  {
-   "Name": "AYA US 12/18/26 C25",
-   "Ticker": "AYA 261218C00025000",
-   "Identifier": "AYA 261218C00025000",
-   "Weight": "-0.1",
-   "Market Value": "-65940",
-   "Shares Held": "-1256",
    "SEDOL": ""
   },
   {
    "Name": "CDE US 12/18/26 C13.5",
    "Ticker": "CDE 261218C00013500",
    "Identifier": "CDE 261218C00013500",
-   "Weight": "-0.11",
-   "Market Value": "-74040",
+   "Weight": "-0.12",
+   "Market Value": "-86380",
    "Shares Held": "-1234",
+   "SEDOL": ""
+  },
+  {
+   "Name": "AYA US 12/18/26 C25",
+   "Ticker": "AYA 261218C00025000",
+   "Identifier": "AYA 261218C00025000",
+   "Weight": "-0.13",
+   "Market Value": "-91060",
+   "Shares Held": "-1256",
+   "SEDOL": ""
+  },
+  {
+   "Name": "BVN US 12/18/26 C23",
+   "Ticker": "BVN 261218C00023000",
+   "Identifier": "BVN 261218C00023000",
+   "Weight": "-0.13",
+   "Market Value": "-91997.5",
+   "Shares Held": "-751",
    "SEDOL": ""
   },
   {
    "Name": "SKE US 12/18/26 C32.5",
    "Ticker": "SKE 261218C00032500",
    "Identifier": "SKE 261218C00032500",
-   "Weight": "-0.11",
-   "Market Value": "-75840",
+   "Weight": "-0.13",
+   "Market Value": "-94800",
    "Shares Held": "-1264",
-   "SEDOL": ""
-  },
-  {
-   "Name": "PPTA US 12/18/26 C17.5",
-   "Ticker": "PPTA 261218C00017500",
-   "Identifier": "PPTA 261218C00017500",
-   "Weight": "-0.16",
-   "Market Value": "-108502.5",
-   "Shares Held": "-1173",
    "SEDOL": ""
   },
   {
    "Name": "HYMC US 12/18/26 C17",
    "Ticker": "HYMC 261218C00017000",
    "Identifier": "HYMC 261218C00017000",
-   "Weight": "-0.17",
-   "Market Value": "-115090",
+   "Weight": "-0.2",
+   "Market Value": "-140477.5",
    "Shares Held": "-677",
+   "SEDOL": ""
+  },
+  {
+   "Name": "PPTA US 12/18/26 C17.5",
+   "Ticker": "PPTA 261218C00017500",
+   "Identifier": "PPTA 261218C00017500",
+   "Weight": "-0.25",
+   "Market Value": "-175950",
+   "Shares Held": "-1173",
    "SEDOL": ""
   },
   {
    "Name": "FNV US 12/18/26 C260",
    "Ticker": "FNV 261218C00260000",
    "Identifier": "FNV 261218C00260000",
-   "Weight": "-0.21",
-   "Market Value": "-145770",
+   "Weight": "-0.28",
+   "Market Value": "-197370",
    "Shares Held": "-129",
    "SEDOL": ""
   },
@@ -791,8 +791,8 @@
    "Name": "OR US 12/18/26 C35",
    "Ticker": "OR 261218C00035000",
    "Identifier": "OR 261218C00035000",
-   "Weight": "-0.33",
-   "Market Value": "-224640",
+   "Weight": "-0.31",
+   "Market Value": "-222480",
    "Shares Held": "-864",
    "SEDOL": ""
   },
@@ -800,62 +800,62 @@
    "Name": "PAAS US 12/18/26 C32",
    "Ticker": "PAAS 261218C00032000",
    "Identifier": "PAAS 261218C00032000",
-   "Weight": "-0.38",
-   "Market Value": "-262280",
-   "Shares Held": "-632",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CDE US 12/18/26 C12.5",
-   "Ticker": "CDE 261218C00012500",
-   "Identifier": "CDE 261218C00012500",
    "Weight": "-0.42",
-   "Market Value": "-287910",
-   "Shares Held": "-2742",
+   "Market Value": "-297040",
+   "Shares Held": "-632",
    "SEDOL": ""
   },
   {
    "Name": "SA US 12/18/26 C19",
    "Ticker": "SA 261218C00019000",
    "Identifier": "SA 261218C00019000",
-   "Weight": "-0.51",
-   "Market Value": "-351310",
+   "Weight": "-0.46",
+   "Market Value": "-328842.5",
    "Shares Held": "-817",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CDE US 12/18/26 C12.5",
+   "Ticker": "CDE 261218C00012500",
+   "Identifier": "CDE 261218C00012500",
+   "Weight": "-0.54",
+   "Market Value": "-383880",
+   "Shares Held": "-2742",
    "SEDOL": ""
   },
   {
    "Name": "HL US 12/18/26 C12",
    "Ticker": "HL 261218C00012000",
    "Identifier": "HL 261218C00012000",
-   "Weight": "-0.61",
-   "Market Value": "-416814",
+   "Weight": "-0.72",
+   "Market Value": "-511992",
    "Shares Held": "-3282",
-   "SEDOL": ""
-  },
-  {
-   "Name": "WPM US 12/18/26 C120",
-   "Ticker": "WPM 261218C00120000",
-   "Identifier": "WPM 261218C00120000",
-   "Weight": "-0.68",
-   "Market Value": "-466040",
-   "Shares Held": "-244",
    "SEDOL": ""
   },
   {
    "Name": "AG US 12/18/26 C11",
    "Ticker": "AG 261218C00011000",
    "Identifier": "AG 261218C00011000",
-   "Weight": "-0.75",
-   "Market Value": "-514583",
+   "Weight": "-0.81",
+   "Market Value": "-577129",
    "Shares Held": "-2843",
+   "SEDOL": ""
+  },
+  {
+   "Name": "WPM US 12/18/26 C120",
+   "Ticker": "WPM 261218C00120000",
+   "Identifier": "WPM 261218C00120000",
+   "Weight": "-0.82",
+   "Market Value": "-581940",
+   "Shares Held": "-244",
    "SEDOL": ""
   },
   {
    "Name": "SLV US 12/18/26 C37.5",
    "Ticker": "SLV 261218C00037500",
    "Identifier": "SLV 261218C00037500",
-   "Weight": "-0.95",
-   "Market Value": "-654885",
+   "Weight": "-1.32",
+   "Market Value": "-935550",
    "Shares Held": "-1782",
    "SEDOL": ""
   },
@@ -863,8 +863,8 @@
    "Name": "SLV 01/15/2027 47.01 P",
    "Ticker": "2SLV 270115P00047010",
    "Identifier": "2SLV 270115P00047010",
-   "Weight": "-1.87",
-   "Market Value": "-1285726.32",
+   "Weight": "-1.46",
+   "Market Value": "-1041586.26",
    "Shares Held": "-1887",
    "SEDOL": ""
   },
@@ -872,9 +872,18 @@
    "Name": "SILJ US 12/18/26 C19.5",
    "Ticker": "SILJ 261218C00019500",
    "Identifier": "SILJ 261218C00019500",
-   "Weight": "-3.39",
-   "Market Value": "-2331450",
+   "Weight": "-3.32",
+   "Market Value": "-2359710",
    "Shares Held": "-7065",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "-3.54",
+   "Market Value": "-2521931.62",
+   "Shares Held": "-2521931.62",
    "SEDOL": ""
   }
  ]

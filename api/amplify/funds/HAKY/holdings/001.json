@@ -17,8 +17,8 @@
    "Name": "Palo Alto Networks Inc",
    "Ticker": "PANW",
    "Identifier": "697435105",
-   "Weight": "9.28",
-   "Market Value": "2810171.15",
+   "Weight": "9.31",
+   "Market Value": "2719264.55",
    "Shares Held": "5965",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "Crowdstrike Holdings Inc",
    "Ticker": "CRWD",
    "Identifier": "22788C105",
-   "Weight": "8.32",
-   "Market Value": "2520596.77",
+   "Weight": "8.26",
+   "Market Value": "2414179.63",
    "Shares Held": "9799",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "Okta Inc",
    "Ticker": "OKTA",
    "Identifier": "679295105",
-   "Weight": "6.87",
-   "Market Value": "2080952.64",
+   "Weight": "6.65",
+   "Market Value": "1942110.72",
    "Shares Held": "9312",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "Fortinet Inc",
    "Ticker": "FTNT",
    "Identifier": "34959E109",
-   "Weight": "5.96",
-   "Market Value": "1803840.57",
+   "Weight": "5.88",
+   "Market Value": "1718366.94",
    "Shares Held": "9774",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "Tenable Holdings Inc",
    "Ticker": "TENB",
    "Identifier": "88025T102",
-   "Weight": "5.85",
-   "Market Value": "1772404.62",
+   "Weight": "5.83",
+   "Market Value": "1703097.87",
    "Shares Held": "30803",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "Qualys Inc",
    "Ticker": "QLYS",
    "Identifier": "74758T303",
-   "Weight": "5.53",
-   "Market Value": "1675499.1",
+   "Weight": "5.52",
+   "Market Value": "1613838.6",
    "Shares Held": "6666",
    "SEDOL": ""
   },
@@ -71,8 +71,8 @@
    "Name": "SentinelOne Inc",
    "Ticker": "S",
    "Identifier": "81730H109",
-   "Weight": "5.37",
-   "Market Value": "1624622.16",
+   "Weight": "5.3",
+   "Market Value": "1548890.07",
    "Shares Held": "48237",
    "SEDOL": ""
   },
@@ -80,35 +80,35 @@
    "Name": "Cloudflare Inc",
    "Ticker": "NET",
    "Identifier": "18915M107",
-   "Weight": "5.34",
-   "Market Value": "1617552",
+   "Weight": "5.15",
+   "Market Value": "1503979.2",
    "Shares Held": "4302",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Rubrik Inc",
-   "Ticker": "RBRK",
-   "Identifier": "781154109",
-   "Weight": "5.11",
-   "Market Value": "1546728.48",
-   "Shares Held": "12912",
    "SEDOL": ""
   },
   {
    "Name": "Cisco Systems Inc",
    "Ticker": "CSCO",
    "Identifier": "17275R102",
-   "Weight": "4.79",
-   "Market Value": "1450221.94",
+   "Weight": "5.11",
+   "Market Value": "1494344.58",
    "Shares Held": "12394",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Rubrik Inc",
+   "Ticker": "RBRK",
+   "Identifier": "781154109",
+   "Weight": "4.84",
+   "Market Value": "1414767.84",
+   "Shares Held": "12912",
    "SEDOL": ""
   },
   {
    "Name": "Zscaler Inc",
    "Ticker": "ZS",
    "Identifier": "98980G102",
-   "Weight": "4.64",
-   "Market Value": "1404615.68",
+   "Weight": "4.6",
+   "Market Value": "1344542.16",
    "Shares Held": "4888",
    "SEDOL": ""
   },
@@ -116,8 +116,8 @@
    "Name": "Varonis Systems Inc",
    "Ticker": "VRNS",
    "Identifier": "922280102",
-   "Weight": "4.03",
-   "Market Value": "1220568.25",
+   "Weight": "4.19",
+   "Market Value": "1223750",
    "Shares Held": "24475",
    "SEDOL": ""
   },
@@ -125,8 +125,8 @@
    "Name": "Broadcom Inc",
    "Ticker": "AVGO",
    "Identifier": "11135F101",
-   "Weight": "3.72",
-   "Market Value": "1126152.36",
+   "Weight": "3.91",
+   "Market Value": "1141779.33",
    "Shares Held": "3609",
    "SEDOL": ""
   },
@@ -134,17 +134,26 @@
    "Name": "A10 Networks Inc",
    "Ticker": "ATEN",
    "Identifier": "002121101",
-   "Weight": "3.6",
-   "Market Value": "1088755.4",
+   "Weight": "3.48",
+   "Market Value": "1018102.7",
    "Shares Held": "27070",
+   "SEDOL": ""
+  },
+  {
+   "Name": "GEN DIGITAL INC",
+   "Ticker": "GEN",
+   "Identifier": "668771108",
+   "Weight": "3.46",
+   "Market Value": "1010239.12",
+   "Shares Held": "30932",
    "SEDOL": ""
   },
   {
    "Name": "Trend Micro Inc/Japan",
    "Ticker": "TMICY",
    "Identifier": "89486M206",
-   "Weight": "3.45",
-   "Market Value": "1044477.92",
+   "Weight": "3.41",
+   "Market Value": "995789.82",
    "Shares Held": "18908",
    "SEDOL": ""
   },
@@ -152,26 +161,17 @@
    "Name": "F5 Inc",
    "Ticker": "FFIV",
    "Identifier": "315616102",
-   "Weight": "3.37",
-   "Market Value": "1021011.75",
+   "Weight": "3.4",
+   "Market Value": "993242.25",
    "Shares Held": "2475",
-   "SEDOL": ""
-  },
-  {
-   "Name": "GEN DIGITAL INC",
-   "Ticker": "GEN",
-   "Identifier": "668771108",
-   "Weight": "3.35",
-   "Market Value": "1014878.92",
-   "Shares Held": "30932",
    "SEDOL": ""
   },
   {
    "Name": "Radware Ltd",
    "Ticker": "RDWR",
    "Identifier": "M81873107",
-   "Weight": "3.22",
-   "Market Value": "974471.92",
+   "Weight": "3.16",
+   "Market Value": "923053.36",
    "Shares Held": "22552",
    "SEDOL": ""
   },
@@ -179,8 +179,8 @@
    "Name": "General Dynamics Corp",
    "Ticker": "GD",
    "Identifier": "369550108",
-   "Weight": "2.89",
-   "Market Value": "875608.39",
+   "Weight": "3.02",
+   "Market Value": "881392.66",
    "Shares Held": "2323",
    "SEDOL": ""
   },
@@ -189,7 +189,7 @@
    "Ticker": "CHKP",
    "Identifier": "M22465104",
    "Weight": "2.78",
-   "Market Value": "841248.56",
+   "Market Value": "813108.04",
    "Shares Held": "4636",
    "SEDOL": ""
   },
@@ -197,8 +197,8 @@
    "Name": "Northrop Grumman Corp",
    "Ticker": "NOC",
    "Identifier": "666807102",
-   "Weight": "2.19",
-   "Market Value": "663370.6",
+   "Weight": "2.26",
+   "Market Value": "661382.28",
    "Shares Held": "1156",
    "SEDOL": ""
   },
@@ -206,8 +206,8 @@
    "Name": "Fastly Inc",
    "Ticker": "FSLY",
    "Identifier": "31188V100",
-   "Weight": "2.06",
-   "Market Value": "624192.66",
+   "Weight": "2.02",
+   "Market Value": "589464.96",
    "Shares Held": "30198",
    "SEDOL": ""
   },
@@ -215,8 +215,8 @@
    "Name": "FTNT US 12/11/26 C145",
    "Ticker": "FTNT 261211C00145000",
    "Identifier": "FTNT 261211C00145000",
-   "Weight": "1.1",
-   "Market Value": "332830",
+   "Weight": "0.87",
+   "Market Value": "255017.5",
    "Shares Held": "83",
    "SEDOL": ""
   },
@@ -224,35 +224,35 @@
    "Name": "QLYS US 12/18/26 C210",
    "Ticker": "QLYS 261218C00210000",
    "Identifier": "QLYS 261218C00210000",
-   "Weight": "0.67",
-   "Market Value": "203040",
+   "Weight": "0.54",
+   "Market Value": "156510",
    "Shares Held": "47",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CRWD US 12/11/26 C235",
-   "Ticker": "CRWD 261211C00235000",
-   "Identifier": "CRWD 261211C00235000",
-   "Weight": "0.63",
-   "Market Value": "189810",
-   "Shares Held": "76",
    "SEDOL": ""
   },
   {
    "Name": "TENB US 12/18/26 C50",
    "Ticker": "TENB 261218C00050000",
    "Identifier": "TENB 261218C00050000",
-   "Weight": "0.58",
-   "Market Value": "174960",
+   "Weight": "0.46",
+   "Market Value": "135000",
    "Shares Held": "216",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CRWD US 12/11/26 C235",
+   "Ticker": "CRWD 261211C00235000",
+   "Identifier": "CRWD 261211C00235000",
+   "Weight": "0.35",
+   "Market Value": "102030",
+   "Shares Held": "76",
    "SEDOL": ""
   },
   {
    "Name": "FFIV US 12/18/26 C360",
    "Ticker": "FFIV 261218C00360000",
    "Identifier": "FFIV 261218C00360000",
-   "Weight": "0.39",
-   "Market Value": "117285",
+   "Weight": "0.31",
+   "Market Value": "91875",
    "Shares Held": "21",
    "SEDOL": ""
   },
@@ -260,117 +260,99 @@
    "Name": "RDWR US 12/18/26 C37",
    "Ticker": "RDWR 261218C00037000",
    "Identifier": "RDWR 261218C00037000",
-   "Weight": "0.35",
-   "Market Value": "104800",
+   "Weight": "0.23",
+   "Market Value": "66800",
    "Shares Held": "160",
-   "SEDOL": ""
-  },
-  {
-   "Name": "S US 12/11/26 C32",
-   "Ticker": "S 261211C00032000",
-   "Identifier": "S 261211C00032000",
-   "Weight": "0.34",
-   "Market Value": "102425",
-   "Shares Held": "482",
-   "SEDOL": ""
-  },
-  {
-   "Name": "OKTA US 12/11/26 C215",
-   "Ticker": "OKTA 261211C00215000",
-   "Identifier": "OKTA 261211C00215000",
-   "Weight": "0.32",
-   "Market Value": "98355",
-   "Shares Held": "79",
-   "SEDOL": ""
-  },
-  {
-   "Name": "ATEN US 12/18/26 C40",
-   "Ticker": "ATEN 261218C00040000",
-   "Identifier": "ATEN 261218C00040000",
-   "Weight": "0.25",
-   "Market Value": "74250",
-   "Shares Held": "270",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "0.18",
-   "Market Value": "55015.19",
-   "Shares Held": "55015.19",
-   "SEDOL": ""
-  },
-  {
-   "Name": "RBRK US 12/11/26 C121",
-   "Ticker": "RBRK 261211C00121000",
-   "Identifier": "RBRK 261211C00121000",
-   "Weight": "0.15",
-   "Market Value": "44770",
-   "Shares Held": "121",
-   "SEDOL": ""
-  },
-  {
-   "Name": "TENB US 12/18/26 C49",
-   "Ticker": "TENB 261218C00049000",
-   "Identifier": "TENB 261218C00049000",
-   "Weight": "0.15",
-   "Market Value": "43930",
-   "Shares Held": "46",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CHKP US 12/18/26 C175",
-   "Ticker": "CHKP 261218C00175000",
-   "Identifier": "CHKP 261218C00175000",
-   "Weight": "0.12",
-   "Market Value": "35685",
-   "Shares Held": "39",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FTNT US 12/18/26 C195",
-   "Ticker": "FTNT 261218C00195000",
-   "Identifier": "FTNT 261218C00195000",
-   "Weight": "0.11",
-   "Market Value": "34652.5",
-   "Shares Held": "83",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NET US 12/18/26 C410",
-   "Ticker": "NET 261218C00410000",
-   "Identifier": "NET 261218C00410000",
-   "Weight": "0.11",
-   "Market Value": "33217.5",
-   "Shares Held": "43",
+   "Weight": "0.21",
+   "Market Value": "62185.47",
+   "Shares Held": "62185.47",
    "SEDOL": ""
   },
   {
    "Name": "CSCO US 12/11/26 C116",
    "Ticker": "CSCO 261211C00116000",
    "Identifier": "CSCO 261211C00116000",
-   "Weight": "0.09",
-   "Market Value": "27300",
+   "Weight": "0.19",
+   "Market Value": "54075",
    "Shares Held": "105",
+   "SEDOL": ""
+  },
+  {
+   "Name": "PANW US 12/18/26 C480",
+   "Ticker": "PANW 261218C00480000",
+   "Identifier": "PANW 261218C00480000",
+   "Weight": "0.16",
+   "Market Value": "47125",
+   "Shares Held": "50",
+   "SEDOL": ""
+  },
+  {
+   "Name": "S US 12/11/26 C32",
+   "Ticker": "S 261211C00032000",
+   "Identifier": "S 261211C00032000",
+   "Weight": "0.12",
+   "Market Value": "36150",
+   "Shares Held": "482",
+   "SEDOL": ""
+  },
+  {
+   "Name": "TENB US 12/18/26 C49",
+   "Ticker": "TENB 261218C00049000",
+   "Identifier": "TENB 261218C00049000",
+   "Weight": "0.12",
+   "Market Value": "34730",
+   "Shares Held": "46",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "0.11",
+   "Market Value": "32454.53",
+   "Shares Held": "32454.53",
+   "SEDOL": ""
+  },
+  {
+   "Name": "ATEN US 12/18/26 C40",
+   "Ticker": "ATEN 261218C00040000",
+   "Identifier": "ATEN 261218C00040000",
+   "Weight": "0.1",
+   "Market Value": "28350",
+   "Shares Held": "270",
+   "SEDOL": ""
+  },
+  {
+   "Name": "OKTA US 12/11/26 C215",
+   "Ticker": "OKTA 261211C00215000",
+   "Identifier": "OKTA 261211C00215000",
+   "Weight": "0.09",
+   "Market Value": "26781",
+   "Shares Held": "79",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CHKP US 12/18/26 C175",
+   "Ticker": "CHKP 261218C00175000",
+   "Identifier": "CHKP 261218C00175000",
+   "Weight": "0.08",
+   "Market Value": "22230",
+   "Shares Held": "39",
    "SEDOL": ""
   },
   {
    "Name": "GEN US 12/18/26 C33",
    "Ticker": "GEN 261218C00033000",
    "Identifier": "GEN 261218C00033000",
-   "Weight": "0.09",
-   "Market Value": "26265",
-   "Shares Held": "309",
-   "SEDOL": ""
-  },
-  {
-   "Name": "QLYS US 12/18/26 C230",
-   "Ticker": "QLYS 261218C00230000",
-   "Identifier": "QLYS 261218C00230000",
    "Weight": "0.08",
-   "Market Value": "23760",
-   "Shares Held": "9",
+   "Market Value": "24720",
+   "Shares Held": "309",
    "SEDOL": ""
   },
   {
@@ -378,71 +360,53 @@
    "Ticker": "AVGO 261218C00350000",
    "Identifier": "AVGO 261218C00350000",
    "Weight": "0.07",
-   "Market Value": "20970",
+   "Market Value": "20160",
    "Shares Held": "36",
    "SEDOL": ""
   },
   {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "0.07",
-   "Market Value": "21541.41",
-   "Shares Held": "21541.41",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FSLY US 12/11/26 C21",
-   "Ticker": "FSLY 261211C00021000",
-   "Identifier": "FSLY 261211C00021000",
-   "Weight": "0.06",
-   "Market Value": "18812.5",
-   "Shares Held": "301",
-   "SEDOL": ""
-  },
-  {
-   "Name": "RBRK US 12/11/26 C107",
-   "Ticker": "RBRK 261211C00107000",
-   "Identifier": "RBRK 261211C00107000",
-   "Weight": "0.04",
-   "Market Value": "10600",
-   "Shares Held": "8",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CRWD US 12/11/26 C250",
-   "Ticker": "CRWD 261211C00250000",
-   "Identifier": "CRWD 261211C00250000",
-   "Weight": "0.03",
-   "Market Value": "8470",
-   "Shares Held": "7",
+   "Name": "QLYS US 12/18/26 C230",
+   "Ticker": "QLYS 261218C00230000",
+   "Identifier": "QLYS 261218C00230000",
+   "Weight": "0.05",
+   "Market Value": "15840",
+   "Shares Held": "9",
    "SEDOL": ""
   },
   {
    "Name": "CSCO US 12/11/26 C114",
    "Ticker": "CSCO 261211C00114000",
    "Identifier": "CSCO 261211C00114000",
-   "Weight": "0.03",
-   "Market Value": "8055",
+   "Weight": "0.04",
+   "Market Value": "12510",
    "Shares Held": "18",
    "SEDOL": ""
   },
   {
-   "Name": "RDWR US 12/18/26 C41",
-   "Ticker": "RDWR 261218C00041000",
-   "Identifier": "RDWR 261218C00041000",
-   "Weight": "0.03",
-   "Market Value": "9455",
-   "Shares Held": "31",
+   "Name": "FTNT US 12/18/26 C195",
+   "Ticker": "FTNT 261218C00195000",
+   "Identifier": "FTNT 261218C00195000",
+   "Weight": "0.04",
+   "Market Value": "10582.5",
+   "Shares Held": "83",
    "SEDOL": ""
   },
   {
-   "Name": "FFIV US 12/18/26 C410",
-   "Ticker": "FFIV 261218C00410000",
-   "Identifier": "FFIV 261218C00410000",
+   "Name": "NET US 12/18/26 C410",
+   "Ticker": "NET 261218C00410000",
+   "Identifier": "NET 261218C00410000",
+   "Weight": "0.03",
+   "Market Value": "9245",
+   "Shares Held": "43",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CROWDSTR CLL OPT 12/26 265",
+   "Ticker": "CRWD 261218C00265000",
+   "Identifier": "CRWD 261218C00265000",
    "Weight": "0.02",
-   "Market Value": "5475",
-   "Shares Held": "3",
+   "Market Value": "5880",
+   "Shares Held": "14",
    "SEDOL": ""
   },
   {
@@ -450,7 +414,7 @@
    "Ticker": "GD 261211C00380000",
    "Identifier": "GD 261211C00380000",
    "Weight": "0.02",
-   "Market Value": "5232.5",
+   "Market Value": "6152.5",
    "Shares Held": "23",
    "SEDOL": ""
   },
@@ -459,62 +423,80 @@
    "Ticker": "NOC 261218C00580000",
    "Identifier": "NOC 261218C00580000",
    "Weight": "0.02",
-   "Market Value": "7065",
+   "Market Value": "5895",
    "Shares Held": "9",
    "SEDOL": ""
   },
   {
-   "Name": "PANW US 12/11/26 C520",
-   "Ticker": "PANW 261211C00520000",
-   "Identifier": "PANW 261211C00520000",
+   "Name": "OKTA IN CLL OPT 12/26 225",
+   "Ticker": "OKTA 261218C00225000",
+   "Identifier": "OKTA 261218C00225000",
    "Weight": "0.02",
-   "Market Value": "6450",
-   "Shares Held": "50",
+   "Market Value": "6020",
+   "Shares Held": "14",
+   "SEDOL": ""
+  },
+  {
+   "Name": "RBRK US 12/11/26 C121",
+   "Ticker": "RBRK 261211C00121000",
+   "Identifier": "RBRK 261211C00121000",
+   "Weight": "0.02",
+   "Market Value": "6957.5",
+   "Shares Held": "121",
+   "SEDOL": ""
+  },
+  {
+   "Name": "RDWR US 12/18/26 C41",
+   "Ticker": "RDWR 261218C00041000",
+   "Identifier": "RDWR 261218C00041000",
+   "Weight": "0.02",
+   "Market Value": "5425",
+   "Shares Held": "31",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CRWD US 12/11/26 C250",
+   "Ticker": "CRWD 261211C00250000",
+   "Identifier": "CRWD 261211C00250000",
+   "Weight": "0.01",
+   "Market Value": "3097.5",
+   "Shares Held": "7",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FFIV US 12/18/26 C410",
+   "Ticker": "FFIV 261218C00410000",
+   "Identifier": "FFIV 261218C00410000",
+   "Weight": "0.01",
+   "Market Value": "3300",
+   "Shares Held": "3",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FSLY US 12/11/26 C21",
+   "Ticker": "FSLY 261211C00021000",
+   "Identifier": "FSLY 261211C00021000",
+   "Weight": "0.01",
+   "Market Value": "3010",
+   "Shares Held": "301",
    "SEDOL": ""
   },
   {
    "Name": "QLYS US 12/18/26 C270",
    "Ticker": "QLYS 261218C00270000",
    "Identifier": "QLYS 261218C00270000",
-   "Weight": "0.02",
-   "Market Value": "6100",
+   "Weight": "0.01",
+   "Market Value": "3225",
    "Shares Held": "10",
    "SEDOL": ""
   },
   {
-   "Name": "TENB US 12/18/26 C65",
-   "Ticker": "TENB 261218C00065000",
-   "Identifier": "TENB 261218C00065000",
-   "Weight": "0.02",
-   "Market Value": "4715",
-   "Shares Held": "46",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FTNT US 12/11/26 C195",
-   "Ticker": "FTNT 261211C00195000",
-   "Identifier": "FTNT 261211C00195000",
+   "Name": "RBRK US 12/11/26 C107",
+   "Ticker": "RBRK 261211C00107000",
+   "Identifier": "RBRK 261211C00107000",
    "Weight": "0.01",
-   "Market Value": "2464",
-   "Shares Held": "14",
-   "SEDOL": ""
-  },
-  {
-   "Name": "OKTA US 12/11/26 C245",
-   "Ticker": "OKTA 261211C00245000",
-   "Identifier": "OKTA 261211C00245000",
-   "Weight": "0.01",
-   "Market Value": "1897",
-   "Shares Held": "14",
-   "SEDOL": ""
-  },
-  {
-   "Name": "PANW US 12/11/26 C500",
-   "Ticker": "PANW 261211C00500000",
-   "Identifier": "PANW 261211C00500000",
-   "Weight": "0.01",
-   "Market Value": "3285",
-   "Shares Held": "9",
+   "Market Value": "4240",
+   "Shares Held": "8",
    "SEDOL": ""
   },
   {
@@ -522,17 +504,26 @@
    "Ticker": "RDWR 261218C00045000",
    "Identifier": "RDWR 261218C00045000",
    "Weight": "0.01",
-   "Market Value": "2550",
+   "Market Value": "2125",
    "Shares Held": "34",
    "SEDOL": ""
   },
   {
-   "Name": "ZS US 12/11/26 C320",
-   "Ticker": "ZS 261211C00320000",
-   "Identifier": "ZS 261211C00320000",
+   "Name": "TENB US 12/18/26 C65",
+   "Ticker": "TENB 261218C00065000",
+   "Identifier": "TENB 261218C00065000",
    "Weight": "0.01",
-   "Market Value": "3456",
-   "Shares Held": "48",
+   "Market Value": "2300",
+   "Shares Held": "46",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CHKP US 12/18/26 C185",
+   "Ticker": "CHKP 261218C00185000",
+   "Identifier": "CHKP 261218C00185000",
+   "Weight": "0",
+   "Market Value": "-1260",
+   "Shares Held": "-7",
    "SEDOL": ""
   },
   {
@@ -540,16 +531,25 @@
    "Ticker": "CHKP 261218C00190000",
    "Identifier": "CHKP 261218C00190000",
    "Weight": "0",
-   "Market Value": "1435",
+   "Market Value": "542.5",
    "Shares Held": "7",
    "SEDOL": ""
   },
   {
-   "Name": "CRWD US 12/11/26 C285",
-   "Ticker": "CRWD 261211C00285000",
-   "Identifier": "CRWD 261211C00285000",
+   "Name": "FTNT US 12/11/26 C190",
+   "Ticker": "FTNT 261211C00190000",
+   "Identifier": "FTNT 261211C00190000",
    "Weight": "0",
-   "Market Value": "1134",
+   "Market Value": "-476",
+   "Shares Held": "-14",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FTNT US 12/11/26 C195",
+   "Ticker": "FTNT 261211C00195000",
+   "Identifier": "FTNT 261211C00195000",
+   "Weight": "0",
+   "Market Value": "539",
    "Shares Held": "14",
    "SEDOL": ""
   },
@@ -558,7 +558,7 @@
    "Ticker": "NOC 261218C00600000",
    "Identifier": "NOC 261218C00600000",
    "Weight": "0",
-   "Market Value": "-620",
+   "Market Value": "-300",
    "Shares Held": "-2",
    "SEDOL": ""
   },
@@ -567,44 +567,44 @@
    "Ticker": "NOC 261218C00610000",
    "Identifier": "NOC 261218C00610000",
    "Weight": "0",
-   "Market Value": "285",
+   "Market Value": "725",
    "Shares Held": "2",
    "SEDOL": ""
   },
   {
-   "Name": "CHKP US 12/18/26 C185",
-   "Ticker": "CHKP 261218C00185000",
-   "Identifier": "CHKP 261218C00185000",
-   "Weight": "-0.01",
-   "Market Value": "-2642.5",
+   "Name": "PANW US 12/11/26 C490",
+   "Ticker": "PANW 261211C00490000",
+   "Identifier": "PANW 261211C00490000",
+   "Weight": "0",
+   "Market Value": "-1116",
+   "Shares Held": "-9",
+   "SEDOL": ""
+  },
+  {
+   "Name": "PANW US 12/11/26 C500",
+   "Ticker": "PANW 261211C00500000",
+   "Identifier": "PANW 261211C00500000",
+   "Weight": "0",
+   "Market Value": "544.5",
+   "Shares Held": "9",
+   "SEDOL": ""
+  },
+  {
+   "Name": "ZS US 12/11/26 C320",
+   "Ticker": "ZS 261211C00320000",
+   "Identifier": "ZS 261211C00320000",
+   "Weight": "0",
+   "Market Value": "744",
+   "Shares Held": "48",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CRWD US 12/11/26 C245",
+   "Ticker": "CRWD 261211C00245000",
+   "Identifier": "CRWD 261211C00245000",
+   "Weight": "-0.02",
+   "Market Value": "-4760",
    "Shares Held": "-7",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CRWD US 12/11/26 C280",
-   "Ticker": "CRWD 261211C00280000",
-   "Identifier": "CRWD 261211C00280000",
-   "Weight": "-0.01",
-   "Market Value": "-1820",
-   "Shares Held": "-14",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FTNT US 12/11/26 C190",
-   "Ticker": "FTNT 261211C00190000",
-   "Identifier": "FTNT 261211C00190000",
-   "Weight": "-0.01",
-   "Market Value": "-4123",
-   "Shares Held": "-14",
-   "SEDOL": ""
-  },
-  {
-   "Name": "OKTA US 12/11/26 C240",
-   "Ticker": "OKTA 261211C00240000",
-   "Identifier": "OKTA 261211C00240000",
-   "Weight": "-0.01",
-   "Market Value": "-2996",
-   "Shares Held": "-14",
    "SEDOL": ""
   },
   {
@@ -612,17 +612,35 @@
    "Ticker": "FFIV 261218C00400000",
    "Identifier": "FFIV 261218C00400000",
    "Weight": "-0.02",
-   "Market Value": "-7425",
+   "Market Value": "-4560",
    "Shares Held": "-3",
    "SEDOL": ""
   },
   {
-   "Name": "PANW US 12/11/26 C490",
-   "Ticker": "PANW 261211C00490000",
-   "Identifier": "PANW 261211C00490000",
+   "Name": "FSLY US 12/11/26 C20.5",
+   "Ticker": "FSLY 261211C00020500",
+   "Identifier": "FSLY 261211C00020500",
    "Weight": "-0.02",
-   "Market Value": "-5332.5",
-   "Shares Held": "-9",
+   "Market Value": "-6772.5",
+   "Shares Held": "-301",
+   "SEDOL": ""
+  },
+  {
+   "Name": "QLYS US 12/18/26 C260",
+   "Ticker": "QLYS 261218C00260000",
+   "Identifier": "QLYS 261218C00260000",
+   "Weight": "-0.02",
+   "Market Value": "-5150",
+   "Shares Held": "-10",
+   "SEDOL": ""
+  },
+  {
+   "Name": "RBRK US 12/11/26 C105",
+   "Ticker": "RBRK 261211C00105000",
+   "Identifier": "RBRK 261211C00105000",
+   "Weight": "-0.02",
+   "Market Value": "-5320",
+   "Shares Held": "-8",
    "SEDOL": ""
   },
   {
@@ -630,53 +648,53 @@
    "Ticker": "RDWR 261218C00043000",
    "Identifier": "RDWR 261218C00043000",
    "Weight": "-0.02",
-   "Market Value": "-6120",
+   "Market Value": "-5100",
    "Shares Held": "-34",
+   "SEDOL": ""
+  },
+  {
+   "Name": "TENB US 12/18/26 C60",
+   "Ticker": "TENB 261218C00060000",
+   "Identifier": "TENB 261218C00060000",
+   "Weight": "-0.02",
+   "Market Value": "-6095",
+   "Shares Held": "-46",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CROWDSTR CLL OPT 12/26 260",
+   "Ticker": "CRWD 261218C00260000",
+   "Identifier": "CRWD 261218C00260000",
+   "Weight": "-0.03",
+   "Market Value": "-7560",
+   "Shares Held": "-14",
+   "SEDOL": ""
+  },
+  {
+   "Name": "OKTA IN CLL OPT 12/26 220",
+   "Ticker": "OKTA 261218C00220000",
+   "Identifier": "OKTA 261218C00220000",
+   "Weight": "-0.03",
+   "Market Value": "-8680",
+   "Shares Held": "-14",
+   "SEDOL": ""
+  },
+  {
+   "Name": "RDWR US 12/18/26 C39",
+   "Ticker": "RDWR 261218C00039000",
+   "Identifier": "RDWR 261218C00039000",
+   "Weight": "-0.03",
+   "Market Value": "-7982.5",
+   "Shares Held": "-31",
    "SEDOL": ""
   },
   {
    "Name": "ZS US 12/11/26 C315",
    "Ticker": "ZS 261211C00315000",
    "Identifier": "ZS 261211C00315000",
-   "Weight": "-0.02",
-   "Market Value": "-5688",
+   "Weight": "-0.03",
+   "Market Value": "-8400",
    "Shares Held": "-48",
-   "SEDOL": ""
-  },
-  {
-   "Name": "PANW US 12/11/26 C510",
-   "Ticker": "PANW 261211C00510000",
-   "Identifier": "PANW 261211C00510000",
-   "Weight": "-0.03",
-   "Market Value": "-9675",
-   "Shares Held": "-50",
-   "SEDOL": ""
-  },
-  {
-   "Name": "QLYS US 12/18/26 C260",
-   "Ticker": "QLYS 261218C00260000",
-   "Identifier": "QLYS 261218C00260000",
-   "Weight": "-0.03",
-   "Market Value": "-9550",
-   "Shares Held": "-10",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CRWD US 12/11/26 C245",
-   "Ticker": "CRWD 261211C00245000",
-   "Identifier": "CRWD 261211C00245000",
-   "Weight": "-0.04",
-   "Market Value": "-10832.5",
-   "Shares Held": "-7",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CSCO US 12/11/26 C111",
-   "Ticker": "CSCO 261211C00111000",
-   "Identifier": "CSCO 261211C00111000",
-   "Weight": "-0.04",
-   "Market Value": "-11880",
-   "Shares Held": "-18",
    "SEDOL": ""
   },
   {
@@ -684,35 +702,44 @@
    "Ticker": "GD 261211C00375000",
    "Identifier": "GD 261211C00375000",
    "Weight": "-0.04",
-   "Market Value": "-11730",
+   "Market Value": "-12535",
    "Shares Held": "-23",
    "SEDOL": ""
   },
   {
-   "Name": "RBRK US 12/11/26 C105",
-   "Ticker": "RBRK 261211C00105000",
-   "Identifier": "RBRK 261211C00105000",
+   "Name": "RBRK US 12/11/26 C118",
+   "Ticker": "RBRK 261211C00118000",
+   "Identifier": "RBRK 261211C00118000",
    "Weight": "-0.04",
-   "Market Value": "-12080",
-   "Shares Held": "-8",
+   "Market Value": "-10890",
+   "Shares Held": "-121",
    "SEDOL": ""
   },
   {
-   "Name": "TENB US 12/18/26 C60",
-   "Ticker": "TENB 261218C00060000",
-   "Identifier": "TENB 261218C00060000",
-   "Weight": "-0.04",
-   "Market Value": "-11040",
-   "Shares Held": "-46",
-   "SEDOL": ""
-  },
-  {
-   "Name": "RDWR US 12/18/26 C39",
-   "Ticker": "RDWR 261218C00039000",
-   "Identifier": "RDWR 261218C00039000",
+   "Name": "NET US 12/18/26 C400",
+   "Ticker": "NET 261218C00400000",
+   "Identifier": "NET 261218C00400000",
    "Weight": "-0.05",
-   "Market Value": "-15035",
-   "Shares Held": "-31",
+   "Market Value": "-13652.5",
+   "Shares Held": "-43",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CSCO US 12/11/26 C111",
+   "Ticker": "CSCO 261211C00111000",
+   "Identifier": "CSCO 261211C00111000",
+   "Weight": "-0.06",
+   "Market Value": "-17775",
+   "Shares Held": "-18",
+   "SEDOL": ""
+  },
+  {
+   "Name": "FTNT US 12/18/26 C190",
+   "Ticker": "FTNT 261218C00190000",
+   "Identifier": "FTNT 261218C00190000",
+   "Weight": "-0.06",
+   "Market Value": "-18965.5",
+   "Shares Held": "-83",
    "SEDOL": ""
   },
   {
@@ -720,7 +747,16 @@
    "Ticker": "NOC 261218C00555000",
    "Identifier": "NOC 261218C00555000",
    "Weight": "-0.07",
-   "Market Value": "-21195",
+   "Market Value": "-19665",
+   "Shares Held": "-9",
+   "SEDOL": ""
+  },
+  {
+   "Name": "QLYS US 12/18/26 C220",
+   "Ticker": "QLYS 261218C00220000",
+   "Identifier": "QLYS 261218C00220000",
+   "Weight": "-0.08",
+   "Market Value": "-22545",
    "Shares Held": "-9",
    "SEDOL": ""
   },
@@ -729,133 +765,97 @@
    "Ticker": "AVGO 261218C00340000",
    "Identifier": "AVGO 261218C00340000",
    "Weight": "-0.1",
-   "Market Value": "-29970",
+   "Market Value": "-29250",
    "Shares Held": "-36",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FSLY US 12/11/26 C20.5",
-   "Ticker": "FSLY 261211C00020500",
-   "Identifier": "FSLY 261211C00020500",
-   "Weight": "-0.1",
-   "Market Value": "-30100",
-   "Shares Held": "-301",
-   "SEDOL": ""
-  },
-  {
-   "Name": "QLYS US 12/18/26 C220",
-   "Ticker": "QLYS 261218C00220000",
-   "Identifier": "QLYS 261218C00220000",
-   "Weight": "-0.1",
-   "Market Value": "-30915",
-   "Shares Held": "-9",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NET US 12/18/26 C400",
-   "Ticker": "NET 261218C00400000",
-   "Identifier": "NET 261218C00400000",
-   "Weight": "-0.15",
-   "Market Value": "-44075",
-   "Shares Held": "-43",
-   "SEDOL": ""
-  },
-  {
-   "Name": "FTNT US 12/18/26 C190",
-   "Ticker": "FTNT 261218C00190000",
-   "Identifier": "FTNT 261218C00190000",
-   "Weight": "-0.17",
-   "Market Value": "-50007.5",
-   "Shares Held": "-83",
-   "SEDOL": ""
-  },
-  {
-   "Name": "GEN US 12/18/26 C31",
-   "Ticker": "GEN 261218C00031000",
-   "Identifier": "GEN 261218C00031000",
-   "Weight": "-0.17",
-   "Market Value": "-50985",
-   "Shares Held": "-309",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CSCO US 12/11/26 C113",
-   "Ticker": "CSCO 261211C00113000",
-   "Identifier": "CSCO 261211C00113000",
-   "Weight": "-0.19",
-   "Market Value": "-56962.5",
-   "Shares Held": "-105",
-   "SEDOL": ""
-  },
-  {
-   "Name": "TENB US 12/18/26 C46",
-   "Ticker": "TENB 261218C00046000",
-   "Identifier": "TENB 261218C00046000",
-   "Weight": "-0.19",
-   "Market Value": "-56350",
-   "Shares Held": "-46",
-   "SEDOL": ""
-  },
-  {
-   "Name": "RBRK US 12/11/26 C118",
-   "Ticker": "RBRK 261211C00118000",
-   "Identifier": "RBRK 261211C00118000",
-   "Weight": "-0.22",
-   "Market Value": "-65340",
-   "Shares Held": "-121",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CHKP US 12/18/26 C165",
-   "Ticker": "CHKP 261218C00165000",
-   "Identifier": "CHKP 261218C00165000",
-   "Weight": "-0.23",
-   "Market Value": "-68445",
-   "Shares Held": "-39",
    "SEDOL": ""
   },
   {
    "Name": "OKTA US 12/11/26 C212.5",
    "Ticker": "OKTA 261211C00212500",
    "Identifier": "OKTA 261211C00212500",
-   "Weight": "-0.37",
-   "Market Value": "-113365",
+   "Weight": "-0.11",
+   "Market Value": "-33180",
    "Shares Held": "-79",
    "SEDOL": ""
   },
   {
-   "Name": "RDWR US 12/18/26 C35",
-   "Ticker": "RDWR 261218C00035000",
-   "Identifier": "RDWR 261218C00035000",
-   "Weight": "-0.45",
-   "Market Value": "-137600",
-   "Shares Held": "-160",
+   "Name": "CHKP US 12/18/26 C165",
+   "Ticker": "CHKP 261218C00165000",
+   "Identifier": "CHKP 261218C00165000",
+   "Weight": "-0.16",
+   "Market Value": "-48165",
+   "Shares Held": "-39",
+   "SEDOL": ""
+  },
+  {
+   "Name": "TENB US 12/18/26 C46",
+   "Ticker": "TENB 261218C00046000",
+   "Identifier": "TENB 261218C00046000",
+   "Weight": "-0.16",
+   "Market Value": "-45310",
+   "Shares Held": "-46",
+   "SEDOL": ""
+  },
+  {
+   "Name": "GEN US 12/18/26 C31",
+   "Ticker": "GEN 261218C00031000",
+   "Identifier": "GEN 261218C00031000",
+   "Weight": "-0.18",
+   "Market Value": "-53302.5",
+   "Shares Held": "-309",
+   "SEDOL": ""
+  },
+  {
+   "Name": "PALO ALT CLL OPT 12/26 470",
+   "Ticker": "PANW 261218C00470000",
+   "Identifier": "PANW 261218C00470000",
+   "Weight": "-0.23",
+   "Market Value": "-68125",
+   "Shares Held": "-50",
    "SEDOL": ""
   },
   {
    "Name": "S US 12/11/26 C31",
    "Ticker": "S 261211C00031000",
    "Identifier": "S 261211C00031000",
-   "Weight": "-0.45",
-   "Market Value": "-136165",
+   "Weight": "-0.26",
+   "Market Value": "-74710",
    "Shares Held": "-482",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CSCO US 12/11/26 C113",
+   "Ticker": "CSCO 261211C00113000",
+   "Identifier": "CSCO 261211C00113000",
+   "Weight": "-0.29",
+   "Market Value": "-83475",
+   "Shares Held": "-105",
    "SEDOL": ""
   },
   {
    "Name": "ATEN US 12/18/26 C35",
    "Ticker": "ATEN 261218C00035000",
    "Identifier": "ATEN 261218C00035000",
-   "Weight": "-0.52",
-   "Market Value": "-157950",
+   "Weight": "-0.31",
+   "Market Value": "-91800",
    "Shares Held": "-270",
+   "SEDOL": ""
+  },
+  {
+   "Name": "RDWR US 12/18/26 C35",
+   "Ticker": "RDWR 261218C00035000",
+   "Identifier": "RDWR 261218C00035000",
+   "Weight": "-0.33",
+   "Market Value": "-97600",
+   "Shares Held": "-160",
    "SEDOL": ""
   },
   {
    "Name": "FFIV US 12/18/26 C340",
    "Ticker": "FFIV 261218C00340000",
    "Identifier": "FFIV 261218C00340000",
-   "Weight": "-0.52",
-   "Market Value": "-156030",
+   "Weight": "-0.45",
+   "Market Value": "-132405",
    "Shares Held": "-21",
    "SEDOL": ""
   },
@@ -863,8 +863,8 @@
    "Name": "CRWD US 12/11/26 C230",
    "Ticker": "CRWD 261211C00230000",
    "Identifier": "CRWD 261211C00230000",
-   "Weight": "-0.7",
-   "Market Value": "-212990",
+   "Weight": "-0.46",
+   "Market Value": "-133760",
    "Shares Held": "-76",
    "SEDOL": ""
   },
@@ -872,8 +872,8 @@
    "Name": "TENB US 12/18/26 C47",
    "Ticker": "TENB 261218C00047000",
    "Identifier": "TENB 261218C00047000",
-   "Weight": "-0.78",
-   "Market Value": "-235440",
+   "Weight": "-0.65",
+   "Market Value": "-190080",
    "Shares Held": "-216",
    "SEDOL": ""
   },
@@ -881,8 +881,8 @@
    "Name": "QLYS US 12/18/26 C200",
    "Ticker": "QLYS 261218C00200000",
    "Identifier": "QLYS 261218C00200000",
-   "Weight": "-0.82",
-   "Market Value": "-247455",
+   "Weight": "-0.69",
+   "Market Value": "-200220",
    "Shares Held": "-47",
    "SEDOL": ""
   },
@@ -890,8 +890,8 @@
    "Name": "FTNT US 12/11/26 C141",
    "Ticker": "FTNT 261211C00141000",
    "Identifier": "FTNT 261211C00141000",
-   "Weight": "-1.21",
-   "Market Value": "-365822.5",
+   "Weight": "-0.99",
+   "Market Value": "-288425",
    "Shares Held": "-83",
    "SEDOL": ""
   }

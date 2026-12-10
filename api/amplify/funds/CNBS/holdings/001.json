@@ -2,7 +2,7 @@
  "ticker": "CNBS",
  "page": 1,
  "pageSize": 250,
- "totalRows": 37,
+ "totalRows": 38,
  "headers": [
   "Name",
   "Ticker",
@@ -17,17 +17,26 @@
    "Name": "United States Treasury Bill 02/09/2027",
    "Ticker": "-",
    "Identifier": "912797WY9",
-   "Weight": "51.07",
-   "Market Value": "28553976.59",
+   "Weight": "50.68",
+   "Market Value": "28556754.23",
    "Shares Held": "28760000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Bill 03/11/2027",
+   "Ticker": "-",
+   "Identifier": "912797WK9",
+   "Weight": "32.07",
+   "Market Value": "18070636.51",
+   "Shares Held": "18267000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 12/10/2026",
    "Ticker": "-",
    "Identifier": "912797VG9",
-   "Weight": "32.32",
-   "Market Value": "18068077.53",
+   "Weight": "32.07",
+   "Market Value": "18070000",
    "Shares Held": "18070000",
    "SEDOL": ""
   },
@@ -35,8 +44,8 @@
    "Name": "Trulieve Cannabis Corp",
    "Ticker": "TRLV",
    "Identifier": "89790E106",
-   "Weight": "16.08",
-   "Market Value": "8993091.52",
+   "Weight": "16.15",
+   "Market Value": "9097883.9",
    "Shares Held": "952658",
    "SEDOL": ""
   },
@@ -44,7 +53,7 @@
    "Name": "GREEN THUMB INDS INC SWAP NBC-L",
    "Ticker": "39342L108 TRS 031528",
    "Identifier": "39342L108 TRS 031528",
-   "Weight": "15.71",
+   "Weight": "15.59",
    "Market Value": "8785518.9",
    "Shares Held": "1440249",
    "SEDOL": ""
@@ -53,8 +62,8 @@
    "Name": "Curaleaf Holdings Inc",
    "Ticker": "CURA CN",
    "Identifier": "BXM7BL7",
-   "Weight": "14.78",
-   "Market Value": "8265110.52",
+   "Weight": "14.71",
+   "Market Value": "8288824.37",
    "Shares Held": "1184845.999999",
    "SEDOL": ""
   },
@@ -62,8 +71,8 @@
    "Name": "TRULIEVE CANNABIS CORP SWAP NBC-L",
    "Ticker": "89790E106 TRS 031528",
    "Identifier": "89790E106 TRS 031528",
-   "Weight": "12.67",
-   "Market Value": "7082444.96",
+   "Weight": "12.72",
+   "Market Value": "7164973.45",
    "Shares Held": "750259",
    "SEDOL": ""
   },
@@ -71,8 +80,8 @@
    "Name": "VERANO HLDGS CORP SWAP NBC-L",
    "Ticker": "92339H200 TRS 031528",
    "Identifier": "92339H200 TRS 031528",
-   "Weight": "7.07",
-   "Market Value": "3954717.96",
+   "Weight": "7.14",
+   "Market Value": "4021909.77",
    "Shares Held": "959883",
    "SEDOL": ""
   },
@@ -80,8 +89,8 @@
    "Name": "CURALEAF HLDGS SWAP NBC-L",
    "Ticker": "23126M300 TRS 031528",
    "Identifier": "23126M300 TRS 031528",
-   "Weight": "4.48",
-   "Market Value": "2502586.32",
+   "Weight": "4.45",
+   "Market Value": "2509777.66",
    "Shares Held": "359567",
    "SEDOL": ""
   },
@@ -89,8 +98,8 @@
    "Name": "CRESCO LABS INC SWAP NBC-L",
    "Ticker": "22587M106 TRS 031528",
    "Identifier": "22587M106 TRS 031528",
-   "Weight": "4.28",
-   "Market Value": "2391216.5",
+   "Weight": "4.14",
+   "Market Value": "2335211.69",
    "Shares Held": "6292675",
    "SEDOL": ""
   },
@@ -98,8 +107,8 @@
    "Name": "TERRASCEND CORP SWAP NBC-L",
    "Ticker": "88105E108 TRS 031528",
    "Identifier": "88105E108 TRS 031528",
-   "Weight": "3.8",
-   "Market Value": "2122460.72",
+   "Weight": "3.62",
+   "Market Value": "2042133.91",
    "Shares Held": "5391061",
    "SEDOL": ""
   },
@@ -107,7 +116,7 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "3.32",
+   "Weight": "3.29",
    "Market Value": "1853888.17",
    "Shares Held": "1853888.17",
    "SEDOL": ""
@@ -116,8 +125,8 @@
    "Name": "Innovative Industrial Properties Inc",
    "Ticker": "IIPR",
    "Identifier": "45781V101",
-   "Weight": "3.07",
-   "Market Value": "1714074.01",
+   "Weight": "3.1",
+   "Market Value": "1744172.22",
    "Shares Held": "38099",
    "SEDOL": ""
   },
@@ -125,8 +134,8 @@
    "Name": "TRULIEVE CANNABIS SWAP_R",
    "Ticker": "89790E106 TRS 082727",
    "Identifier": "89790E106 TRS 082727",
-   "Weight": "2.61",
-   "Market Value": "1460207.52",
+   "Weight": "2.62",
+   "Market Value": "1477222.65",
    "Shares Held": "154683",
    "SEDOL": ""
   },
@@ -134,8 +143,8 @@
    "Name": "GLASS HOUSE BRANDS INC SWAP NBC-L",
    "Ticker": "377130406 TRS 031528",
    "Identifier": "377130406 TRS 031528",
-   "Weight": "2.1",
-   "Market Value": "1175879.04",
+   "Weight": "2.27",
+   "Market Value": "1279993.33",
    "Shares Held": "612437",
    "SEDOL": ""
   },
@@ -143,8 +152,8 @@
    "Name": "JUSHI HLDGS INC SWAP NBC-L",
    "Ticker": "48214U104 TRS 031528",
    "Identifier": "48214U104 TRS 031528",
-   "Weight": "1.77",
-   "Market Value": "989194.72",
+   "Weight": "1.87",
+   "Market Value": "1054793.95",
    "Shares Held": "2603144",
    "SEDOL": ""
   },
@@ -152,8 +161,8 @@
    "Name": "ASCEND WELLNESS HOLDINGS SWAP NBC-L",
    "Ticker": "04351N106 TRS 031528",
    "Identifier": "04351N106 TRS 031528",
-   "Weight": "1.13",
-   "Market Value": "634097.56",
+   "Weight": "1.09",
+   "Market Value": "614983.22",
    "Shares Held": "2077646",
    "SEDOL": ""
   },
@@ -161,9 +170,18 @@
    "Name": "GREEN THUMB INDUSTRIES SWAP_R",
    "Ticker": "39342L108 TRS 082727",
    "Identifier": "39342L108 TRS 082727",
-   "Weight": "1.09",
+   "Weight": "1.08",
    "Market Value": "606974.4",
    "Shares Held": "99504",
+   "SEDOL": ""
+  },
+  {
+   "Name": "VIREO GROWTH INC SWAP NBC-L",
+   "Ticker": "92767B204 TRS 031528",
+   "Identifier": "92767B204 TRS 031528",
+   "Weight": "1.05",
+   "Market Value": "594432.78",
+   "Shares Held": "111317",
    "SEDOL": ""
   },
   {
@@ -171,17 +189,8 @@
    "Ticker": "GRWG",
    "Identifier": "39986L109",
    "Weight": "0.93",
-   "Market Value": "519022.09",
+   "Market Value": "525583.14",
    "Shares Held": "537791",
-   "SEDOL": ""
-  },
-  {
-   "Name": "VIREO GROWTH INC SWAP NBC-L",
-   "Ticker": "92767B204 TRS 031528",
-   "Identifier": "92767B204 TRS 031528",
-   "Weight": "0.93",
-   "Market Value": "517624.05",
-   "Shares Held": "111317",
    "SEDOL": ""
   },
   {
@@ -197,8 +206,8 @@
    "Name": "MARIMED INC SWAP NBC-L",
    "Ticker": "56782V107 TRS 031528",
    "Identifier": "56782V107 TRS 031528",
-   "Weight": "0.6",
-   "Market Value": "332693",
+   "Weight": "0.54",
+   "Market Value": "302750.63",
    "Shares Held": "6653860",
    "SEDOL": ""
   },
@@ -206,35 +215,35 @@
    "Name": "PLANET 13 HLDGS INC SWAP NBC-L",
    "Ticker": "72707C108 TRS 031528",
    "Identifier": "72707C108 TRS 031528",
-   "Weight": "0.52",
-   "Market Value": "291400.71",
+   "Weight": "0.53",
+   "Market Value": "301079.75",
    "Shares Held": "4118738",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Chicago Atlantic Real Estate Finance Inc",
-   "Ticker": "REFI",
-   "Identifier": "167239102",
-   "Weight": "0.49",
-   "Market Value": "273775.21",
-   "Shares Held": "32171",
    "SEDOL": ""
   },
   {
    "Name": "WM TECHNOLOGY, INC.-SWAP-NBCB-L",
    "Ticker": "92971A109 TRS 031528",
    "Identifier": "92971A109 TRS 031528",
-   "Weight": "0.48",
-   "Market Value": "268360.75",
+   "Weight": "0.51",
+   "Market Value": "289547.13",
    "Shares Held": "1412425",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Chicago Atlantic Real Estate Finance Inc",
+   "Ticker": "REFI",
+   "Identifier": "167239102",
+   "Weight": "0.5",
+   "Market Value": "282139.67",
+   "Shares Held": "32171",
    "SEDOL": ""
   },
   {
    "Name": "Chicago Atlantic BDC Inc",
    "Ticker": "LIEN",
    "Identifier": "828174102",
-   "Weight": "0.44",
-   "Market Value": "245035.44",
+   "Weight": "0.43",
+   "Market Value": "243007.96",
    "Shares Held": "28964",
    "SEDOL": ""
   },
@@ -242,8 +251,8 @@
    "Name": "CRESCO LABS SWAP_R",
    "Ticker": "22587M106 TRS 082727",
    "Identifier": "22587M106 TRS 082727",
-   "Weight": "0.41",
-   "Market Value": "230237.82",
+   "Weight": "0.4",
+   "Market Value": "224845.41",
    "Shares Held": "605889",
    "SEDOL": ""
   },
@@ -252,7 +261,7 @@
    "Ticker": "SNDL",
    "Identifier": "83307B101",
    "Weight": "0.36",
-   "Market Value": "199473.12",
+   "Market Value": "202495.44",
    "Shares Held": "151116",
    "SEDOL": ""
   },
@@ -270,7 +279,7 @@
    "Ticker": "92339H200 TRS 082727",
    "Identifier": "92339H200 TRS 082727",
    "Weight": "0.14",
-   "Market Value": "79656.08",
+   "Market Value": "81009.46",
    "Shares Held": "19334",
    "SEDOL": ""
   },
@@ -279,7 +288,7 @@
    "Ticker": "OGI",
    "Identifier": "68617J100",
    "Weight": "0.13",
-   "Market Value": "71054.47",
+   "Market Value": "71136.14",
    "Shares Held": "116674",
    "SEDOL": ""
   },
@@ -288,7 +297,7 @@
    "Ticker": "CWEB CN",
    "Identifier": "BGHY2B1",
    "Weight": "0.04",
-   "Market Value": "25029.24",
+   "Market Value": "24194.37",
    "Shares Held": "108077",
    "SEDOL": ""
   },
@@ -297,7 +306,7 @@
    "Ticker": "92767B204 TRS 082727",
    "Identifier": "92767B204 TRS 082727",
    "Weight": "0.04",
-   "Market Value": "21576.62",
+   "Market Value": "24778.31",
    "Shares Held": "4640.133333",
    "SEDOL": ""
   },
@@ -333,7 +342,7 @@
    "Ticker": "HYFM",
    "Identifier": "44888K407",
    "Weight": "0",
-   "Market Value": "1472.97",
+   "Market Value": "1355.45",
    "Shares Held": "2683",
    "SEDOL": ""
   },
@@ -341,9 +350,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-83.81",
-   "Market Value": "-46860630.62",
-   "Shares Held": "-46860630.62",
+   "Weight": "-115.25",
+   "Market Value": "-64939343.46",
+   "Shares Held": "-64939343.46",
    "SEDOL": ""
   }
  ]
