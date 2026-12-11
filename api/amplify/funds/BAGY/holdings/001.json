@@ -17,7 +17,7 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "60.27",
+   "Weight": "69.12",
    "Market Value": "3352422.56",
    "Shares Held": "3352422.56",
    "SEDOL": ""
@@ -26,8 +26,8 @@
    "Name": "United States Treasury Bill 02/16/2027",
    "Ticker": "-",
    "Identifier": "912797WZ6",
-   "Weight": "37.46",
-   "Market Value": "2083452.4",
+   "Weight": "42.97",
+   "Market Value": "2083780.42",
    "Shares Held": "2100000",
    "SEDOL": ""
   },
@@ -35,35 +35,17 @@
    "Name": "United States Treasury Bill 02/04/2027",
    "Ticker": "-",
    "Identifier": "912797VV6",
-   "Weight": "21.43",
-   "Market Value": "1192244.18",
+   "Weight": "24.59",
+   "Market Value": "1192437.5",
    "Shares Held": "1200000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "3.21",
-   "Market Value": "178314.32",
-   "Shares Held": "178314.32",
-   "SEDOL": ""
-  },
-  {
-   "Name": "MBTX 02/19/2027 149.25 C",
-   "Ticker": "4MBTX 270219C00149250",
-   "Identifier": "4MBTX 270219C00149250",
-   "Weight": "3.09",
-   "Market Value": "171735.84",
-   "Shares Held": "478",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 02/09/2027",
    "Ticker": "-",
    "Identifier": "912797WY9",
-   "Weight": "2.68",
-   "Market Value": "148939.96",
+   "Weight": "3.07",
+   "Market Value": "148958.75",
    "Shares Held": "150000",
    "SEDOL": ""
   },
@@ -71,27 +53,45 @@
    "Name": "United States Treasury Bill 02/11/2027",
    "Ticker": "-",
    "Identifier": "912797WB9",
-   "Weight": "2.68",
-   "Market Value": "148908.44",
+   "Weight": "3.07",
+   "Market Value": "148926.75",
    "Shares Held": "150000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "MBTX 02/19/2027 149.25 C",
+   "Ticker": "4MBTX 270219C00149250",
+   "Identifier": "4MBTX 270219C00149250",
+   "Weight": "2.16",
+   "Market Value": "104575",
+   "Shares Held": "445",
    "SEDOL": ""
   },
   {
    "Name": "MBTX 12/15/2026 121.27 C",
    "Ticker": "4MBTX 261215C00121270",
    "Identifier": "4MBTX 261215C00121270",
-   "Weight": "-2.51",
-   "Market Value": "-139413.48",
-   "Shares Held": "-478",
+   "Weight": "-0.5",
+   "Market Value": "-24475",
+   "Shares Held": "-445",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "-9.07",
+   "Market Value": "-439883.1",
+   "Shares Held": "-439883.1",
    "SEDOL": ""
   },
   {
    "Name": "MBTX 02/19/2027 149.25 P",
    "Ticker": "4MBTX 270219P00149250",
    "Identifier": "4MBTX 270219P00149250",
-   "Weight": "-28.3",
-   "Market Value": "-1574039.66",
-   "Shares Held": "-478",
+   "Weight": "-35.39",
+   "Market Value": "-1716365",
+   "Shares Held": "-445",
    "SEDOL": ""
   }
  ]

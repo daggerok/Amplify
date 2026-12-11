@@ -14,20 +14,11 @@
  ],
  "rows": [
   {
-   "Name": "Sylvamo Corp",
-   "Ticker": "SLVM",
-   "Identifier": "871332102",
-   "Weight": "5.92",
-   "Market Value": "1960073.96",
-   "Shares Held": "52676",
-   "SEDOL": ""
-  },
-  {
    "Name": "Mosaic Co/The",
    "Ticker": "MOS",
    "Identifier": "61945C103",
-   "Weight": "5.84",
-   "Market Value": "1933783.53",
+   "Weight": "5.87",
+   "Market Value": "1898907.51",
    "Shares Held": "91779",
    "SEDOL": ""
   },
@@ -35,26 +26,26 @@
    "Name": "Kinetik Holdings Inc",
    "Ticker": "KNTK",
    "Identifier": "02215L209",
-   "Weight": "5.72",
-   "Market Value": "1892941.64",
+   "Weight": "5.81",
+   "Market Value": "1877499.56",
    "Shares Held": "32171",
    "SEDOL": ""
   },
   {
-   "Name": "Olin Corp",
-   "Ticker": "OLN",
-   "Identifier": "680665205",
-   "Weight": "5.71",
-   "Market Value": "1889776.32",
-   "Shares Held": "115512",
+   "Name": "Sylvamo Corp",
+   "Ticker": "SLVM",
+   "Identifier": "871332102",
+   "Weight": "5.76",
+   "Market Value": "1861043.08",
+   "Shares Held": "52676",
    "SEDOL": ""
   },
   {
    "Name": "South Bow Corp",
    "Ticker": "SOBO",
    "Identifier": "83671M105",
-   "Weight": "5.61",
-   "Market Value": "1857097.51",
+   "Weight": "5.66",
+   "Market Value": "1829657.82",
    "Shares Held": "51773",
    "SEDOL": ""
   },
@@ -62,8 +53,8 @@
    "Name": "Enbridge Inc",
    "Ticker": "ENB",
    "Identifier": "29250N105",
-   "Weight": "5.42",
-   "Market Value": "1792942.06",
+   "Weight": "5.46",
+   "Market Value": "1764523.67",
    "Shares Held": "36907",
    "SEDOL": ""
   },
@@ -71,53 +62,71 @@
    "Name": "ONEOK Inc",
    "Ticker": "OKE",
    "Identifier": "30609A109",
-   "Weight": "5.39",
-   "Market Value": "1785157.92",
+   "Weight": "5.46",
+   "Market Value": "1764856.8",
    "Shares Held": "19152",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Olin Corp",
+   "Ticker": "OLN",
+   "Identifier": "680665205",
+   "Weight": "5.25",
+   "Market Value": "1695716.16",
+   "Shares Held": "115512",
    "SEDOL": ""
   },
   {
    "Name": "Noble Corp PLC",
    "Ticker": "NE",
    "Identifier": "G65431127",
-   "Weight": "5.31",
-   "Market Value": "1759284.66",
+   "Weight": "5.18",
+   "Market Value": "1674832.5",
    "Shares Held": "40602",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Dow Inc",
-   "Ticker": "DOW",
-   "Identifier": "260557103",
-   "Weight": "5.16",
-   "Market Value": "1707240.99",
-   "Shares Held": "60519",
    "SEDOL": ""
   },
   {
    "Name": "Viper Energy Inc",
    "Ticker": "VNOM",
    "Identifier": "64361Q101",
-   "Weight": "5.12",
-   "Market Value": "1694254.1",
+   "Weight": "5.16",
+   "Market Value": "1666649.96",
    "Shares Held": "40006",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Dow Inc",
+   "Ticker": "DOW",
+   "Identifier": "260557103",
+   "Weight": "5.06",
+   "Market Value": "1634618.19",
+   "Shares Held": "60519",
    "SEDOL": ""
   },
   {
    "Name": "Eastman Chemical Co",
    "Ticker": "EMN",
    "Identifier": "277432100",
-   "Weight": "4.97",
-   "Market Value": "1643905.2",
+   "Weight": "4.78",
+   "Market Value": "1546236.6",
    "Shares Held": "27435",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Sunococorp LLC",
+   "Ticker": "SUNC",
+   "Identifier": "86765Q106",
+   "Weight": "4.74",
+   "Market Value": "1530957.51",
+   "Shares Held": "22977",
    "SEDOL": ""
   },
   {
    "Name": "Northern Oil & Gas Inc",
    "Ticker": "NOG",
    "Identifier": "665531307",
-   "Weight": "4.72",
-   "Market Value": "1562940",
+   "Weight": "4.63",
+   "Market Value": "1497643.84",
    "Shares Held": "69464",
    "SEDOL": ""
   },
@@ -125,26 +134,17 @@
    "Name": "Anglogold Ashanti Plc",
    "Ticker": "AU",
    "Identifier": "G0378L100",
-   "Weight": "4.63",
-   "Market Value": "1532349.6",
+   "Weight": "4.37",
+   "Market Value": "1411624.56",
    "Shares Held": "18264",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Sunococorp LLC",
-   "Ticker": "SUNC",
-   "Identifier": "86765Q106",
-   "Weight": "4.56",
-   "Market Value": "1508899.59",
-   "Shares Held": "22977",
    "SEDOL": ""
   },
   {
    "Name": "FLEX LNG Ltd",
    "Ticker": "FLNG",
    "Identifier": "G35947202",
-   "Weight": "3.88",
-   "Market Value": "1284360.07",
+   "Weight": "3.85",
+   "Market Value": "1244764.08",
    "Shares Held": "55769",
    "SEDOL": ""
   },
@@ -152,8 +152,8 @@
    "Name": "Petroleo Brasileiro SA - Petrobras",
    "Ticker": "PBR",
    "Identifier": "71654V408",
-   "Weight": "3.37",
-   "Market Value": "1116231.6",
+   "Weight": "3.42",
+   "Market Value": "1103995.2",
    "Shares Held": "67980",
    "SEDOL": ""
   },
@@ -161,8 +161,8 @@
    "Name": "Kimbell Royalty Partners LP",
    "Ticker": "KRP",
    "Identifier": "49435R102",
-   "Weight": "1.66",
-   "Market Value": "550022.46",
+   "Weight": "1.67",
+   "Market Value": "540379.71",
    "Shares Held": "38571",
    "SEDOL": ""
   },
@@ -170,8 +170,8 @@
    "Name": "Dorchester Minerals LP",
    "Ticker": "DMLP",
    "Identifier": "25820R105",
-   "Weight": "1.49",
-   "Market Value": "492258",
+   "Weight": "1.52",
+   "Market Value": "490743.36",
    "Shares Held": "18933",
    "SEDOL": ""
   },
@@ -179,8 +179,8 @@
    "Name": "CVR Partners LP",
    "Ticker": "UAN",
    "Identifier": "126633205",
-   "Weight": "1.35",
-   "Market Value": "446019.79",
+   "Weight": "1.39",
+   "Market Value": "448321.42",
    "Shares Held": "4513",
    "SEDOL": ""
   },
@@ -188,8 +188,8 @@
    "Name": "Hess Midstream LP",
    "Ticker": "HESM",
    "Identifier": "428103105",
-   "Weight": "1.31",
-   "Market Value": "434969.06",
+   "Weight": "1.36",
+   "Market Value": "438291.64",
    "Shares Held": "14446",
    "SEDOL": ""
   },
@@ -197,8 +197,8 @@
    "Name": "Alliance Resource Partners LP",
    "Ticker": "ARLP",
    "Identifier": "01877R108",
-   "Weight": "1.28",
-   "Market Value": "423541.7",
+   "Weight": "1.31",
+   "Market Value": "424390.67",
    "Shares Held": "18866",
    "SEDOL": ""
   },
@@ -206,8 +206,8 @@
    "Name": "Mach Natural Resources LP",
    "Ticker": "MNR",
    "Identifier": "55445L100",
-   "Weight": "1.25",
-   "Market Value": "415267.09",
+   "Weight": "1.27",
+   "Market Value": "409492.2",
    "Shares Held": "52499",
    "SEDOL": ""
   },
@@ -215,8 +215,8 @@
    "Name": "MPLX LP",
    "Ticker": "MPLX",
    "Identifier": "55336V100",
-   "Weight": "1.14",
-   "Market Value": "378223.68",
+   "Weight": "1.18",
+   "Market Value": "380812.48",
    "Shares Held": "6472",
    "SEDOL": ""
   },
@@ -224,35 +224,35 @@
    "Name": "Black Stone Minerals LP",
    "Ticker": "BSM",
    "Identifier": "09225M101",
-   "Weight": "1.13",
-   "Market Value": "372600.4",
+   "Weight": "1.16",
+   "Market Value": "374546.82",
    "Shares Held": "27806",
-   "SEDOL": ""
-  },
-  {
-   "Name": "USA Compression Partners LP",
-   "Ticker": "USAC",
-   "Identifier": "90290N109",
-   "Weight": "1.08",
-   "Market Value": "358672.12",
-   "Shares Held": "14858",
    "SEDOL": ""
   },
   {
    "Name": "Western Midstream Partners LP",
    "Ticker": "WES",
    "Identifier": "958669103",
-   "Weight": "1.08",
-   "Market Value": "356523.05",
+   "Weight": "1.11",
+   "Market Value": "358907.25",
    "Shares Held": "8515",
+   "SEDOL": ""
+  },
+  {
+   "Name": "USA Compression Partners LP",
+   "Ticker": "USAC",
+   "Identifier": "90290N109",
+   "Weight": "1.1",
+   "Market Value": "354957.62",
+   "Shares Held": "14858",
    "SEDOL": ""
   },
   {
    "Name": "Delek Logistics Partners LP",
    "Ticker": "DKL",
    "Identifier": "24664T103",
-   "Weight": "1.04",
-   "Market Value": "345610.22",
+   "Weight": "1.06",
+   "Market Value": "342831.24",
    "Shares Held": "6778",
    "SEDOL": ""
   },
@@ -260,8 +260,8 @@
    "Name": "Plains All American Pipeline LP",
    "Ticker": "PAA",
    "Identifier": "726503105",
-   "Weight": "0.98",
-   "Market Value": "325164.51",
+   "Weight": "1",
+   "Market Value": "324761.58",
    "Shares Held": "13431",
    "SEDOL": ""
   },
@@ -269,8 +269,8 @@
    "Name": "Enterprise Products Partners LP",
    "Ticker": "EPD",
    "Identifier": "293792107",
-   "Weight": "0.92",
-   "Market Value": "302998.08",
+   "Weight": "0.94",
+   "Market Value": "302752.14",
    "Shares Held": "8198",
    "SEDOL": ""
   },
@@ -278,8 +278,8 @@
    "Name": "Energy Transfer LP",
    "Ticker": "ET",
    "Identifier": "29273V100",
-   "Weight": "0.89",
-   "Market Value": "295564",
+   "Weight": "0.92",
+   "Market Value": "298052.96",
    "Shares Held": "15556",
    "SEDOL": ""
   },
@@ -287,8 +287,8 @@
    "Name": "Global Partners LP/MA",
    "Ticker": "GLP",
    "Identifier": "37946R109",
-   "Weight": "0.74",
-   "Market Value": "244590.78",
+   "Weight": "0.75",
+   "Market Value": "242700.4",
    "Shares Held": "6098",
    "SEDOL": ""
   },
@@ -296,8 +296,8 @@
    "Name": "Genesis Energy LP",
    "Ticker": "GEL",
    "Identifier": "371927104",
-   "Weight": "0.69",
-   "Market Value": "229804.74",
+   "Weight": "0.7",
+   "Market Value": "226331.16",
    "Shares Held": "18282",
    "SEDOL": ""
   },
@@ -306,7 +306,7 @@
    "Ticker": "CQP",
    "Identifier": "16411Q101",
    "Weight": "0.67",
-   "Market Value": "220504.24",
+   "Market Value": "217651",
    "Shares Held": "3658",
    "SEDOL": ""
   },
@@ -314,18 +314,18 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.6",
-   "Market Value": "199416.97",
-   "Shares Held": "199416.97",
+   "Weight": "0.47",
+   "Market Value": "151830.14",
+   "Shares Held": "151830.14",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "0.14",
-   "Market Value": "46761.25",
-   "Shares Held": "46761.25",
+   "Weight": "0.29",
+   "Market Value": "92787.17",
+   "Shares Held": "92787.17",
    "SEDOL": ""
   },
   {
@@ -333,26 +333,8 @@
    "Ticker": "ARLP 261218C00025000",
    "Identifier": "ARLP 261218C00025000",
    "Weight": "0",
-   "Market Value": "-310",
+   "Market Value": "-620",
    "Shares Held": "-124",
-   "SEDOL": ""
-  },
-  {
-   "Name": "DOW US 12/18/26 C32.5",
-   "Ticker": "DOW 261218C00032500",
-   "Identifier": "DOW 261218C00032500",
-   "Weight": "0",
-   "Market Value": "-1022.5",
-   "Shares Held": "-409",
-   "SEDOL": ""
-  },
-  {
-   "Name": "EMN US 12/18/26 C65",
-   "Ticker": "EMN 261218C00065000",
-   "Identifier": "EMN 261218C00065000",
-   "Weight": "0",
-   "Market Value": "-437.5",
-   "Shares Held": "-175",
    "SEDOL": ""
   },
   {
@@ -360,7 +342,7 @@
    "Ticker": "EPD 261218C00038000",
    "Identifier": "EPD 261218C00038000",
    "Weight": "0",
-   "Market Value": "-884",
+   "Market Value": "-754",
    "Shares Held": "-52",
    "SEDOL": ""
   },
@@ -377,9 +359,18 @@
    "Name": "PBR US 12/18/26 C18",
    "Ticker": "PBR 261218C00018000",
    "Identifier": "PBR 261218C00018000",
-   "Weight": "-0.01",
-   "Market Value": "-1968",
+   "Weight": "0",
+   "Market Value": "-984",
    "Shares Held": "-492",
+   "SEDOL": ""
+  },
+  {
+   "Name": "DOW US 12/18/26 C32.5",
+   "Ticker": "DOW 261218C00032500",
+   "Identifier": "DOW 261218C00032500",
+   "Weight": "-0.01",
+   "Market Value": "-2045",
+   "Shares Held": "-409",
    "SEDOL": ""
   },
   {
@@ -387,8 +378,35 @@
    "Ticker": "WES 261218C00042000",
    "Identifier": "WES 261218C00042000",
    "Weight": "-0.01",
-   "Market Value": "-3510",
+   "Market Value": "-3900",
    "Shares Held": "-52",
+   "SEDOL": ""
+  },
+  {
+   "Name": "AU US 12/18/26 C85",
+   "Ticker": "AU 261218C00085000",
+   "Identifier": "AU 261218C00085000",
+   "Weight": "-0.02",
+   "Market Value": "-6222.5",
+   "Shares Held": "-131",
+   "SEDOL": ""
+  },
+  {
+   "Name": "EMN US 12/18/26 C65",
+   "Ticker": "EMN 261218C00065000",
+   "Identifier": "EMN 261218C00065000",
+   "Weight": "-0.02",
+   "Market Value": "-5250",
+   "Shares Held": "-175",
+   "SEDOL": ""
+  },
+  {
+   "Name": "OLN US 12/18/26 C17.5",
+   "Ticker": "OLN 261218C00017500",
+   "Identifier": "OLN 261218C00017500",
+   "Weight": "-0.02",
+   "Market Value": "-5932.5",
+   "Shares Held": "-791",
    "SEDOL": ""
   },
   {
@@ -404,54 +422,36 @@
    "Name": "VNOM US 12/18/26 C43",
    "Ticker": "VNOM 261218C00043000",
    "Identifier": "VNOM 261218C00043000",
-   "Weight": "-0.05",
-   "Market Value": "-17375",
+   "Weight": "-0.04",
+   "Market Value": "-12510",
    "Shares Held": "-278",
-   "SEDOL": ""
-  },
-  {
-   "Name": "OKE US 12/18/26 C92.5",
-   "Ticker": "OKE 261218C00092500",
-   "Identifier": "OKE 261218C00092500",
-   "Weight": "-0.08",
-   "Market Value": "-27520",
-   "Shares Held": "-128",
    "SEDOL": ""
   },
   {
    "Name": "ENB US 12/18/26 C47.5",
    "Ticker": "ENB 261218C00047500",
    "Identifier": "ENB 261218C00047500",
-   "Weight": "-0.09",
-   "Market Value": "-29415",
+   "Weight": "-0.05",
+   "Market Value": "-16650",
    "Shares Held": "-222",
-   "SEDOL": ""
-  },
-  {
-   "Name": "AU US 12/18/26 C85",
-   "Ticker": "AU 261218C00085000",
-   "Identifier": "AU 261218C00085000",
-   "Weight": "-0.11",
-   "Market Value": "-37335",
-   "Shares Held": "-131",
-   "SEDOL": ""
-  },
-  {
-   "Name": "OLN US 12/18/26 C17.5",
-   "Ticker": "OLN 261218C00017500",
-   "Identifier": "OLN 261218C00017500",
-   "Weight": "-0.12",
-   "Market Value": "-39550",
-   "Shares Held": "-791",
    "SEDOL": ""
   },
   {
    "Name": "SLVM US 12/18/26 C40",
    "Ticker": "SLVM 261218C00040000",
    "Identifier": "SLVM 261218C00040000",
-   "Weight": "-0.25",
-   "Market Value": "-83475",
+   "Weight": "-0.05",
+   "Market Value": "-17622.5",
    "Shares Held": "-371",
+   "SEDOL": ""
+  },
+  {
+   "Name": "OKE US 12/18/26 C92.5",
+   "Ticker": "OKE 261218C00092500",
+   "Identifier": "OKE 261218C00092500",
+   "Weight": "-0.06",
+   "Market Value": "-18880",
+   "Shares Held": "-128",
    "SEDOL": ""
   }
  ]

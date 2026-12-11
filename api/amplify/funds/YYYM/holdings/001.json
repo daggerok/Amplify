@@ -17,7 +17,7 @@
    "Name": "Invesco California Value Municipal Income Trust",
    "Ticker": "VCV",
    "Identifier": "46132H106",
-   "Weight": "3.95",
+   "Weight": "3.99",
    "Market Value": "53712.72",
    "Shares Held": "5832",
    "SEDOL": ""
@@ -26,8 +26,8 @@
    "Name": "Invesco Advantage Municipal Income Trust II",
    "Ticker": "VKI",
    "Identifier": "46132E103",
-   "Weight": "3.89",
-   "Market Value": "52782.08",
+   "Weight": "3.83",
+   "Market Value": "51517.44",
    "Shares Held": "6656",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "Nuveen California AMT-Free Quality Municipal Income Fund",
    "Ticker": "NKX",
    "Identifier": "670651108",
-   "Weight": "3.87",
-   "Market Value": "52583.76",
+   "Weight": "3.83",
+   "Market Value": "51485.28",
    "Shares Held": "4776",
    "SEDOL": ""
   },
@@ -44,35 +44,35 @@
    "Name": "Invesco Quality Municipal Income Trust",
    "Ticker": "IQI",
    "Identifier": "46133G107",
-   "Weight": "3.8",
-   "Market Value": "51578.8",
+   "Weight": "3.82",
+   "Market Value": "51334.64",
    "Shares Held": "6104",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NUVEEN ENHANCED MUNICIPAL CREDIT OPPORTUNITIES FUND",
-   "Ticker": "NZF",
-   "Identifier": "67070X101",
-   "Weight": "3.8",
-   "Market Value": "51576",
-   "Shares Held": "4912",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Municipal Opportunity Trust",
    "Ticker": "VMO",
    "Identifier": "46132C107",
-   "Weight": "3.79",
-   "Market Value": "51534.72",
+   "Weight": "3.8",
+   "Market Value": "51161.28",
    "Shares Held": "6224",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NUVEEN ENHANCED MUNICIPAL CREDIT OPPORTUNITIES FUND",
+   "Ticker": "NZF",
+   "Identifier": "67070X101",
+   "Weight": "3.77",
+   "Market Value": "50691.84",
+   "Shares Held": "4912",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Municipal Trust",
    "Ticker": "VKQ",
    "Identifier": "46131J103",
-   "Weight": "3.78",
-   "Market Value": "51384.32",
+   "Weight": "3.76",
+   "Market Value": "50643.2",
    "Shares Held": "6176",
    "SEDOL": ""
   },
@@ -81,34 +81,34 @@
    "Ticker": "VGM",
    "Identifier": "46131M106",
    "Weight": "3.74",
-   "Market Value": "50764.56",
+   "Market Value": "50351.84",
    "Shares Held": "5896",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NUVEEN ENHANCED AMT-FREE MUNICIPAL CREDIT OPPORTUNITIES FUND",
-   "Ticker": "NVG",
-   "Identifier": "67071L106",
-   "Weight": "3.74",
-   "Market Value": "50828.8",
-   "Shares Held": "4864",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Value Municipal Income Trust",
    "Ticker": "IIM",
    "Identifier": "46132P108",
-   "Weight": "3.72",
-   "Market Value": "50556.8",
+   "Weight": "3.73",
+   "Market Value": "50117.6",
    "Shares Held": "4880",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NUVEEN ENHANCED AMT-FREE MUNICIPAL CREDIT OPPORTUNITIES FUND",
+   "Ticker": "NVG",
+   "Identifier": "67071L106",
+   "Weight": "3.72",
+   "Market Value": "50099.2",
+   "Shares Held": "4864",
    "SEDOL": ""
   },
   {
    "Name": "Nuveen Municipal High Income Opportunity Fund",
    "Ticker": "NMZ",
    "Identifier": "670682103",
-   "Weight": "3.66",
-   "Market Value": "49758.24",
+   "Weight": "3.67",
+   "Market Value": "49396.8",
    "Shares Held": "6024",
    "SEDOL": ""
   },
@@ -116,8 +116,8 @@
    "Name": "Nuveen New York AMT-Free Quality Municipal Income Fund",
    "Ticker": "NRK",
    "Identifier": "670656107",
-   "Weight": "3.6",
-   "Market Value": "48971.68",
+   "Weight": "3.59",
+   "Market Value": "48301.6",
    "Shares Held": "5584",
    "SEDOL": ""
   },
@@ -126,7 +126,7 @@
    "Ticker": "NAD",
    "Identifier": "67066V101",
    "Weight": "3.56",
-   "Market Value": "48414.32",
+   "Market Value": "47831.6",
    "Shares Held": "4856",
    "SEDOL": ""
   },
@@ -135,7 +135,7 @@
    "Ticker": "NEA",
    "Identifier": "670657105",
    "Weight": "3.54",
-   "Market Value": "48129.92",
+   "Market Value": "47677.76",
    "Shares Held": "5024",
    "SEDOL": ""
   },
@@ -143,8 +143,8 @@
    "Name": "Nuveen New York Quality Municipal Income Fund",
    "Ticker": "NAN",
    "Identifier": "67066X107",
-   "Weight": "3.5",
-   "Market Value": "47521.92",
+   "Weight": "3.51",
+   "Market Value": "47216.64",
    "Shares Held": "5088",
    "SEDOL": ""
   },
@@ -152,9 +152,18 @@
    "Name": "Nuveen California Quality Municipal Income Fund",
    "Ticker": "NAC",
    "Identifier": "67066Y105",
-   "Weight": "3.45",
-   "Market Value": "46918.56",
+   "Weight": "3.44",
+   "Market Value": "46325.28",
    "Shares Held": "4944",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Franklin Managed Municipal Income Trust",
+   "Ticker": "PMM",
+   "Identifier": "746823103",
+   "Weight": "3.26",
+   "Market Value": "43923.6",
+   "Shares Held": "7560",
    "SEDOL": ""
   },
   {
@@ -162,17 +171,8 @@
    "Ticker": "MFM",
    "Identifier": "552738106",
    "Weight": "3.23",
-   "Market Value": "43925.76",
+   "Market Value": "43482.96",
    "Shares Held": "8856",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Franklin Managed Municipal Income Trust",
-   "Ticker": "PMM",
-   "Identifier": "746823103",
-   "Weight": "3.21",
-   "Market Value": "43621.2",
-   "Shares Held": "7560",
    "SEDOL": ""
   },
   {
@@ -180,7 +180,7 @@
    "Ticker": "SBI",
    "Identifier": "958435109",
    "Weight": "3.19",
-   "Market Value": "43305.6",
+   "Market Value": "42868.8",
    "Shares Held": "6240",
    "SEDOL": ""
   },
@@ -188,8 +188,8 @@
    "Name": "Eaton Vance Municipal Bond Fund",
    "Ticker": "EIM",
    "Identifier": "27827X101",
-   "Weight": "3.11",
-   "Market Value": "42198.64",
+   "Weight": "3.13",
+   "Market Value": "42150.08",
    "Shares Held": "4856",
    "SEDOL": ""
   },
@@ -197,8 +197,8 @@
    "Name": "BlackRock MuniAssets Fund Inc",
    "Ticker": "MUA",
    "Identifier": "09254J102",
-   "Weight": "3.1",
-   "Market Value": "42048.72",
+   "Weight": "3.07",
+   "Market Value": "41343.37",
    "Shares Held": "4536",
    "SEDOL": ""
   },
@@ -206,8 +206,8 @@
    "Name": "PIMCO Municipal Income Fund II",
    "Ticker": "PML",
    "Identifier": "72200W106",
-   "Weight": "3.09",
-   "Market Value": "41920",
+   "Weight": "3.07",
+   "Market Value": "41347.2",
    "Shares Held": "6400",
    "SEDOL": ""
   },
@@ -215,8 +215,8 @@
    "Name": "Western Asset Managed Municipals Fund Inc",
    "Ticker": "MMU",
    "Identifier": "95766M105",
-   "Weight": "3.08",
-   "Market Value": "41794.4",
+   "Weight": "3.05",
+   "Market Value": "41090",
    "Shares Held": "4696",
    "SEDOL": ""
   },
@@ -224,26 +224,17 @@
    "Name": "BlackRock MuniYield Quality Fund III Inc",
    "Ticker": "MYI",
    "Identifier": "09254E103",
-   "Weight": "3.01",
-   "Market Value": "40859.68",
+   "Weight": "2.99",
+   "Market Value": "40205.34",
    "Shares Held": "4208",
-   "SEDOL": ""
-  },
-  {
-   "Name": "BlackRock MuniYield Quality Fund Inc",
-   "Ticker": "MQY",
-   "Identifier": "09254F100",
-   "Weight": "2.97",
-   "Market Value": "40360.32",
-   "Shares Held": "4032",
    "SEDOL": ""
   },
   {
    "Name": "Neuberger Municipal Fund Inc",
    "Ticker": "NBH",
    "Identifier": "64124P101",
-   "Weight": "2.97",
-   "Market Value": "40299.2",
+   "Weight": "2.98",
+   "Market Value": "40118.08",
    "Shares Held": "4528",
    "SEDOL": ""
   },
@@ -252,16 +243,25 @@
    "Ticker": "MHD",
    "Identifier": "09253N104",
    "Weight": "2.96",
-   "Market Value": "40215.36",
+   "Market Value": "39826.12",
    "Shares Held": "3912",
+   "SEDOL": ""
+  },
+  {
+   "Name": "BlackRock MuniYield Quality Fund Inc",
+   "Ticker": "MQY",
+   "Identifier": "09254F100",
+   "Weight": "2.96",
+   "Market Value": "39803.9",
+   "Shares Held": "4032",
    "SEDOL": ""
   },
   {
    "Name": "BlackRock MuniYield New York Quality Fund Inc",
    "Ticker": "MYN",
    "Identifier": "09255E102",
-   "Weight": "2.95",
-   "Market Value": "40090.08",
+   "Weight": "2.92",
+   "Market Value": "39298.45",
    "Shares Held": "4624",
    "SEDOL": ""
   },
@@ -269,8 +269,8 @@
    "Name": "BlackRock MuniHoldings California Quality Fund Inc",
    "Ticker": "MUC",
    "Identifier": "09254L107",
-   "Weight": "2.91",
-   "Market Value": "39498.8",
+   "Weight": "2.9",
+   "Market Value": "39070.72",
    "Shares Held": "4136",
    "SEDOL": ""
   },
@@ -287,9 +287,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.04",
-   "Market Value": "529.9",
-   "Shares Held": "529.9",
+   "Weight": "0.16",
+   "Market Value": "2145.19",
+   "Shares Held": "2145.19",
    "SEDOL": ""
   }
  ]
