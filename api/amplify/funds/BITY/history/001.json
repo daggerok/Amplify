@@ -2,7 +2,7 @@
  "ticker": "BITY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 406,
+ "totalRows": 407,
  "headers": [
   "Date",
   "Close",
@@ -2445,6 +2445,12 @@
    "Close": "14.714",
    "Adj Close": "14.71",
    "Volume": "1000"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "14.5114",
+   "Adj Close": "14.51",
+   "Volume": "1296"
   }
  ]
 }

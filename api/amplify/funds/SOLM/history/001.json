@@ -2,7 +2,7 @@
  "ticker": "SOLM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 277,
+ "totalRows": 278,
  "headers": [
   "Date",
   "Close",
@@ -1671,6 +1671,12 @@
    "Close": "4.244",
    "Adj Close": "4.24",
    "Volume": "10700"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "4.0799",
+   "Adj Close": "4.08",
+   "Volume": "14566"
   }
  ]
 }

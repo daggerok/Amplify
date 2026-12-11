@@ -2,7 +2,7 @@
  "ticker": "BATT",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2141,
+ "totalRows": 2142,
  "headers": [
   "Date",
   "Close",
@@ -855,6 +855,12 @@
    "Close": "11.04",
    "Adj Close": "11.04",
    "Volume": "37800"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "11.121",
+   "Adj Close": "11.12",
+   "Volume": "26434"
   }
  ]
 }

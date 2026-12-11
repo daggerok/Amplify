@@ -2,7 +2,7 @@
  "ticker": "BAGY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 406,
+ "totalRows": 407,
  "headers": [
   "Date",
   "Close",
@@ -2445,6 +2445,12 @@
    "Close": "12.443",
    "Adj Close": "12.44",
    "Volume": "700"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "12.2813",
+   "Adj Close": "12.28",
+   "Volume": "1745"
   }
  ]
 }

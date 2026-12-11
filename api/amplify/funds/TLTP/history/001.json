@@ -2,7 +2,7 @@
  "ticker": "TLTP",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 531,
+ "totalRows": 532,
  "headers": [
   "Date",
   "Close",
@@ -3195,6 +3195,12 @@
    "Close": "19.360001",
    "Adj Close": "19.36",
    "Volume": "37300"
+  },
+  {
+   "Date": "Dec 11 2026",
+   "Close": "19.389999",
+   "Adj Close": "19.39",
+   "Volume": "25442"
   }
  ]
 }
