@@ -1,0 +1,107 @@
+{
+ "ticker": "TACK",
+ "page": 1,
+ "pageSize": 250,
+ "totalRows": 10,
+ "headers": [
+  "Name",
+  "Ticker",
+  "Identifier",
+  "Weight",
+  "Market Value",
+  "Shares Held",
+  "SEDOL"
+ ],
+ "rows": [
+  {
+   "Name": "State Street SPDR Portfolio Long Term Treasury Index ETF",
+   "Ticker": "SPTL",
+   "Identifier": "78464A664",
+   "Weight": "13.12",
+   "Market Value": "36389015.48",
+   "Shares Held": "1456726",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street SPDR Portfolio Short Term Treasury Index ETF",
+   "Ticker": "SPTS",
+   "Identifier": "78468R101",
+   "Weight": "13.1",
+   "Market Value": "36333394.5",
+   "Shares Held": "1264650",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street Consumer Staples Select Sector SPDR ETF",
+   "Ticker": "XLP",
+   "Identifier": "81369Y308",
+   "Weight": "12.83",
+   "Market Value": "35606917.44",
+   "Shares Held": "398823",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street Health Care Select Sector SPDR ETF",
+   "Ticker": "XLV",
+   "Identifier": "81369Y209",
+   "Weight": "12.72",
+   "Market Value": "35299243.62",
+   "Shares Held": "196697",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SPDR Gold MiniShares Trust",
+   "Ticker": "GLDM",
+   "Identifier": "98149E303",
+   "Weight": "12.37",
+   "Market Value": "34307852.28",
+   "Shares Held": "466266",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street Materials Select Sector SPDR ETF",
+   "Ticker": "XLB",
+   "Identifier": "81369Y100",
+   "Weight": "12.16",
+   "Market Value": "33726301.2",
+   "Shares Held": "676420",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street Technology Select Sector SPDR ETF",
+   "Ticker": "XLK",
+   "Identifier": "81369Y803",
+   "Weight": "11.65",
+   "Market Value": "32321004.51",
+   "Shares Held": "207093",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street Energy Select Sector SPDR ETF",
+   "Ticker": "XLE",
+   "Identifier": "81369Y506",
+   "Weight": "11.4",
+   "Market Value": "31624925.92",
+   "Shares Held": "537656",
+   "SEDOL": ""
+  },
+  {
+   "Name": "BBH SWEEP VEHICLE 12/31/2040",
+   "Ticker": "BBHETFMM",
+   "Identifier": "BBHETFMM",
+   "Weight": "0.67",
+   "Market Value": "1867410.61",
+   "Shares Held": "1867410.61",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "-0.02",
+   "Market Value": "-52800.72",
+   "Shares Held": "-52800.72",
+   "SEDOL": ""
+  }
+ ]
+}

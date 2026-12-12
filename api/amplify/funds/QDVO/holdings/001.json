@@ -2,7 +2,7 @@
  "ticker": "QDVO",
  "page": 1,
  "pageSize": 250,
- "totalRows": 43,
+ "totalRows": 47,
  "headers": [
   "Name",
   "Ticker",
@@ -14,39 +14,39 @@
  ],
  "rows": [
   {
-   "Name": "Apple Inc",
-   "Ticker": "AAPL",
-   "Identifier": "037833100",
-   "Weight": "9.02",
-   "Market Value": "60716496.9",
-   "Shares Held": "177830",
-   "SEDOL": ""
-  },
-  {
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "7.77",
-   "Market Value": "52296679.06",
-   "Shares Held": "52296679.06",
+   "Weight": "9.34",
+   "Market Value": "63534705.29",
+   "Shares Held": "63534705.29",
    "SEDOL": ""
   },
   {
-   "Name": "Alphabet Inc",
-   "Ticker": "GOOGL",
-   "Identifier": "02079K305",
-   "Weight": "7.46",
-   "Market Value": "50219475.12",
-   "Shares Held": "184644",
+   "Name": "Apple Inc",
+   "Ticker": "AAPL",
+   "Identifier": "037833100",
+   "Weight": "8.85",
+   "Market Value": "60222129.5",
+   "Shares Held": "177830",
    "SEDOL": ""
   },
   {
    "Name": "NVIDIA Corp",
    "Ticker": "NVDA",
    "Identifier": "67066G104",
-   "Weight": "7.14",
-   "Market Value": "48109006.25",
-   "Shares Held": "383125",
+   "Weight": "8.03",
+   "Market Value": "54598781.25",
+   "Shares Held": "428125",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Alphabet Inc",
+   "Ticker": "GOOGL",
+   "Identifier": "02079K305",
+   "Weight": "7.3",
+   "Market Value": "49641539.4",
+   "Shares Held": "184644",
    "SEDOL": ""
   },
   {
@@ -54,7 +54,7 @@
    "Ticker": "AMZN",
    "Identifier": "023135106",
    "Weight": "6.56",
-   "Market Value": "44175054.42",
+   "Market Value": "44616999.42",
    "Shares Held": "176778",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "Microsoft Corp",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "6.14",
-   "Market Value": "41341708.8",
+   "Weight": "6.05",
+   "Market Value": "41183494.38",
    "Shares Held": "93618",
    "SEDOL": ""
   },
@@ -71,17 +71,26 @@
    "Name": "Eli Lilly & Co",
    "Ticker": "LLY",
    "Identifier": "532457108",
-   "Weight": "4.53",
-   "Market Value": "30490274.88",
+   "Weight": "4.5",
+   "Market Value": "30598884.16",
    "Shares Held": "22256",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Broadcom Inc",
+   "Ticker": "AVGO",
+   "Identifier": "11135F101",
+   "Weight": "4.42",
+   "Market Value": "30067418.8",
+   "Shares Held": "85711",
    "SEDOL": ""
   },
   {
    "Name": "Meta Platforms Inc",
    "Ticker": "META",
    "Identifier": "30303M102",
-   "Weight": "4.02",
-   "Market Value": "27076828.66",
+   "Weight": "4.21",
+   "Market Value": "28639498.69",
    "Shares Held": "41699",
    "SEDOL": ""
   },
@@ -89,35 +98,35 @@
    "Name": "Micron Technology Inc",
    "Ticker": "MU",
    "Identifier": "595112103",
-   "Weight": "3.85",
-   "Market Value": "25898797.53",
+   "Weight": "4.06",
+   "Market Value": "27613050.75",
    "Shares Held": "36489",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Broadcom Inc",
-   "Ticker": "AVGO",
-   "Identifier": "11135F101",
-   "Weight": "3.8",
-   "Market Value": "25558221.26",
-   "Shares Held": "79211",
    "SEDOL": ""
   },
   {
    "Name": "Tesla Inc",
    "Ticker": "TSLA",
    "Identifier": "88160R101",
-   "Weight": "3.33",
-   "Market Value": "22440050.09",
+   "Weight": "3.31",
+   "Market Value": "22523909.19",
    "Shares Held": "64507",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Advanced Micro Devices Inc",
+   "Ticker": "AMD",
+   "Identifier": "007903107",
+   "Weight": "2.88",
+   "Market Value": "19610264.8",
+   "Shares Held": "46660",
    "SEDOL": ""
   },
   {
    "Name": "Visa Inc",
    "Ticker": "V",
    "Identifier": "92826C839",
-   "Weight": "2.9",
-   "Market Value": "19536113.29",
+   "Weight": "2.86",
+   "Market Value": "19485742.6",
    "Shares Held": "45379",
    "SEDOL": ""
   },
@@ -125,26 +134,17 @@
    "Name": "Amplify Samsung SOFR ETF",
    "Ticker": "SOFR",
    "Identifier": "032108672",
-   "Weight": "2.85",
-   "Market Value": "19192373.2",
-   "Shares Held": "191732",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Advanced Micro Devices Inc",
-   "Ticker": "AMD",
-   "Identifier": "007903107",
    "Weight": "2.82",
-   "Market Value": "19011617",
-   "Shares Held": "46660",
+   "Market Value": "19202918.46",
+   "Shares Held": "191732",
    "SEDOL": ""
   },
   {
    "Name": "Cisco Systems Inc",
    "Ticker": "CSCO",
    "Identifier": "17275R102",
-   "Weight": "2.45",
-   "Market Value": "16523059.36",
+   "Weight": "2.46",
+   "Market Value": "16736572.36",
    "Shares Held": "142342",
    "SEDOL": ""
   },
@@ -152,54 +152,45 @@
    "Name": "Allstate Corp/The",
    "Ticker": "ALL",
    "Identifier": "020002101",
-   "Weight": "2.02",
-   "Market Value": "13609305.61",
+   "Weight": "1.93",
+   "Market Value": "13113576.48",
    "Shares Held": "52237",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Altria Group Inc",
-   "Ticker": "MO",
-   "Identifier": "02209S103",
-   "Weight": "1.74",
-   "Market Value": "11719392.4",
-   "Shares Held": "151570",
    "SEDOL": ""
   },
   {
    "Name": "Palantir Technologies Inc",
    "Ticker": "PLTR",
    "Identifier": "69608A108",
-   "Weight": "1.74",
-   "Market Value": "11745336.06",
+   "Weight": "1.72",
+   "Market Value": "11677800.54",
    "Shares Held": "64938",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Costco Wholesale Corp",
-   "Ticker": "COST",
-   "Identifier": "22160K105",
-   "Weight": "1.73",
-   "Market Value": "11637816.48",
-   "Shares Held": "10914",
    "SEDOL": ""
   },
   {
    "Name": "AbbVie Inc",
    "Ticker": "ABBV",
    "Identifier": "00287Y109",
-   "Weight": "1.72",
-   "Market Value": "11599109.28",
+   "Weight": "1.69",
+   "Market Value": "11509653.96",
    "Shares Held": "39582",
    "SEDOL": ""
   },
   {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "1.7",
-   "Market Value": "11434364.19",
-   "Shares Held": "11434364.19",
+   "Name": "Altria Group Inc",
+   "Ticker": "MO",
+   "Identifier": "02209S103",
+   "Weight": "1.68",
+   "Market Value": "11429893.7",
+   "Shares Held": "151570",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Costco Wholesale Corp",
+   "Ticker": "COST",
+   "Identifier": "22160K105",
+   "Weight": "1.68",
+   "Market Value": "11447476.32",
+   "Shares Held": "10914",
    "SEDOL": ""
   },
   {
@@ -207,7 +198,7 @@
    "Ticker": "RTX",
    "Identifier": "75513E101",
    "Weight": "1.62",
-   "Market Value": "10921197.84",
+   "Market Value": "10991615.88",
    "Shares Held": "53347",
    "SEDOL": ""
   },
@@ -215,8 +206,8 @@
    "Name": "Walmart Inc",
    "Ticker": "WMT",
    "Identifier": "931142103",
-   "Weight": "1.61",
-   "Market Value": "10820283.13",
+   "Weight": "1.59",
+   "Market Value": "10802665.83",
    "Shares Held": "86999",
    "SEDOL": ""
   },
@@ -224,17 +215,26 @@
    "Name": "Hasbro Inc",
    "Ticker": "HAS",
    "Identifier": "418056107",
-   "Weight": "1.54",
-   "Market Value": "10380302.43",
+   "Weight": "1.55",
+   "Market Value": "10514778.35",
    "Shares Held": "88471",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Lam Research Corp",
+   "Ticker": "LRCX",
+   "Identifier": "512807306",
+   "Weight": "1.53",
+   "Market Value": "10404772.3",
+   "Shares Held": "57122",
    "SEDOL": ""
   },
   {
    "Name": "Amgen Inc",
    "Ticker": "AMGN",
    "Identifier": "031162100",
-   "Weight": "1.39",
-   "Market Value": "9357461.13",
+   "Weight": "1.38",
+   "Market Value": "9370356.48",
    "Shares Held": "19839",
    "SEDOL": ""
   },
@@ -242,8 +242,8 @@
    "Name": "Palo Alto Networks Inc",
    "Ticker": "PANW",
    "Identifier": "697435105",
-   "Weight": "1.22",
-   "Market Value": "8222082.88",
+   "Weight": "1.21",
+   "Market Value": "8235189.68",
    "Shares Held": "18724",
    "SEDOL": ""
   },
@@ -251,54 +251,72 @@
    "Name": "Space Exploration Technologies Corp",
    "Ticker": "SPCX",
    "Identifier": "84615Q103",
-   "Weight": "1.13",
-   "Market Value": "7593754.9",
+   "Weight": "1.16",
+   "Market Value": "7895934.2",
    "Shares Held": "54545",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Lam Research Corp",
-   "Ticker": "LRCX",
-   "Identifier": "512807306",
-   "Weight": "1.09",
-   "Market Value": "7314370.14",
-   "Shares Held": "41122",
    "SEDOL": ""
   },
   {
    "Name": "Coca-Cola Co/The",
    "Ticker": "KO",
    "Identifier": "191216100",
-   "Weight": "1.06",
-   "Market Value": "7119368.82",
+   "Weight": "1.04",
+   "Market Value": "7044569.82",
    "Shares Held": "74799",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Applied Materials Inc",
-   "Ticker": "AMAT",
-   "Identifier": "038222105",
-   "Weight": "0.81",
-   "Market Value": "5443364.6",
-   "Shares Held": "18334",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Netflix Inc",
-   "Ticker": "NFLX",
-   "Identifier": "64110L106",
-   "Weight": "0.72",
-   "Market Value": "4867948.54",
-   "Shares Held": "81146",
    "SEDOL": ""
   },
   {
    "Name": "Texas Instruments Inc",
    "Ticker": "TXN",
    "Identifier": "882508104",
-   "Weight": "0.71",
-   "Market Value": "4752350.85",
-   "Shares Held": "17615",
+   "Weight": "1",
+   "Market Value": "6790047.75",
+   "Shares Held": "24615",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Lockheed Martin Corp",
+   "Ticker": "LMT",
+   "Identifier": "539830109",
+   "Weight": "0.99",
+   "Market Value": "6713740",
+   "Shares Held": "11000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Applied Materials Inc",
+   "Ticker": "AMAT",
+   "Identifier": "038222105",
+   "Weight": "0.84",
+   "Market Value": "5681156.58",
+   "Shares Held": "18334",
+   "SEDOL": ""
+  },
+  {
+   "Name": "McKesson Corp",
+   "Ticker": "MCK",
+   "Identifier": "58155Q103",
+   "Weight": "0.74",
+   "Market Value": "5033700",
+   "Shares Held": "4700",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Netflix Inc",
+   "Ticker": "NFLX",
+   "Identifier": "64110L106",
+   "Weight": "0.74",
+   "Market Value": "5022125.94",
+   "Shares Held": "81146",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Docusign Inc",
+   "Ticker": "DOCU",
+   "Identifier": "256163106",
+   "Weight": "0.73",
+   "Market Value": "4998340",
+   "Shares Held": "61000",
    "SEDOL": ""
   },
   {
@@ -306,7 +324,7 @@
    "Ticker": "SNDK",
    "Identifier": "80004C200",
    "Weight": "0.67",
-   "Market Value": "4534453.54",
+   "Market Value": "4542946.02",
    "Shares Held": "53078",
    "SEDOL": ""
   },
@@ -314,8 +332,8 @@
    "Name": "Intel Corp",
    "Ticker": "INTC",
    "Identifier": "458140100",
-   "Weight": "0.58",
-   "Market Value": "3937978.08",
+   "Weight": "0.59",
+   "Market Value": "4039236.15",
    "Shares Held": "73911",
    "SEDOL": ""
   },
@@ -323,8 +341,8 @@
    "Name": "SentinelOne Inc",
    "Ticker": "S",
    "Identifier": "81730H109",
-   "Weight": "0.5",
-   "Market Value": "3390191.28",
+   "Weight": "0.49",
+   "Market Value": "3299913.63",
    "Shares Held": "106209",
    "SEDOL": ""
   },
@@ -332,9 +350,18 @@
    "Name": "Take-Two Interactive Software Inc",
    "Ticker": "TTWO",
    "Identifier": "874054109",
-   "Weight": "0.47",
-   "Market Value": "3161425.8",
+   "Weight": "0.48",
+   "Market Value": "3247671.96",
    "Shares Held": "14001",
+   "SEDOL": ""
+  },
+  {
+   "Name": "MO US 12/18/26 C77",
+   "Ticker": "MO 261218C00077000",
+   "Identifier": "MO 261218C00077000",
+   "Weight": "-0.01",
+   "Market Value": "-50500",
+   "Shares Held": "-1000",
    "SEDOL": ""
   },
   {
@@ -342,17 +369,26 @@
    "Ticker": "AMGN 261218C00475000",
    "Identifier": "AMGN 261218C00475000",
    "Weight": "-0.02",
-   "Market Value": "-109125",
+   "Market Value": "-113250",
    "Shares Held": "-150",
    "SEDOL": ""
   },
   {
-   "Name": "MO US 12/18/26 C77",
-   "Ticker": "MO 261218C00077000",
-   "Identifier": "MO 261218C00077000",
+   "Name": "KO US 12/18/26 C92.5",
+   "Ticker": "KO 261218C00092500",
+   "Identifier": "KO 261218C00092500",
    "Weight": "-0.02",
-   "Market Value": "-135000",
-   "Shares Held": "-1000",
+   "Market Value": "-131725",
+   "Shares Held": "-550",
+   "SEDOL": ""
+  },
+  {
+   "Name": "ALL US 12/18/26 C250",
+   "Ticker": "ALL 261218C00250000",
+   "Identifier": "ALL 261218C00250000",
+   "Weight": "-0.03",
+   "Market Value": "-175935",
+   "Shares Held": "-317",
    "SEDOL": ""
   },
   {
@@ -360,7 +396,7 @@
    "Ticker": "NDXP 261218C27100000",
    "Identifier": "NDXP 261218C27100000",
    "Weight": "-0.03",
-   "Market Value": "-187050",
+   "Market Value": "-209100",
    "Shares Held": "-15",
    "SEDOL": ""
   },
@@ -368,26 +404,17 @@
    "Name": "RTX US 12/18/26 C200",
    "Ticker": "RTX 261218C00200000",
    "Identifier": "RTX 261218C00200000",
-   "Weight": "-0.04",
-   "Market Value": "-262000",
+   "Weight": "-0.05",
+   "Market Value": "-308000",
    "Shares Held": "-400",
-   "SEDOL": ""
-  },
-  {
-   "Name": "ALL US 12/18/26 C250",
-   "Ticker": "ALL 261218C00250000",
-   "Identifier": "ALL 261218C00250000",
-   "Weight": "-0.06",
-   "Market Value": "-385155",
-   "Shares Held": "-317",
    "SEDOL": ""
   },
   {
    "Name": "ABBV US 12/18/26 C280",
    "Ticker": "ABBV 261218C00280000",
    "Identifier": "ABBV 261218C00280000",
-   "Weight": "-0.08",
-   "Market Value": "-559480",
+   "Weight": "-0.07",
+   "Market Value": "-493485",
    "Shares Held": "-394",
    "SEDOL": ""
   },
@@ -395,9 +422,18 @@
    "Name": "HAS US 12/18/26 C100",
    "Ticker": "HAS 261218C00100000",
    "Identifier": "HAS 261218C00100000",
-   "Weight": "-0.16",
-   "Market Value": "-1060960",
+   "Weight": "-0.17",
+   "Market Value": "-1146080",
    "Shares Held": "-608",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "-4.31",
+   "Market Value": "-29320103.03",
+   "Shares Held": "-29320103.03",
    "SEDOL": ""
   }
  ]

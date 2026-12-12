@@ -2,7 +2,7 @@
  "ticker": "SWAN",
  "page": 1,
  "pageSize": 250,
- "totalRows": 14,
+ "totalRows": 13,
  "headers": [
   "Name",
   "Ticker",
@@ -14,21 +14,21 @@
  ],
  "rows": [
   {
-   "Name": "United States Treasury Note/Bond 2.875% 05/15/2032",
+   "Name": "United States Treasury Note/Bond 5% 11/15/2036",
    "Ticker": "-",
-   "Identifier": "91282CEP2",
+   "Identifier": "91282CRX1",
    "Weight": "9.31",
-   "Market Value": "13242414.57",
-   "Shares Held": "14574000",
+   "Market Value": "13281299.7",
+   "Shares Held": "13161000",
    "SEDOL": ""
   },
   {
-   "Name": "United States Treasury Note/Bond 4.125% 11/15/2032",
+   "Name": "United States Treasury Note/Bond 2.875% 05/15/2032",
    "Ticker": "-",
-   "Identifier": "91282CFV8",
+   "Identifier": "91282CEP2",
    "Weight": "9.3",
-   "Market Value": "13230098.9",
-   "Shares Held": "13713000",
+   "Market Value": "13273441.31",
+   "Shares Held": "14574000",
    "SEDOL": ""
   },
   {
@@ -36,7 +36,7 @@
    "Ticker": "-",
    "Identifier": "91282CLW9",
    "Weight": "9.3",
-   "Market Value": "13230050.57",
+   "Market Value": "13272336.36",
    "Shares Held": "13790000",
    "SEDOL": ""
   },
@@ -45,7 +45,7 @@
    "Ticker": "-",
    "Identifier": "91282CQQ7",
    "Weight": "9.3",
-   "Market Value": "13222223.45",
+   "Market Value": "13269595.63",
    "Shares Held": "13781000",
    "SEDOL": ""
   },
@@ -54,17 +54,8 @@
    "Ticker": "-",
    "Identifier": "91282CPJ4",
    "Weight": "9.3",
-   "Market Value": "13231355.4",
+   "Market Value": "13278614.28",
    "Shares Held": "14150000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Note/Bond 5% 11/15/2036",
-   "Ticker": "-",
-   "Identifier": "91282CRX1",
-   "Weight": "9.3",
-   "Market Value": "13234002.49",
-   "Shares Held": "13161000",
    "SEDOL": ""
   },
   {
@@ -72,8 +63,17 @@
    "Ticker": "-",
    "Identifier": "91282CHC8",
    "Weight": "9.29",
-   "Market Value": "13219289.97",
+   "Market Value": "13252953.25",
    "Shares Held": "14363000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Note/Bond 4.125% 11/15/2032",
+   "Ticker": "-",
+   "Identifier": "91282CFV8",
+   "Weight": "9.29",
+   "Market Value": "13259828.13",
+   "Shares Held": "13713000",
    "SEDOL": ""
   },
   {
@@ -81,7 +81,7 @@
    "Ticker": "-",
    "Identifier": "91282CNC1",
    "Weight": "9.29",
-   "Market Value": "13213585.63",
+   "Market Value": "13256493.91",
    "Shares Held": "13817000",
    "SEDOL": ""
   },
@@ -90,7 +90,7 @@
    "Ticker": "-",
    "Identifier": "91282CKQ3",
    "Weight": "9.28",
-   "Market Value": "13205699.77",
+   "Market Value": "13241311.88",
    "Shares Held": "13607000",
    "SEDOL": ""
   },
@@ -98,8 +98,8 @@
    "Name": "United States Treasury Note/Bond 4.5% 11/15/2033",
    "Ticker": "-",
    "Identifier": "91282CJJ1",
-   "Weight": "9.28",
-   "Market Value": "13200672.2",
+   "Weight": "9.27",
+   "Market Value": "13234607.88",
    "Shares Held": "13469000",
    "SEDOL": ""
   },
@@ -107,8 +107,8 @@
    "Name": "SPY 12/17/2027 705.01 C",
    "Ticker": "2SPY 271217C00705010",
    "Identifier": "2SPY 271217C00705010",
-   "Weight": "4.28",
-   "Market Value": "6088290",
+   "Weight": "4.3",
+   "Market Value": "6129836.7",
    "Shares Held": "871",
    "SEDOL": ""
   },
@@ -117,26 +117,17 @@
    "Ticker": "2SPY 270617C00720010",
    "Identifier": "2SPY 270617C00720010",
    "Weight": "2.39",
-   "Market Value": "3395376",
+   "Market Value": "3410241.6",
    "Shares Held": "912",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "1.93",
-   "Market Value": "2738251.89",
-   "Shares Held": "2738251.89",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-1.56",
-   "Market Value": "-2218937.82",
-   "Shares Held": "-2218937.82",
+   "Weight": "0.39",
+   "Market Value": "563549.57",
+   "Shares Held": "563549.57",
    "SEDOL": ""
   }
  ]
