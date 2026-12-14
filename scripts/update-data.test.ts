@@ -470,12 +470,12 @@ describe('metrics', () => {
     try {
       stubWorld(baseWorld());
       const { lines } = await runLogged({}, dir);
-      const between = lines.slice(lines.findIndex(line => line.startsWith('[ filter   ]')) + 1, lines.findIndex(line => line.startsWith('[ done     ]')));
+      const between = lines.slice(lines.findIndex(line => line.startsWith('[ filter    ]')) + 1, lines.findIndex(line => line.startsWith('[ done      ]')));
       expect(between.length).toBeGreaterThan(0);
       expect(between.filter(line => !/^\[\s*\d+\/\d+\s*\]/.test(line))).toEqual([]);
       stubWorld(baseWorld());
       const verbose = await runLogged({ VERBOSE: 'true' }, dir);
-      expect(verbose.lines).toContain('[ index    ] fetched data is unchanged; keeping api/amplify/index.json untouched');
+      expect(verbose.lines).toContain('[ index     ] fetched data is unchanged; keeping api/amplify/index.json untouched');
     } finally { rmSync(dir, { recursive: true, force: true }); }
   });
 
@@ -902,7 +902,7 @@ describe('pipeline 2', () => {
       const run = await runLogged({ TICKERS: 'AAA' }, dir);
       expect(calls.filter(url => /\bAAA\b/i.test(decodeURIComponent(url)))).toEqual([]);
       expect(run.code).toBe(0);
-      expect(run.lines.some(line => /^\[ closed {3}\] AAA: /.test(line))).toBe(true);
+      expect(run.lines.some(line => /^\[ closed {4}\] AAA: /.test(line))).toBe(true);
       expect(run.lines.some(line => /failed/.test(line) && !/ 0 failed/.test(line))).toBe(false);
       const closed = snapshot(dir);
       for (const path of Object.keys(first)) if (path !== 'index.json') expect([path, closed[path]]).toEqual([path, first[path]]);
@@ -1139,7 +1139,7 @@ describe('pipeline 4', () => {
       // the closes did not join (doubled): the history stays as published and the fund is no longer failed
       windowed(300, 1, 2);
       const broken = await runLogged({ TICKERS: 'AAA', HISTORY_RANGE: '1y' }, dir);
-      expect(broken.lines.some((line) => /^\[ chart    \] AAA: .*kept the published history/.test(line))).toBe(true); // no longer a failed fund (joinWindowedChart)
+      expect(broken.lines.some((line) => /^\[ chart     \] AAA: .*kept the published history/.test(line))).toBe(true); // no longer a failed fund (joinWindowedChart)
       expect(snapshot(dir)).toEqual(first);
       // a truncated default-range (`max`) answer never shrinks the history either (Yahoo served 2 bars for Franklin DVAL and USFI on 2026-10-29):
       // one that joins the published days keeps them all, one that does not join keeps the fund as published
@@ -1260,7 +1260,7 @@ describe('pipeline 5', () => {
       expect(JSON.stringify(readMeta(dir, 'AAA'))).not.toBe(meta);
       const from = Date.parse('2026-09-20T00:00:00Z') / 1000; // last published day Sep 30 minus 10 days
       expect(calls.some((url) => url.includes('/chart/AAA?') && url.includes(`period1=${from}&`))).toBe(true);
-      const lines = run.lines.filter((line) => line.startsWith('[ chart    ] AAA:'));
+      const lines = run.lines.filter((line) => line.startsWith('[ chart     ] AAA:'));
       expect(lines).toHaveLength(1);
       expect(lines[0]).toContain('kept the published history');
     } finally { rmSync(dir, { recursive: true, force: true }); }
