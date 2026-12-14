@@ -2,7 +2,7 @@
  "ticker": "SWAN",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2035,
+ "totalRows": 2036,
  "headers": [
   "Date",
   "Close",
@@ -219,6 +219,12 @@
    "Close": "30.66",
    "Adj Close": "30.66",
    "Volume": "40700"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "30.5921",
+   "Adj Close": "30.59",
+   "Volume": "11454"
   }
  ]
 }

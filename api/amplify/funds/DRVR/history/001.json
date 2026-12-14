@@ -2,7 +2,7 @@
  "ticker": "DRVR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 110,
+ "totalRows": 111,
  "headers": [
   "Date",
   "Close",
@@ -669,6 +669,12 @@
    "Close": "25.5",
    "Adj Close": "25.5",
    "Volume": "300"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "25.228399",
+   "Adj Close": "25.23",
+   "Volume": "6948"
   }
  ]
 }
