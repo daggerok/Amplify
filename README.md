@@ -145,6 +145,7 @@ The data schedule of the workflow: it starts every workday at 8:06, 12:11, 16:21
 ### Examples
 
 ```bash
+./scripts/update-data.ts -l 3   # for tests: 3 funds, same as MAX_FETCHES=3
 TICKERS="DIVO IDVO SILJ BLOK" ./scripts/update-data.ts
 SKIP_YAHOO=true HISTORY_RANGE=5y ./scripts/update-data.ts
 MAX_FETCHES=3 REQUEST_SLEEP=0.5 MAX_RETRIES=1 ./scripts/update-data.ts

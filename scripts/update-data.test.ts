@@ -13,6 +13,7 @@ import {
   dropCap, fetchText, isNotFound, setClock, setFetchTimeoutMs, setRunDeadlineMs, setSecInterval, trailingYield, holdingsGuard,
   CLOSED_FUNDS, closedFund, HOLDINGS_GUARD_RELAX, holdingsWeightCount, catalogOnlyRow, toIsoDate,
   parseNportFiling, parseSecFundTickers, parseSecCompanyNames, nportTickers, nportHoldingsSheet, nportIsFresh,
+  cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
 const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
@@ -262,6 +263,7 @@ describe('controls', () => {
     for (const value of ['auto', 'TRUE', 'False']) expect(resolveControls({}, {}, {}, { USE_SYSTEM_CA: value }).USE_SYSTEM_CA).toBe(value);
     for (const value of ['y', 'n', 'on', 'off']) expect(resolveControls({}, {}, {}, { VERBOSE: value }).VERBOSE).toBe(value);
   });
+  test('cli flags set their env vars', () => { expect(cliFlags(['-l', '3', '-p', '2']).env).toEqual({ MAX_FETCHES: '3', CONCURRENCY: '2' }); expect(CLI_FLAGS_HELP).toContain('--limit'); expect(CLI_FLAGS_HELP).toContain('for tests'); });
 });
 
 describe('controls 2', () => {
