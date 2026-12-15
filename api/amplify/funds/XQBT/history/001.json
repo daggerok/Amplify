@@ -2,7 +2,7 @@
  "ticker": "XQBT",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 81,
+ "totalRows": 82,
  "headers": [
   "Date",
   "Close",
@@ -495,6 +495,12 @@
    "Close": "18.02",
    "Adj Close": "18.02",
    "Volume": "1500"
+  },
+  {
+   "Date": "Dec 14 2026",
+   "Close": "17.889999",
+   "Adj Close": "17.89",
+   "Volume": "100"
   }
  ]
 }
