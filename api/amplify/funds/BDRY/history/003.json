@@ -2,7 +2,7 @@
  "ticker": "BDRY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2195,
+ "totalRows": 2196,
  "headers": [
   "Date",
   "Close",
@@ -1179,6 +1179,12 @@
    "Close": "13.71",
    "Adj Close": "13.71",
    "Volume": "10500"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "13.66",
+   "Adj Close": "13.66",
+   "Volume": "3136"
   }
  ]
 }

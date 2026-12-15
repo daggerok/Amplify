@@ -2,7 +2,7 @@
  "ticker": "YYYM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 194,
+ "totalRows": 195,
  "headers": [
   "Date",
   "Close",
@@ -1173,6 +1173,12 @@
    "Close": "16.959999",
    "Adj Close": "16.96",
    "Volume": "100"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "16.7777",
+   "Adj Close": "16.78",
+   "Volume": "4158"
   }
  ]
 }
