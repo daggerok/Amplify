@@ -2,7 +2,7 @@
  "ticker": "TKNQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 245,
+ "totalRows": 246,
  "headers": [
   "Date",
   "Close",
@@ -1478,6 +1478,12 @@
    "Date": "Dec 14 2026",
    "Close": "18.184",
    "Adj Close": "18.18",
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "18.021",
+   "Adj Close": "18.02",
    "Volume": "100"
   }
  ]
