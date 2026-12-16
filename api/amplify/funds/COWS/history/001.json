@@ -2,7 +2,7 @@
  "ticker": "COWS",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 818,
+ "totalRows": 819,
  "headers": [
   "Date",
   "Close",
@@ -4917,6 +4917,12 @@
    "Close": "38.486",
    "Adj Close": "38.49",
    "Volume": "59100"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "38.614601",
+   "Adj Close": "38.61",
+   "Volume": "46687"
   }
  ]
 }

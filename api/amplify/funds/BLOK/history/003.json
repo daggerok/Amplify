@@ -2,7 +2,7 @@
  "ticker": "BLOK",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2235,
+ "totalRows": 2236,
  "headers": [
   "Date",
   "Close",
@@ -1419,6 +1419,12 @@
    "Close": "41.279999",
    "Adj Close": "41.28",
    "Volume": "273800"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "41.810001",
+   "Adj Close": "41.81",
+   "Volume": "266184"
   }
  ]
 }

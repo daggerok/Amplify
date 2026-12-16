@@ -2,7 +2,7 @@
  "ticker": "CNBS",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1861,
+ "totalRows": 1862,
  "headers": [
   "Date",
   "Close",
@@ -5175,6 +5175,12 @@
    "Close": "19.57",
    "Adj Close": "19.57",
    "Volume": "45100"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "19.563101",
+   "Adj Close": "19.56",
+   "Volume": "16992"
   }
  ]
 }
