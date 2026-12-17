@@ -2,7 +2,7 @@
  "ticker": "MJ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2775,
+ "totalRows": 2776,
  "headers": [
   "Date",
   "Close",
@@ -4659,6 +4659,12 @@
    "Close": "18.620001",
    "Adj Close": "18.62",
    "Volume": "35400"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "18.950001",
+   "Adj Close": "18.95",
+   "Volume": "13812"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "SILJ",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3533,
+ "totalRows": 3534,
  "headers": [
   "Date",
   "Close",
@@ -3207,6 +3207,12 @@
    "Close": "20.5",
    "Adj Close": "20.5",
    "Volume": "3992400"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "21.254999",
+   "Adj Close": "21.25",
+   "Volume": "2310322"
   }
  ]
 }
