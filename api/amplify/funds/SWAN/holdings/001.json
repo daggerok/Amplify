@@ -14,38 +14,29 @@
  ],
  "rows": [
   {
-   "Name": "United States Treasury Note/Bond 4% 11/15/2035",
-   "Ticker": "-",
-   "Identifier": "91282CPJ4",
-   "Weight": "9.42",
-   "Market Value": "13379603.13",
-   "Shares Held": "14210000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Note/Bond 5% 11/15/2036",
-   "Ticker": "-",
-   "Identifier": "91282CRX1",
-   "Weight": "9.42",
-   "Market Value": "13383245.01",
-   "Shares Held": "13217000",
-   "SEDOL": ""
-  },
-  {
    "Name": "United States Treasury Note/Bond 2.875% 05/15/2032",
    "Ticker": "-",
    "Identifier": "91282CEP2",
-   "Weight": "9.41",
-   "Market Value": "13370214.61",
+   "Weight": "9.38",
+   "Market Value": "13337340.84",
    "Shares Held": "14636000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Note/Bond 4.125% 11/15/2032",
+   "Ticker": "-",
+   "Identifier": "91282CFV8",
+   "Weight": "9.37",
+   "Market Value": "13319408.01",
+   "Shares Held": "13771000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Note/Bond 4.25% 11/15/2034",
    "Ticker": "-",
    "Identifier": "91282CLW9",
-   "Weight": "9.41",
-   "Market Value": "13374176.74",
+   "Weight": "9.37",
+   "Market Value": "13325755.89",
    "Shares Held": "13850000",
    "SEDOL": ""
   },
@@ -53,35 +44,44 @@
    "Name": "United States Treasury Note/Bond 4.375% 05/15/2036",
    "Ticker": "-",
    "Identifier": "91282CQQ7",
-   "Weight": "9.41",
-   "Market Value": "13372784.99",
+   "Weight": "9.37",
+   "Market Value": "13316555.93",
    "Shares Held": "13841000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Note/Bond 4% 11/15/2035",
+   "Ticker": "-",
+   "Identifier": "91282CPJ4",
+   "Weight": "9.37",
+   "Market Value": "13327148.19",
+   "Shares Held": "14210000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Note/Bond 5% 11/15/2036",
+   "Ticker": "-",
+   "Identifier": "91282CRX1",
+   "Weight": "9.37",
+   "Market Value": "13325420.64",
+   "Shares Held": "13217000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Note/Bond 3.375% 05/15/2033",
    "Ticker": "-",
    "Identifier": "91282CHC8",
-   "Weight": "9.4",
-   "Market Value": "13354676.25",
+   "Weight": "9.36",
+   "Market Value": "13314669.38",
    "Shares Held": "14425000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Note/Bond 4.125% 11/15/2032",
-   "Ticker": "-",
-   "Identifier": "91282CFV8",
-   "Weight": "9.4",
-   "Market Value": "13356256.18",
-   "Shares Held": "13771000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Note/Bond 4.25% 05/15/2035",
    "Ticker": "-",
    "Identifier": "91282CNC1",
-   "Weight": "9.4",
-   "Market Value": "13360136.01",
+   "Weight": "9.36",
+   "Market Value": "13309181.33",
    "Shares Held": "13877000",
    "SEDOL": ""
   },
@@ -89,8 +89,8 @@
    "Name": "United States Treasury Note/Bond 4.375% 05/15/2034",
    "Ticker": "-",
    "Identifier": "91282CKQ3",
-   "Weight": "9.39",
-   "Market Value": "13342324.53",
+   "Weight": "9.35",
+   "Market Value": "13296418.6",
    "Shares Held": "13665000",
    "SEDOL": ""
   },
@@ -98,8 +98,8 @@
    "Name": "United States Treasury Note/Bond 4.5% 11/15/2033",
    "Ticker": "-",
    "Identifier": "91282CJJ1",
-   "Weight": "9.38",
-   "Market Value": "13334398.79",
+   "Weight": "9.35",
+   "Market Value": "13291334.23",
    "Shares Held": "13527000",
    "SEDOL": ""
   },
@@ -107,8 +107,8 @@
    "Name": "SPY 12/17/2027 705.01 C",
    "Ticker": "2SPY 271217C00705010",
    "Identifier": "2SPY 271217C00705010",
-   "Weight": "3.68",
-   "Market Value": "5233504.05",
+   "Weight": "3.9",
+   "Market Value": "5544091.26",
    "Shares Held": "873",
    "SEDOL": ""
   },
@@ -116,8 +116,8 @@
    "Name": "SPY 06/17/2027 720.01 C",
    "Ticker": "2SPY 270617C00720010",
    "Identifier": "2SPY 270617C00720010",
-   "Weight": "1.85",
-   "Market Value": "2628590.88",
+   "Weight": "2.02",
+   "Market Value": "2874685.38",
    "Shares Held": "914",
    "SEDOL": ""
   },
@@ -125,9 +125,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.34",
-   "Market Value": "477721.11",
-   "Shares Held": "477721.11",
+   "Weight": "0.35",
+   "Market Value": "491627.01",
+   "Shares Held": "491627.01",
    "SEDOL": ""
   },
   {

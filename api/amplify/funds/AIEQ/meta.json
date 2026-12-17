@@ -36,23 +36,23 @@
   "net": 0.75
  },
  "nav": {
-  "display": "$43.52",
-  "value": 43.5198,
-  "asOfDate": "Dec 15 2026"
+  "display": "$44.01",
+  "value": 44.012,
+  "asOfDate": "Dec 16 2026"
  },
  "marketPrice": {
-  "display": "$43.58",
-  "value": 43.578,
-  "asOfDate": "Dec 15 2026"
+  "display": "$44.09",
+  "value": 44.0871,
+  "asOfDate": "Dec 16 2026"
  },
  "premiumDiscount": {
-  "display": "0.13%",
-  "value": 0.1337
+  "display": "0.17%",
+  "value": 0.1706
  },
  "aum": {
-  "display": "$96,831,565",
-  "value": 96831564.97,
-  "asOfDate": "Dec 15 2026",
+  "display": "$97,926,653",
+  "value": 97926653.46,
+  "asOfDate": "Dec 16 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
@@ -201,8 +201,8 @@
   ],
   "pageSize": 250,
   "totalRows": 164,
-  "asOfDate": "2026-12-16",
-  "asOf": "Dec 16 2026",
+  "asOfDate": "2026-12-17",
+  "asOf": "Dec 17 2026",
   "source": "amplifyetfs.com Firestore holdings feed (XL_Holdings.csv)",
   "status": "available"
  },
