@@ -17,35 +17,35 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "46.24",
+   "Weight": "43.77",
    "Market Value": "2665347.65",
    "Shares Held": "2665347.65",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Bill 02/16/2027",
-   "Ticker": "-",
-   "Identifier": "912797WZ6",
-   "Weight": "17.22",
-   "Market Value": "992896.04",
-   "Shares Held": "1000000",
    "SEDOL": ""
   },
   {
    "Name": "Canary XRP ETF",
    "Ticker": "XRPC",
    "Identifier": "13723M100",
-   "Weight": "16.47",
-   "Market Value": "949244",
+   "Weight": "16.86",
+   "Market Value": "1026608",
    "Shares Held": "122800",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Bill 02/16/2027",
+   "Ticker": "-",
+   "Identifier": "912797WZ6",
+   "Weight": "16.3",
+   "Market Value": "992954.17",
+   "Shares Held": "1000000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 02/23/2027",
    "Ticker": "-",
    "Identifier": "912797XA0",
-   "Weight": "10.33",
-   "Market Value": "595262.66",
+   "Weight": "9.78",
+   "Market Value": "595317.85",
    "Shares Held": "600000",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "United States Treasury Bill 02/11/2027",
    "Ticker": "-",
    "Identifier": "912797WB9",
-   "Weight": "8.62",
-   "Market Value": "496748.89",
+   "Weight": "8.16",
+   "Market Value": "496795.49",
    "Shares Held": "500000",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "United States Treasury Bill 03/04/2027",
    "Ticker": "-",
    "Identifier": "912797WD5",
-   "Weight": "8.59",
-   "Market Value": "495454.86",
+   "Weight": "8.14",
+   "Market Value": "495517.19",
    "Shares Held": "500000",
    "SEDOL": ""
   },
@@ -71,17 +71,26 @@
    "Name": "United States Treasury Bill 02/09/2027",
    "Ticker": "-",
    "Identifier": "912797WY9",
-   "Weight": "6.9",
-   "Market Value": "397483",
+   "Weight": "6.53",
+   "Market Value": "397520.78",
    "Shares Held": "400000",
+   "SEDOL": ""
+  },
+  {
+   "Name": "XRPC 02/19/2027 10.05 C",
+   "Ticker": "2XRPC 270219C00010050",
+   "Identifier": "2XRPC 270219C00010050",
+   "Weight": "6.05",
+   "Market Value": "368550",
+   "Shares Held": "5000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 03/18/2027",
    "Ticker": "-",
    "Identifier": "912797UD7",
-   "Weight": "4.29",
-   "Market Value": "247296.7",
+   "Weight": "4.06",
+   "Market Value": "247323.31",
    "Shares Held": "250000",
    "SEDOL": ""
   },
@@ -89,26 +98,17 @@
    "Name": "United States Treasury Bill 12/22/2026",
    "Ticker": "-",
    "Identifier": "912797WG8",
-   "Weight": "3.47",
-   "Market Value": "199885.52",
+   "Weight": "3.28",
+   "Market Value": "199908.22",
    "Shares Held": "200000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "XRPC 02/19/2027 10.05 C",
-   "Ticker": "2XRPC 270219C00010050",
-   "Identifier": "2XRPC 270219C00010050",
-   "Weight": "2.78",
-   "Market Value": "160000",
-   "Shares Held": "5000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 02/25/2027",
    "Ticker": "-",
    "Identifier": "912797WC7",
-   "Weight": "1.72",
-   "Market Value": "99186.25",
+   "Weight": "1.63",
+   "Market Value": "99195",
    "Shares Held": "100000",
    "SEDOL": ""
   },
@@ -116,8 +116,8 @@
    "Name": "XRPC 12/22/2026 8.8 C",
    "Ticker": "2XRPC 261222C00008800",
    "Identifier": "2XRPC 261222C00008800",
-   "Weight": "-0.43",
-   "Market Value": "-25000",
+   "Weight": "-2.57",
+   "Market Value": "-156350",
    "Shares Held": "-5000",
    "SEDOL": ""
   },
@@ -125,17 +125,17 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-3.39",
-   "Market Value": "-195459.33",
-   "Shares Held": "-195459.33",
+   "Weight": "-3.2",
+   "Market Value": "-194919.19",
+   "Shares Held": "-194919.19",
    "SEDOL": ""
   },
   {
    "Name": "XRPC 02/19/2027 10.05 P",
    "Ticker": "2XRPC 270219P00010050",
    "Identifier": "2XRPC 270219P00010050",
-   "Weight": "-22.9",
-   "Market Value": "-1320000",
+   "Weight": "-18.77",
+   "Market Value": "-1143250",
    "Shares Held": "-5000",
    "SEDOL": ""
   }
