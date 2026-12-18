@@ -2,7 +2,7 @@
  "ticker": "TACK",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1190,
+ "totalRows": 1191,
  "headers": [
   "Date",
   "Close",
@@ -1149,6 +1149,12 @@
    "Close": "30.472",
    "Adj Close": "30.47",
    "Volume": "13300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "30.7299",
+   "Adj Close": "30.73",
+   "Volume": "13007"
   }
  ]
 }
