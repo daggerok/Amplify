@@ -36,28 +36,28 @@
   "net": 0.67
  },
  "nav": {
-  "display": "$30.12",
-  "value": 30.1236,
-  "asOfDate": "Dec 16 2026"
+  "display": "$30.50",
+  "value": 30.4962,
+  "asOfDate": "Dec 17 2026"
  },
  "marketPrice": {
-  "display": "$30.13",
-  "value": 30.1308,
-  "asOfDate": "Dec 16 2026"
+  "display": "$30.47",
+  "value": 30.4718,
+  "asOfDate": "Dec 17 2026"
  },
  "premiumDiscount": {
-  "display": "0.02%",
-  "value": 0.0239
+  "display": "-0.08%",
+  "value": -0.08
  },
  "aum": {
-  "display": "$273,522,187",
-  "value": 273522186.58,
-  "asOfDate": "Dec 16 2026",
+  "display": "$276,905,838",
+  "value": 276905837.64,
+  "asOfDate": "Dec 17 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
-  "dividendYield": 6.69,
-  "dividendYieldText": "6.69%",
+  "dividendYield": 6.62,
+  "dividendYieldText": "6.62%",
   "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
   "secYield": null,
   "secYieldText": "—",
