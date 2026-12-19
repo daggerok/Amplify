@@ -2,7 +2,7 @@
  "ticker": "BATT",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2144,
+ "totalRows": 2147,
  "headers": [
   "Date",
   "Close",
@@ -872,7 +872,25 @@
    "Date": "Dec 15 2026",
    "Close": "10.95",
    "Adj Close": "10.95",
-   "Volume": "20638"
+   "Volume": "20600"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "11.13",
+   "Adj Close": "11.13",
+   "Volume": "32900"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "11.46",
+   "Adj Close": "11.46",
+   "Volume": "33300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "11.47",
+   "Adj Close": "11.47",
+   "Volume": "42900"
   }
  ]
 }

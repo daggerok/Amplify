@@ -2,7 +2,7 @@
  "ticker": "ETHO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2783,
+ "totalRows": 2786,
  "headers": [
   "Date",
   "Close",
@@ -4704,9 +4704,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "74.574303",
+   "Close": "74.573997",
    "Adj Close": "74.57",
-   "Volume": "11890"
+   "Volume": "11900"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "75.677002",
+   "Adj Close": "75.68",
+   "Volume": "6100"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "76.984001",
+   "Adj Close": "76.98",
+   "Volume": "3500"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "77.620003",
+   "Adj Close": "77.62",
+   "Volume": "4400"
   }
  ]
 }

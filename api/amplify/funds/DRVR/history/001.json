@@ -2,7 +2,7 @@
  "ticker": "DRVR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 112,
+ "totalRows": 115,
  "headers": [
   "Date",
   "Close",
@@ -678,9 +678,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "24.746799",
+   "Close": "24.75",
    "Adj Close": "24.75",
-   "Volume": "146"
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "24.860001",
+   "Adj Close": "24.86",
+   "Volume": "200"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "25.139999",
+   "Adj Close": "25.14",
+   "Volume": "200"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "25.379999",
+   "Adj Close": "25.38",
+   "Volume": "100"
   }
  ]
 }

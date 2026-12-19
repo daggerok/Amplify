@@ -2,7 +2,7 @@
  "ticker": "BLOK",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2235,
+ "totalRows": 2238,
  "headers": [
   "Date",
   "Close",
@@ -1418,7 +1418,25 @@
    "Date": "Dec 15 2026",
    "Close": "41.279999",
    "Adj Close": "41.28",
-   "Volume": "273783"
+   "Volume": "273800"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "41.810001",
+   "Adj Close": "41.81",
+   "Volume": "266200"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "44.220001",
+   "Adj Close": "44.22",
+   "Volume": "251100"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "45.119999",
+   "Adj Close": "45.12",
+   "Volume": "268500"
   }
  ]
 }

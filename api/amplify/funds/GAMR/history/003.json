@@ -2,7 +2,7 @@
  "ticker": "GAMR",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2708,
+ "totalRows": 2711,
  "headers": [
   "Date",
   "Close",
@@ -4254,9 +4254,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "90.702599",
+   "Close": "90.703003",
    "Adj Close": "90.7",
-   "Volume": "1347"
+   "Volume": "1300"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "91.445999",
+   "Adj Close": "91.45",
+   "Volume": "1500"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "94.518997",
+   "Adj Close": "94.52",
+   "Volume": "900"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "96.943001",
+   "Adj Close": "96.94",
+   "Volume": "500"
   }
  ]
 }

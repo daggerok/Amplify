@@ -2,7 +2,7 @@
  "ticker": "AWAY",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1718,
+ "totalRows": 1722,
  "headers": [
   "Date",
   "Close",
@@ -4317,6 +4317,30 @@
    "Close": "16.434999",
    "Adj Close": "16.43",
    "Volume": "25600"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "16.125",
+   "Adj Close": "16.13",
+   "Volume": "300"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "16.07",
+   "Adj Close": "16.07",
+   "Volume": "5700"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "15.976",
+   "Adj Close": "15.98",
+   "Volume": "5200"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "16.188999",
+   "Adj Close": "16.19",
+   "Volume": "1700"
   }
  ]
 }

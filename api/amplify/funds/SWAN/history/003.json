@@ -2,7 +2,7 @@
  "ticker": "SWAN",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2037,
+ "totalRows": 2040,
  "headers": [
   "Date",
   "Close",
@@ -230,7 +230,25 @@
    "Date": "Dec 15 2026",
    "Close": "30.389999",
    "Adj Close": "30.39",
-   "Volume": "21401"
+   "Volume": "21400"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "30.459999",
+   "Adj Close": "30.46",
+   "Volume": "14800"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "30.700001",
+   "Adj Close": "30.7",
+   "Volume": "17300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "30.950001",
+   "Adj Close": "30.95",
+   "Volume": "40100"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "BAGY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 409,
+ "totalRows": 412,
  "headers": [
   "Date",
   "Close",
@@ -2460,9 +2460,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "11.9636",
+   "Close": "11.964",
    "Adj Close": "11.96",
-   "Volume": "2209"
+   "Volume": "2200"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "11.597",
+   "Adj Close": "11.6",
+   "Volume": "3800"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "12.13",
+   "Adj Close": "12.13",
+   "Volume": "52500"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "12.08",
+   "Adj Close": "12.08",
+   "Volume": "1500"
   }
  ]
 }

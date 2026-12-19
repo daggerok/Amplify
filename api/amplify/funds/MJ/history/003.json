@@ -2,7 +2,7 @@
  "ticker": "MJ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2774,
+ "totalRows": 2777,
  "headers": [
   "Date",
   "Close",
@@ -4650,9 +4650,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "18.6688",
+   "Close": "18.669001",
    "Adj Close": "18.67",
-   "Volume": "23672"
+   "Volume": "23700"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "18.620001",
+   "Adj Close": "18.62",
+   "Volume": "35400"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "18.870001",
+   "Adj Close": "18.87",
+   "Volume": "22400"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "16.950001",
+   "Adj Close": "16.95",
+   "Volume": "165700"
   }
  ]
 }

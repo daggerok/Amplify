@@ -22,7 +22,7 @@
   "cusip": "032108565",
   "isin": "US0321085658",
   "sedol": "BMGC401",
-  "indexTicker": null
+  "indexTicker": "AIEQTR"
  },
  "inception": {
   "fundInceptionDate": "2017-10-16",
@@ -36,23 +36,23 @@
   "net": 0.75
  },
  "nav": {
-  "display": "$43.52",
-  "value": 43.5198,
-  "asOfDate": "Dec 15 2026"
+  "display": "$46.01",
+  "value": 46.0128,
+  "asOfDate": "Dec 18 2026"
  },
  "marketPrice": {
-  "display": "$43.58",
-  "value": 43.578,
-  "asOfDate": "Dec 15 2026"
+  "display": "$46.03",
+  "value": 46.0294,
+  "asOfDate": "Dec 18 2026"
  },
  "premiumDiscount": {
-  "display": "0.13%",
-  "value": 0.1337
+  "display": "0.04%",
+  "value": 0.0361
  },
  "aum": {
-  "display": "$96,831,565",
-  "value": 96831564.97,
-  "asOfDate": "Dec 15 2026",
+  "display": "$102,378,458",
+  "value": 102378457.63,
+  "asOfDate": "Dec 18 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
@@ -201,8 +201,8 @@
   ],
   "pageSize": 250,
   "totalRows": 164,
-  "asOfDate": "2026-12-16",
-  "asOf": "Dec 16 2026",
+  "asOfDate": "2026-12-21",
+  "asOf": "Dec 21 2026",
   "source": "amplifyetfs.com Firestore holdings feed (XL_Holdings.csv)",
   "status": "available"
  },
@@ -213,8 +213,8 @@
    "history/003.json"
   ],
   "pageSize": 1000,
-  "totalRows": 2302,
-  "asOf": "Dec 15 2026",
+  "totalRows": 2305,
+  "asOf": "Dec 18 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

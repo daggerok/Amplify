@@ -2,7 +2,7 @@
  "ticker": "TACK",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1188,
+ "totalRows": 1191,
  "headers": [
   "Date",
   "Close",
@@ -1134,9 +1134,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "30.058701",
+   "Close": "30.059",
    "Adj Close": "30.06",
-   "Volume": "10387"
+   "Volume": "10400"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "30.131001",
+   "Adj Close": "30.13",
+   "Volume": "19400"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "30.472",
+   "Adj Close": "30.47",
+   "Volume": "13300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "30.65",
+   "Adj Close": "30.65",
+   "Volume": "21300"
   }
  ]
 }

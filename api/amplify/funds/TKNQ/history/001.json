@@ -2,7 +2,7 @@
  "ticker": "TKNQ",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 245,
+ "totalRows": 249,
  "headers": [
   "Date",
   "Close",
@@ -1478,6 +1478,30 @@
    "Date": "Dec 14 2026",
    "Close": "18.184",
    "Adj Close": "18.18",
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 15 2026",
+   "Close": "18.021",
+   "Adj Close": "18.02",
+   "Volume": "100"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "17.877001",
+   "Adj Close": "17.88",
+   "Volume": "400"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "18.625",
+   "Adj Close": "18.63",
+   "Volume": "500"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "18.773001",
+   "Adj Close": "18.77",
    "Volume": "100"
   }
  ]

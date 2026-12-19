@@ -2,7 +2,7 @@
  "ticker": "NDIV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1082,
+ "totalRows": 1085,
  "headers": [
   "Date",
   "Close",
@@ -498,9 +498,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "30.1574",
+   "Close": "30.157",
    "Adj Close": "30.16",
-   "Volume": "13203"
+   "Volume": "13200"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "30.096001",
+   "Adj Close": "30.1",
+   "Volume": "10700"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "30.613001",
+   "Adj Close": "30.61",
+   "Volume": "6000"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "31.143999",
+   "Adj Close": "31.14",
+   "Volume": "5900"
   }
  ]
 }

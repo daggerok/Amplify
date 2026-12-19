@@ -2,7 +2,7 @@
  "ticker": "ISWN",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1480,
+ "totalRows": 1483,
  "headers": [
   "Date",
   "Close",
@@ -2888,7 +2888,25 @@
    "Date": "Dec 15 2026",
    "Close": "20.222",
    "Adj Close": "20.22",
-   "Volume": "4422"
+   "Volume": "4400"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "20.118",
+   "Adj Close": "20.12",
+   "Volume": "500"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "20.157",
+   "Adj Close": "20.16",
+   "Volume": "5300"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "20.184",
+   "Adj Close": "20.18",
+   "Volume": "26000"
   }
  ]
 }

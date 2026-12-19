@@ -2,7 +2,7 @@
  "ticker": "YYYM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 195,
+ "totalRows": 198,
  "headers": [
   "Date",
   "Close",
@@ -1176,9 +1176,27 @@
   },
   {
    "Date": "Dec 15 2026",
-   "Close": "16.7777",
+   "Close": "16.780001",
    "Adj Close": "16.78",
-   "Volume": "4158"
+   "Volume": "4200"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "16.65",
+   "Adj Close": "16.65",
+   "Volume": "4100"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "16.629999",
+   "Adj Close": "16.63",
+   "Volume": "4000"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "16.610001",
+   "Adj Close": "16.61",
+   "Volume": "700"
   }
  ]
 }

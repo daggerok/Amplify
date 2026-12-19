@@ -2,7 +2,7 @@
  "ticker": "SLJY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 334,
+ "totalRows": 337,
  "headers": [
   "Date",
   "Close",
@@ -2012,7 +2012,25 @@
    "Date": "Dec 15 2026",
    "Close": "21.5",
    "Adj Close": "21.5",
-   "Volume": "16359"
+   "Volume": "16900"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "21.07",
+   "Adj Close": "21.07",
+   "Volume": "34000"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "21.639999",
+   "Adj Close": "21.64",
+   "Volume": "21200"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "21.51",
+   "Adj Close": "21.51",
+   "Volume": "9800"
   }
  ]
 }

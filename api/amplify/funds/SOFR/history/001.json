@@ -2,7 +2,7 @@
  "ticker": "SOFR",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 773,
+ "totalRows": 776,
  "headers": [
   "Date",
   "Close",
@@ -4646,7 +4646,25 @@
    "Date": "Dec 15 2026",
    "Close": "100.190002",
    "Adj Close": "100.19",
-   "Volume": "9771"
+   "Volume": "9800"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "100.154999",
+   "Adj Close": "100.15",
+   "Volume": "4000"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "100.139999",
+   "Adj Close": "100.14",
+   "Volume": "3500"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "100.199997",
+   "Adj Close": "100.2",
+   "Volume": "2800"
   }
  ]
 }

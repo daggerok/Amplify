@@ -2,7 +2,7 @@
  "ticker": "BDRY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2196,
+ "totalRows": 2199,
  "headers": [
   "Date",
   "Close",
@@ -1184,7 +1184,25 @@
    "Date": "Dec 15 2026",
    "Close": "13.66",
    "Adj Close": "13.66",
-   "Volume": "3136"
+   "Volume": "3100"
+  },
+  {
+   "Date": "Dec 16 2026",
+   "Close": "14.08",
+   "Adj Close": "14.08",
+   "Volume": "16500"
+  },
+  {
+   "Date": "Dec 17 2026",
+   "Close": "14.43",
+   "Adj Close": "14.43",
+   "Volume": "14000"
+  },
+  {
+   "Date": "Dec 18 2026",
+   "Close": "14.55",
+   "Adj Close": "14.55",
+   "Volume": "44000"
   }
  ]
 }

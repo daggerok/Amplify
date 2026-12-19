@@ -2,7 +2,7 @@
  "ticker": "HACK",
  "page": 1,
  "pageSize": 250,
- "totalRows": 25,
+ "totalRows": 27,
  "headers": [
   "Name",
   "Ticker",
@@ -14,228 +14,246 @@
  ],
  "rows": [
   {
-   "Name": "Netskope Inc",
-   "Ticker": "NTSK",
-   "Identifier": "64119N608",
-   "Weight": "6.37",
-   "Market Value": "275497256.1",
-   "Shares Held": "8090962",
-   "SEDOL": ""
-  },
-  {
    "Name": "Broadcom Inc",
    "Ticker": "AVGO",
    "Identifier": "11135F101",
-   "Weight": "5.86",
-   "Market Value": "253292760.15",
-   "Shares Held": "723797",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Palo Alto Networks Inc",
-   "Ticker": "PANW",
-   "Identifier": "697435105",
-   "Weight": "5.75",
-   "Market Value": "248754906.6",
-   "Shares Held": "565815",
+   "Weight": "7.97",
+   "Market Value": "383645208.42",
+   "Shares Held": "982874",
    "SEDOL": ""
   },
   {
    "Name": "Cisco Systems Inc",
    "Ticker": "CSCO",
    "Identifier": "17275R102",
-   "Weight": "5.59",
-   "Market Value": "241632997.2",
-   "Shares Held": "2040130",
+   "Weight": "7.11",
+   "Market Value": "341903340.59",
+   "Shares Held": "2610547",
    "SEDOL": ""
   },
   {
-   "Name": "Zscaler Inc",
-   "Ticker": "ZS",
-   "Identifier": "98980G102",
-   "Weight": "4.98",
-   "Market Value": "215201142.72",
-   "Shares Held": "832564",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cloudflare Inc",
-   "Ticker": "NET",
-   "Identifier": "18915M107",
-   "Weight": "4.87",
-   "Market Value": "210735337.42",
-   "Shares Held": "613423",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Crowdstrike Holdings Inc",
-   "Ticker": "CRWD",
-   "Identifier": "22788C105",
-   "Weight": "4.85",
-   "Market Value": "209644062.75",
-   "Shares Held": "904613",
-   "SEDOL": ""
-  },
-  {
-   "Name": "SentinelOne Inc",
-   "Ticker": "S",
-   "Identifier": "81730H109",
-   "Weight": "4.55",
-   "Market Value": "196668148.32",
-   "Shares Held": "6178704",
+   "Name": "Palo Alto Networks Inc",
+   "Ticker": "PANW",
+   "Identifier": "697435105",
+   "Weight": "6.27",
+   "Market Value": "301706202.6",
+   "Shares Held": "618948",
    "SEDOL": ""
   },
   {
    "Name": "Fortinet Inc",
    "Ticker": "FTNT",
    "Identifier": "34959E109",
-   "Weight": "4.37",
-   "Market Value": "189153307.2",
-   "Shares Held": "1102292",
+   "Weight": "5.53",
+   "Market Value": "266053800.02",
+   "Shares Held": "1401611",
    "SEDOL": ""
   },
   {
-   "Name": "Okta Inc",
-   "Ticker": "OKTA",
-   "Identifier": "679295105",
-   "Weight": "4.36",
-   "Market Value": "188729849.26",
-   "Shares Held": "913769",
+   "Name": "Crowdstrike Holdings Inc",
+   "Ticker": "CRWD",
+   "Identifier": "22788C105",
+   "Weight": "5.36",
+   "Market Value": "258114932.4",
+   "Shares Held": "1011660",
    "SEDOL": ""
   },
   {
-   "Name": "Northrop Grumman Corp",
-   "Ticker": "NOC",
-   "Identifier": "666807102",
-   "Weight": "4.35",
-   "Market Value": "187986492.86",
-   "Shares Held": "336646",
-   "SEDOL": ""
-  },
-  {
-   "Name": "General Dynamics Corp",
-   "Ticker": "GD",
-   "Identifier": "369550108",
-   "Weight": "4.2",
-   "Market Value": "181580263.55",
-   "Shares Held": "499327",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Check Point Software Technologies Ltd",
-   "Ticker": "CHKP",
-   "Identifier": "M22465104",
-   "Weight": "4.07",
-   "Market Value": "175844081.25",
-   "Shares Held": "1042039",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Rubrik Inc",
-   "Ticker": "RBRK",
-   "Identifier": "781154109",
-   "Weight": "3.99",
-   "Market Value": "172787765.48",
-   "Shares Held": "1618166",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Tenable Holdings Inc",
-   "Ticker": "TENB",
-   "Identifier": "88025T102",
-   "Weight": "3.98",
-   "Market Value": "172316001.39",
-   "Shares Held": "3289101",
-   "SEDOL": ""
-  },
-  {
-   "Name": "A10 Networks Inc",
-   "Ticker": "ATEN",
-   "Identifier": "002121101",
-   "Weight": "3.93",
-   "Market Value": "169805098.68",
-   "Shares Held": "4475622",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Trend Micro Inc/Japan",
-   "Ticker": "4704 JP",
-   "Identifier": "6125286",
-   "Weight": "3.83",
-   "Market Value": "165554646.56",
-   "Shares Held": "3482323",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Qualys Inc",
-   "Ticker": "QLYS",
-   "Identifier": "74758T303",
-   "Weight": "3.79",
-   "Market Value": "164020314.46",
-   "Shares Held": "707411",
+   "Name": "Cloudflare Inc",
+   "Ticker": "NET",
+   "Identifier": "18915M107",
+   "Weight": "4.91",
+   "Market Value": "236236232.67",
+   "Shares Held": "630249",
    "SEDOL": ""
   },
   {
    "Name": "F5 Inc",
    "Ticker": "FFIV",
    "Identifier": "315616102",
-   "Weight": "3.64",
-   "Market Value": "157456354.72",
-   "Shares Held": "383404",
+   "Weight": "4.55",
+   "Market Value": "218717615.7",
+   "Shares Held": "481863",
    "SEDOL": ""
   },
   {
-   "Name": "Radware Ltd",
-   "Ticker": "RDWR",
-   "Identifier": "M81873107",
-   "Weight": "3.57",
-   "Market Value": "154552212.4",
-   "Shares Held": "3611033",
+   "Name": "General Dynamics Corp",
+   "Ticker": "GD",
+   "Identifier": "369550108",
+   "Weight": "4.28",
+   "Market Value": "205715151.22",
+   "Shares Held": "559891",
    "SEDOL": ""
   },
   {
-   "Name": "Varonis Systems Inc",
-   "Ticker": "VRNS",
-   "Identifier": "922280102",
-   "Weight": "3.38",
-   "Market Value": "146107925.94",
-   "Shares Held": "2944537",
+   "Name": "Northrop Grumman Corp",
+   "Ticker": "NOC",
+   "Identifier": "666807102",
+   "Weight": "4.16",
+   "Market Value": "200318420.28",
+   "Shares Held": "357284",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Zscaler Inc",
+   "Ticker": "ZS",
+   "Identifier": "98980G102",
+   "Weight": "3.93",
+   "Market Value": "188947619.2",
+   "Shares Held": "664256",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Netskope Inc",
+   "Ticker": "NTSK",
+   "Identifier": "64119N608",
+   "Weight": "3.92",
+   "Market Value": "188730693.7",
+   "Shares Held": "4803530",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SentinelOne Inc",
+   "Ticker": "S",
+   "Identifier": "81730H109",
+   "Weight": "3.86",
+   "Market Value": "185810778.16",
+   "Shares Held": "5463416",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Rubrik Inc",
+   "Ticker": "RBRK",
+   "Identifier": "781154109",
+   "Weight": "3.77",
+   "Market Value": "181308356.25",
+   "Shares Held": "1381397",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Okta Inc",
+   "Ticker": "OKTA",
+   "Identifier": "679295105",
+   "Weight": "3.72",
+   "Market Value": "179161761.04",
+   "Shares Held": "800258",
    "SEDOL": ""
   },
   {
    "Name": "GEN DIGITAL INC",
    "Ticker": "GEN",
    "Identifier": "668771108",
-   "Weight": "3.37",
-   "Market Value": "145902348.64",
-   "Shares Held": "4761826",
+   "Weight": "3.39",
+   "Market Value": "163316544",
+   "Shares Held": "5103642",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Check Point Software Technologies Ltd",
+   "Ticker": "CHKP",
+   "Identifier": "M22465104",
+   "Weight": "3.32",
+   "Market Value": "159863332.5",
+   "Shares Held": "907026",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Qualys Inc",
+   "Ticker": "QLYS",
+   "Identifier": "74758T303",
+   "Weight": "3.21",
+   "Market Value": "154351921.72",
+   "Shares Held": "641876",
+   "SEDOL": ""
+  },
+  {
+   "Name": "A10 Networks Inc",
+   "Ticker": "ATEN",
+   "Identifier": "002121101",
+   "Weight": "3.07",
+   "Market Value": "147648953.7",
+   "Shares Held": "3341230",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Tenable Holdings Inc",
+   "Ticker": "TENB",
+   "Identifier": "88025T102",
+   "Weight": "3.02",
+   "Market Value": "145122496.92",
+   "Shares Held": "2537994",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Trend Micro Inc/Japan",
+   "Ticker": "4704 JP",
+   "Identifier": "6125286",
+   "Weight": "2.89",
+   "Market Value": "138949200.63",
+   "Shares Held": "2863923",
    "SEDOL": ""
   },
   {
    "Name": "Fastly Inc",
    "Ticker": "FSLY",
    "Identifier": "31188V100",
-   "Weight": "2.33",
-   "Market Value": "100572856.56",
-   "Shares Held": "5346776",
+   "Weight": "2.84",
+   "Market Value": "136802360.62",
+   "Shares Held": "6462086",
    "SEDOL": ""
   },
   {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0.04",
-   "Market Value": "1864852.99",
-   "Shares Held": "1864852.99",
+   "Name": "Varonis Systems Inc",
+   "Ticker": "VRNS",
+   "Identifier": "922280102",
+   "Weight": "2.74",
+   "Market Value": "131980805.39",
+   "Shares Held": "2646497",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Radware Ltd",
+   "Ticker": "RDWR",
+   "Identifier": "M81873107",
+   "Weight": "2.73",
+   "Market Value": "131350325",
+   "Shares Held": "2765270",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Rapid7 Inc",
+   "Ticker": "RPD",
+   "Identifier": "753422104",
+   "Weight": "2.47",
+   "Market Value": "118754337.42",
+   "Shares Held": "5838463",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Secunet Security Networks AG",
+   "Ticker": "YSN GR",
+   "Identifier": "5808845",
+   "Weight": "0.62",
+   "Market Value": "29781867.11",
+   "Shares Held": "95508",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-0.01",
-   "Market Value": "-231007.26",
-   "Shares Held": "-231007.26",
+   "Weight": "0.29",
+   "Market Value": "13928146.71",
+   "Shares Held": "13928146.71",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "0.06",
+   "Market Value": "3047607.81",
+   "Shares Held": "3047607.81",
    "SEDOL": ""
   }
  ]
