@@ -2,7 +2,7 @@
  "ticker": "DIVO",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2516,
+ "totalRows": 2517,
  "headers": [
   "Date",
   "Close",
@@ -3105,6 +3105,12 @@
    "Close": "44.540001",
    "Adj Close": "44.54",
    "Volume": "915900"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "44.779999",
+   "Adj Close": "44.78",
+   "Volume": "737538"
   }
  ]
 }

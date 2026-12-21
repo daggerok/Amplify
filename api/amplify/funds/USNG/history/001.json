@@ -2,7 +2,7 @@
  "ticker": "USNG",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 399,
+ "totalRows": 400,
  "headers": [
   "Date",
   "Close",
@@ -2403,6 +2403,12 @@
    "Close": "33.789001",
    "Adj Close": "33.79",
    "Volume": "4200"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "34.16",
+   "Adj Close": "34.16",
+   "Volume": "4348"
   }
  ]
 }

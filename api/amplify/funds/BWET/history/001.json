@@ -2,7 +2,7 @@
  "ticker": "BWET",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 912,
+ "totalRows": 913,
  "headers": [
   "Date",
   "Close",
@@ -5481,6 +5481,12 @@
    "Close": "645",
    "Adj Close": "645",
    "Volume": "34900"
+  },
+  {
+   "Date": "Dec 21 2026",
+   "Close": "658.73999",
+   "Adj Close": "658.74",
+   "Volume": "29768"
   }
  ]
 }
