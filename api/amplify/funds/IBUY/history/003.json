@@ -2,7 +2,7 @@
  "ticker": "IBUY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2684,
+ "totalRows": 2685,
  "headers": [
   "Date",
   "Close",
@@ -4113,6 +4113,12 @@
    "Close": "67.999001",
    "Adj Close": "68",
    "Volume": "15700"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "68.089996",
+   "Adj Close": "68.09",
+   "Volume": "6507"
   }
  ]
 }

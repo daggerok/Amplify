@@ -2,7 +2,7 @@
  "ticker": "LQDM",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 170,
+ "totalRows": 171,
  "headers": [
   "Date",
   "Close",
@@ -1029,6 +1029,12 @@
    "Close": "22.85",
    "Adj Close": "22.85",
    "Volume": "100"
+  },
+  {
+   "Date": "Dec 22 2026",
+   "Close": "22.799999",
+   "Adj Close": "22.8",
+   "Volume": "1022"
   }
  ]
 }
