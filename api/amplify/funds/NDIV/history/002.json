@@ -2,7 +2,7 @@
  "ticker": "NDIV",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1087,
+ "totalRows": 1088,
  "headers": [
   "Date",
   "Close",
@@ -531,6 +531,12 @@
    "Close": "31.7265",
    "Adj Close": "31.73",
    "Volume": "16509"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "31.92",
+   "Adj Close": "31.92",
+   "Volume": "9148"
   }
  ]
 }

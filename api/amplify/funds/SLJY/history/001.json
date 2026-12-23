@@ -2,7 +2,7 @@
  "ticker": "SLJY",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 339,
+ "totalRows": 340,
  "headers": [
   "Date",
   "Close",
@@ -2043,6 +2043,12 @@
    "Close": "21.312099",
    "Adj Close": "21.31",
    "Volume": "8318"
+  },
+  {
+   "Date": "Dec 23 2026",
+   "Close": "21.59",
+   "Adj Close": "21.59",
+   "Volume": "9189"
   }
  ]
 }
