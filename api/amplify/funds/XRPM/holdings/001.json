@@ -2,7 +2,7 @@
  "ticker": "XRPM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 14,
+ "totalRows": 13,
  "headers": [
   "Name",
   "Ticker",
@@ -17,35 +17,35 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "44.67",
+   "Weight": "43.65",
    "Market Value": "2665347.65",
    "Shares Held": "2665347.65",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Bill 02/16/2027",
-   "Ticker": "-",
-   "Identifier": "912797WZ6",
-   "Weight": "16.65",
-   "Market Value": "993399.58",
-   "Shares Held": "1000000",
    "SEDOL": ""
   },
   {
    "Name": "Canary XRP ETF",
    "Ticker": "XRPC",
    "Identifier": "13723M100",
-   "Weight": "16.3",
-   "Market Value": "972784.76",
+   "Weight": "16.33",
+   "Market Value": "997369.32",
    "Shares Held": "122800",
+   "SEDOL": ""
+  },
+  {
+   "Name": "United States Treasury Bill 02/16/2027",
+   "Ticker": "-",
+   "Identifier": "912797WZ6",
+   "Weight": "16.27",
+   "Market Value": "993518.4",
+   "Shares Held": "1000000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 02/23/2027",
    "Ticker": "-",
    "Identifier": "912797XA0",
-   "Weight": "9.98",
-   "Market Value": "595572.15",
+   "Weight": "9.75",
+   "Market Value": "595626.41",
    "Shares Held": "600000",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "United States Treasury Bill 02/11/2027",
    "Ticker": "-",
    "Identifier": "912797WB9",
-   "Weight": "8.33",
-   "Market Value": "497014.38",
+   "Weight": "8.14",
+   "Market Value": "497065.74",
    "Shares Held": "500000",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "United States Treasury Bill 03/04/2027",
    "Ticker": "-",
    "Identifier": "912797WD5",
-   "Weight": "8.31",
-   "Market Value": "495740",
+   "Weight": "8.12",
+   "Market Value": "495801.47",
    "Shares Held": "500000",
    "SEDOL": ""
   },
@@ -71,8 +71,8 @@
    "Name": "United States Treasury Bill 02/09/2027",
    "Ticker": "-",
    "Identifier": "912797WY9",
-   "Weight": "6.67",
-   "Market Value": "397702.44",
+   "Weight": "6.51",
+   "Market Value": "397746.67",
    "Shares Held": "400000",
    "SEDOL": ""
   },
@@ -80,8 +80,8 @@
    "Name": "XRPC 02/19/2027 10.05 C",
    "Ticker": "2XRPC 270219C00010050",
    "Identifier": "2XRPC 270219C00010050",
-   "Weight": "5.21",
-   "Market Value": "310950",
+   "Weight": "5.44",
+   "Market Value": "332150",
    "Shares Held": "5000",
    "SEDOL": ""
   },
@@ -89,53 +89,44 @@
    "Name": "United States Treasury Bill 03/18/2027",
    "Ticker": "-",
    "Identifier": "912797UD7",
-   "Weight": "4.15",
-   "Market Value": "247425.97",
+   "Weight": "4.05",
+   "Market Value": "247465.15",
    "Shares Held": "250000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "United States Treasury Bill 12/22/2026",
-   "Ticker": "-",
-   "Identifier": "912797WG8",
-   "Weight": "3.35",
-   "Market Value": "200000",
-   "Shares Held": "200000",
    "SEDOL": ""
   },
   {
    "Name": "United States Treasury Bill 02/25/2027",
    "Ticker": "-",
    "Identifier": "912797WC7",
-   "Weight": "1.66",
-   "Market Value": "99239.86",
+   "Weight": "1.63",
+   "Market Value": "99251.56",
    "Shares Held": "100000",
-   "SEDOL": ""
-  },
-  {
-   "Name": "XRPC 12/22/2026 8.8 C",
-   "Ticker": "2XRPC 261222C00008800",
-   "Identifier": "2XRPC 261222C00008800",
-   "Weight": "-0.1",
-   "Market Value": "-5850",
-   "Shares Held": "-5000",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-3.26",
-   "Market Value": "-194653.72",
-   "Shares Held": "-194653.72",
+   "Weight": "0.64",
+   "Market Value": "38902.76",
+   "Shares Held": "38902.76",
+   "SEDOL": ""
+  },
+  {
+   "Name": "XRPC 12/29/2026 8.85 C",
+   "Ticker": "2XRPC 261229C00008850",
+   "Identifier": "2XRPC 261229C00008850",
+   "Weight": "-0.86",
+   "Market Value": "-52250",
+   "Shares Held": "-4750",
    "SEDOL": ""
   },
   {
    "Name": "XRPC 02/19/2027 10.05 P",
    "Ticker": "2XRPC 270219P00010050",
    "Identifier": "2XRPC 270219P00010050",
-   "Weight": "-21.92",
-   "Market Value": "-1307800",
+   "Weight": "-19.99",
+   "Market Value": "-1220500",
    "Shares Held": "-5000",
    "SEDOL": ""
   }
