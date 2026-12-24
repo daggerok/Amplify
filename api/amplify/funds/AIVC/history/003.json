@@ -2,7 +2,7 @@
  "ticker": "AIVC",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2715,
+ "totalRows": 2716,
  "headers": [
   "Date",
   "Close",
@@ -4299,6 +4299,12 @@
    "Close": "94.529999",
    "Adj Close": "94.53",
    "Volume": "34000"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "94.499298",
+   "Adj Close": "94.5",
+   "Volume": "1351"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "ticker": "ITEQ",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2801,
+ "totalRows": 2802,
  "headers": [
   "Date",
   "Close",
@@ -4815,6 +4815,12 @@
    "Close": "60.558998",
    "Adj Close": "60.56",
    "Volume": "4000"
+  },
+  {
+   "Date": "Dec 24 2026",
+   "Close": "60.940899",
+   "Adj Close": "60.94",
+   "Volume": "1758"
   }
  ]
 }
