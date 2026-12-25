@@ -17,8 +17,8 @@
    "Name": "Bitwise Hyperliquid ETF",
    "Ticker": "BHYP",
    "Identifier": "09175T106",
-   "Weight": "7.48",
-   "Market Value": "71114",
+   "Weight": "7.42",
+   "Market Value": "72224",
    "Shares Held": "1850",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "Grayscale Chainlink Trust ETF",
    "Ticker": "GLNK",
    "Identifier": "38963V106",
-   "Weight": "7.16",
-   "Market Value": "68034",
+   "Weight": "7.25",
+   "Market Value": "70535.25",
    "Shares Held": "10005",
    "SEDOL": ""
   },
@@ -35,35 +35,35 @@
    "Name": "iShares Ethereum Trust ETF",
    "Ticker": "ETHA",
    "Identifier": "46438R204",
-   "Weight": "7",
-   "Market Value": "66525.99",
+   "Weight": "7.07",
+   "Market Value": "68749.32",
    "Shares Held": "1933.333",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Bitwise Solana Staking ETF",
-   "Ticker": "BSOL",
-   "Identifier": "091948109",
-   "Weight": "6.62",
-   "Market Value": "62947.5",
-   "Shares Held": "7630",
    "SEDOL": ""
   },
   {
    "Name": "Bitwise XRP ETF",
    "Ticker": "XRP",
    "Identifier": "09174F107",
-   "Weight": "6.55",
-   "Market Value": "62293.35",
+   "Weight": "6.8",
+   "Market Value": "66127.9",
    "Shares Held": "7235",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Bitwise Solana Staking ETF",
+   "Ticker": "BSOL",
+   "Identifier": "091948109",
+   "Weight": "6.69",
+   "Market Value": "65083.9",
+   "Shares Held": "7630",
    "SEDOL": ""
   },
   {
    "Name": "Canary HBAR ETF",
    "Ticker": "HBR",
    "Identifier": "136945102",
-   "Weight": "3.58",
-   "Market Value": "34030.84",
+   "Weight": "3.69",
+   "Market Value": "35949.83",
    "Shares Held": "5535",
    "SEDOL": ""
   },
@@ -71,8 +71,8 @@
    "Name": "Bullish",
    "Ticker": "BLSH",
    "Identifier": "G16910120",
-   "Weight": "1.32",
-   "Market Value": "12513",
+   "Weight": "1.31",
+   "Market Value": "12707",
    "Shares Held": "485",
    "SEDOL": ""
   },
@@ -80,8 +80,8 @@
    "Name": "Cloudflare Inc",
    "Ticker": "NET",
    "Identifier": "18915M107",
-   "Weight": "1.25",
-   "Market Value": "11861.1",
+   "Weight": "1.22",
+   "Market Value": "11907.6",
    "Shares Held": "30",
    "SEDOL": ""
   },
@@ -89,8 +89,8 @@
    "Name": "Alphabet Inc",
    "Ticker": "GOOGL",
    "Identifier": "02079K305",
-   "Weight": "1.22",
-   "Market Value": "11576.8",
+   "Weight": "1.2",
+   "Market Value": "11716.4",
    "Shares Held": "40",
    "SEDOL": ""
   },
@@ -98,8 +98,8 @@
    "Name": "Microsoft Corp",
    "Ticker": "MSFT",
    "Identifier": "594918104",
-   "Weight": "1.21",
-   "Market Value": "11505.25",
+   "Weight": "1.2",
+   "Market Value": "11665.75",
    "Shares Held": "25",
    "SEDOL": ""
   },
@@ -107,26 +107,17 @@
    "Name": "Blackrock Inc",
    "Ticker": "BLK",
    "Identifier": "09290D101",
-   "Weight": "1.19",
-   "Market Value": "11297.2",
+   "Weight": "1.17",
+   "Market Value": "11420.3",
    "Shares Held": "10",
-   "SEDOL": ""
-  },
-  {
-   "Name": "CME Group Inc",
-   "Ticker": "CME",
-   "Identifier": "12572Q105",
-   "Weight": "1.18",
-   "Market Value": "11187.75",
-   "Shares Held": "35",
    "SEDOL": ""
   },
   {
    "Name": "International Business Machines Corp",
    "Ticker": "IBM",
    "Identifier": "459200101",
-   "Weight": "1.18",
-   "Market Value": "11203.2",
+   "Weight": "1.17",
+   "Market Value": "11381.2",
    "Shares Held": "40",
    "SEDOL": ""
   },
@@ -134,17 +125,35 @@
    "Name": "Akamai Technologies Inc",
    "Ticker": "AKAM",
    "Identifier": "00971T101",
-   "Weight": "1.17",
-   "Market Value": "11160.6",
+   "Weight": "1.16",
+   "Market Value": "11266.05",
    "Shares Held": "95",
+   "SEDOL": ""
+  },
+  {
+   "Name": "CME Group Inc",
+   "Ticker": "CME",
+   "Identifier": "12572Q105",
+   "Weight": "1.16",
+   "Market Value": "11268.6",
+   "Shares Held": "35",
+   "SEDOL": ""
+  },
+  {
+   "Name": "VanEck Avalanche ETF",
+   "Ticker": "VAVX",
+   "Identifier": "92188R101",
+   "Weight": "1.16",
+   "Market Value": "11286.27",
+   "Shares Held": "900",
    "SEDOL": ""
   },
   {
    "Name": "State Street Corp",
    "Ticker": "STT",
    "Identifier": "857477103",
-   "Weight": "1.16",
-   "Market Value": "11025.7",
+   "Weight": "1.14",
+   "Market Value": "11117.4",
    "Shares Held": "70",
    "SEDOL": ""
   },
@@ -152,17 +161,35 @@
    "Name": "Northern Trust Corp",
    "Ticker": "NTRS",
    "Identifier": "665859104",
-   "Weight": "1.15",
-   "Market Value": "10901.8",
+   "Weight": "1.13",
+   "Market Value": "10957.8",
    "Shares Held": "70",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NU Holdings Ltd/Cayman Islands",
+   "Ticker": "NU",
+   "Identifier": "G6683N103",
+   "Weight": "1.13",
+   "Market Value": "10996.2",
+   "Shares Held": "820",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Figure Technology Solutions Inc",
+   "Ticker": "FIGR",
+   "Identifier": "349381103",
+   "Weight": "1.12",
+   "Market Value": "10894.5",
+   "Shares Held": "405",
    "SEDOL": ""
   },
   {
    "Name": "Intercontinental Exchange Inc",
    "Ticker": "ICE",
    "Identifier": "45866F104",
-   "Weight": "1.14",
-   "Market Value": "10815.6",
+   "Weight": "1.12",
+   "Market Value": "10912.8",
    "Shares Held": "60",
    "SEDOL": ""
   },
@@ -170,8 +197,8 @@
    "Name": "JPMORGAN CHASE & CO.",
    "Ticker": "JPM",
    "Identifier": "46625H100",
-   "Weight": "1.14",
-   "Market Value": "10814.65",
+   "Weight": "1.12",
+   "Market Value": "10902.5",
    "Shares Held": "35",
    "SEDOL": ""
   },
@@ -179,54 +206,9 @@
    "Name": "Nasdaq Inc",
    "Ticker": "NDAQ",
    "Identifier": "631103108",
-   "Weight": "1.14",
-   "Market Value": "10852.8",
+   "Weight": "1.12",
+   "Market Value": "10935.45",
    "Shares Held": "95",
-   "SEDOL": ""
-  },
-  {
-   "Name": "NU Holdings Ltd/Cayman Islands",
-   "Ticker": "NU",
-   "Identifier": "G6683N103",
-   "Weight": "1.14",
-   "Market Value": "10856.8",
-   "Shares Held": "820",
-   "SEDOL": ""
-  },
-  {
-   "Name": "VanEck Avalanche ETF",
-   "Ticker": "VAVX",
-   "Identifier": "92188R101",
-   "Weight": "1.14",
-   "Market Value": "10858.5",
-   "Shares Held": "900",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Wells Fargo & Co",
-   "Ticker": "WFC",
-   "Identifier": "949746101",
-   "Weight": "1.13",
-   "Market Value": "10720.35",
-   "Shares Held": "135",
-   "SEDOL": ""
-  },
-  {
-   "Name": "KKR & Co Inc",
-   "Ticker": "KKR",
-   "Identifier": "48251W104",
-   "Weight": "1.12",
-   "Market Value": "10695",
-   "Shares Held": "115",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Robinhood Markets Inc",
-   "Ticker": "HOOD",
-   "Identifier": "770700102",
-   "Weight": "1.12",
-   "Market Value": "10606.4",
-   "Shares Held": "140",
    "SEDOL": ""
   },
   {
@@ -234,34 +216,43 @@
    "Ticker": "SECZ",
    "Identifier": "81517B101",
    "Weight": "1.12",
-   "Market Value": "10683.4",
+   "Market Value": "10883.6",
    "Shares Held": "1820",
    "SEDOL": ""
   },
   {
-   "Name": "SoFi Technologies Inc",
-   "Ticker": "SOFI",
-   "Identifier": "83406F102",
-   "Weight": "1.12",
-   "Market Value": "10644",
-   "Shares Held": "800",
+   "Name": "CMC Markets PLC",
+   "Ticker": "CMCX LN",
+   "Identifier": "B14SKR3",
+   "Weight": "1.11",
+   "Market Value": "10834.52",
+   "Shares Held": "1285",
    "SEDOL": ""
   },
   {
-   "Name": "Tradeweb Markets Inc",
-   "Ticker": "TW",
-   "Identifier": "892672106",
-   "Weight": "1.12",
-   "Market Value": "10643.7",
-   "Shares Held": "85",
+   "Name": "KKR & Co Inc",
+   "Ticker": "KKR",
+   "Identifier": "48251W104",
+   "Weight": "1.11",
+   "Market Value": "10830.7",
+   "Shares Held": "115",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Wells Fargo & Co",
+   "Ticker": "WFC",
+   "Identifier": "949746101",
+   "Weight": "1.11",
+   "Market Value": "10778.4",
+   "Shares Held": "135",
    "SEDOL": ""
   },
   {
    "Name": "American Express Co",
    "Ticker": "AXP",
    "Identifier": "025816109",
-   "Weight": "1.11",
-   "Market Value": "10588.9",
+   "Weight": "1.1",
+   "Market Value": "10733.1",
    "Shares Held": "35",
    "SEDOL": ""
   },
@@ -269,89 +260,116 @@
    "Name": "Bank of America Corp",
    "Ticker": "BAC",
    "Identifier": "060505104",
-   "Weight": "1.11",
-   "Market Value": "10550.25",
+   "Weight": "1.1",
+   "Market Value": "10676.25",
    "Shares Held": "225",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Bank of New York Mellon Corp/The",
-   "Ticker": "BNY",
-   "Identifier": "064058100",
-   "Weight": "1.11",
-   "Market Value": "10596",
-   "Shares Held": "75",
    "SEDOL": ""
   },
   {
    "Name": "Citigroup Inc",
    "Ticker": "C",
    "Identifier": "172967424",
-   "Weight": "1.11",
-   "Market Value": "10590.6",
+   "Weight": "1.1",
+   "Market Value": "10660.9",
    "Shares Held": "95",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Robinhood Markets Inc",
+   "Ticker": "HOOD",
+   "Identifier": "770700102",
+   "Weight": "1.1",
+   "Market Value": "10729.6",
+   "Shares Held": "140",
+   "SEDOL": ""
+  },
+  {
+   "Name": "SoFi Technologies Inc",
+   "Ticker": "SOFI",
+   "Identifier": "83406F102",
+   "Weight": "1.1",
+   "Market Value": "10688",
+   "Shares Held": "800",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Tradeweb Markets Inc",
+   "Ticker": "TW",
+   "Identifier": "892672106",
+   "Weight": "1.1",
+   "Market Value": "10729.55",
+   "Shares Held": "85",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Bank of New York Mellon Corp/The",
+   "Ticker": "BNY",
+   "Identifier": "064058100",
+   "Weight": "1.09",
+   "Market Value": "10653",
+   "Shares Held": "75",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Etoro Group Ltd",
+   "Ticker": "ETOR",
+   "Identifier": "G32089107",
+   "Weight": "1.09",
+   "Market Value": "10631.75",
+   "Shares Held": "575",
    "SEDOL": ""
   },
   {
    "Name": "Euronext NV",
    "Ticker": "ENX FP",
    "Identifier": "BNBNSG0",
-   "Weight": "1.11",
-   "Market Value": "10562.82",
+   "Weight": "1.09",
+   "Market Value": "10578.85",
    "Shares Held": "55",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Figure Technology Solutions Inc",
-   "Ticker": "FIGR",
-   "Identifier": "349381103",
-   "Weight": "1.11",
-   "Market Value": "10594.8",
-   "Shares Held": "405",
    "SEDOL": ""
   },
   {
    "Name": "Flow Traders Ltd",
    "Ticker": "FLOW NA",
    "Identifier": "BQJXXT1",
-   "Weight": "1.11",
-   "Market Value": "10529.21",
+   "Weight": "1.09",
+   "Market Value": "10580.99",
    "Shares Held": "425",
    "SEDOL": ""
   },
   {
-   "Name": "CMC Markets PLC",
-   "Ticker": "CMCX LN",
-   "Identifier": "B14SKR3",
-   "Weight": "1.1",
-   "Market Value": "10442.63",
-   "Shares Held": "1285",
-   "SEDOL": ""
-  },
-  {
-   "Name": "London Stock Exchange Group PLC",
-   "Ticker": "LSEG LN",
-   "Identifier": "B0SWJX3",
-   "Weight": "1.1",
-   "Market Value": "10475.05",
-   "Shares Held": "75",
+   "Name": "Galaxy Digital Inc",
+   "Ticker": "GLXY",
+   "Identifier": "36317J209",
+   "Weight": "1.09",
+   "Market Value": "10593",
+   "Shares Held": "990",
    "SEDOL": ""
   },
   {
    "Name": "Baidu Inc",
    "Ticker": "BIDU",
    "Identifier": "056752108",
-   "Weight": "1.09",
-   "Market Value": "10368.6",
+   "Weight": "1.08",
+   "Market Value": "10462.65",
    "Shares Held": "165",
+   "SEDOL": ""
+  },
+  {
+   "Name": "London Stock Exchange Group PLC",
+   "Ticker": "LSEG LN",
+   "Identifier": "B0SWJX3",
+   "Weight": "1.08",
+   "Market Value": "10512.23",
+   "Shares Held": "75",
    "SEDOL": ""
   },
   {
    "Name": "Deutsche Boerse AG",
    "Ticker": "DB1 GR",
    "Identifier": "7021963",
-   "Weight": "1.09",
-   "Market Value": "10393.17",
+   "Weight": "1.07",
+   "Market Value": "10426.32",
    "Shares Held": "30",
    "SEDOL": ""
   },
@@ -359,8 +377,8 @@
    "Name": "Toronto-Dominion Bank/The",
    "Ticker": "TD",
    "Identifier": "891160509",
-   "Weight": "1.09",
-   "Market Value": "10369.25",
+   "Weight": "1.07",
+   "Market Value": "10435.75",
    "Shares Held": "95",
    "SEDOL": ""
   },
@@ -368,45 +386,9 @@
    "Name": "Capital One Financial Corp",
    "Ticker": "COF",
    "Identifier": "14040H105",
-   "Weight": "1.08",
-   "Market Value": "10249.8",
+   "Weight": "1.06",
+   "Market Value": "10312.8",
    "Shares Held": "60",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Etoro Group Ltd",
-   "Ticker": "ETOR",
-   "Identifier": "G32089107",
-   "Weight": "1.08",
-   "Market Value": "10252.25",
-   "Shares Held": "575",
-   "SEDOL": ""
-  },
-  {
-   "Name": "HSBC Holdings PLC",
-   "Ticker": "HSBC",
-   "Identifier": "404280406",
-   "Weight": "1.07",
-   "Market Value": "10155.6",
-   "Shares Held": "130",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Partners Group Holding AG",
-   "Ticker": "PGHN SW",
-   "Identifier": "B119QG0",
-   "Weight": "1.07",
-   "Market Value": "10210.56",
-   "Shares Held": "15",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Singapore Exchange Ltd",
-   "Ticker": "SGX SP",
-   "Identifier": "6303866",
-   "Weight": "1.07",
-   "Market Value": "10137.84",
-   "Shares Held": "650",
    "SEDOL": ""
   },
   {
@@ -414,16 +396,34 @@
    "Ticker": "CRCL",
    "Identifier": "172573107",
    "Weight": "1.06",
-   "Market Value": "10066.3",
+   "Market Value": "10300.65",
    "Shares Held": "215",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Coinbase Global Inc",
+   "Ticker": "COIN",
+   "Identifier": "19260Q107",
+   "Weight": "1.05",
+   "Market Value": "10172",
+   "Shares Held": "100",
+   "SEDOL": ""
+  },
+  {
+   "Name": "HSBC Holdings PLC",
+   "Ticker": "HSBC",
+   "Identifier": "404280406",
+   "Weight": "1.05",
+   "Market Value": "10193.3",
+   "Shares Held": "130",
    "SEDOL": ""
   },
   {
    "Name": "Industrial & Commercial Bank of China Ltd",
    "Ticker": "1398 HK",
    "Identifier": "B1G1QD8",
-   "Weight": "1.06",
-   "Market Value": "10119.89",
+   "Weight": "1.05",
+   "Market Value": "10218.79",
    "Shares Held": "10000",
    "SEDOL": ""
   },
@@ -431,8 +431,8 @@
    "Name": "Invesco Ltd",
    "Ticker": "IVZ",
    "Identifier": "G491BT108",
-   "Weight": "1.06",
-   "Market Value": "10080",
+   "Weight": "1.05",
+   "Market Value": "10188",
    "Shares Held": "360",
    "SEDOL": ""
   },
@@ -440,35 +440,62 @@
    "Name": "Monex Group Inc",
    "Ticker": "8698 JP",
    "Identifier": "B01S2L7",
-   "Weight": "1.06",
-   "Market Value": "10097.27",
+   "Weight": "1.05",
+   "Market Value": "10259.58",
    "Shares Held": "3000",
    "SEDOL": ""
   },
   {
-   "Name": "Royal Bank of Canada",
-   "Ticker": "RY",
-   "Identifier": "780087102",
-   "Weight": "1.06",
-   "Market Value": "10038.6",
-   "Shares Held": "55",
+   "Name": "Partners Group Holding AG",
+   "Ticker": "PGHN SW",
+   "Identifier": "B119QG0",
+   "Weight": "1.05",
+   "Market Value": "10256.71",
+   "Shares Held": "15",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Singapore Exchange Ltd",
+   "Ticker": "SGX SP",
+   "Identifier": "6303866",
+   "Weight": "1.05",
+   "Market Value": "10235.24",
+   "Shares Held": "650",
    "SEDOL": ""
   },
   {
    "Name": "US Bancorp",
    "Ticker": "USB",
    "Identifier": "902973304",
-   "Weight": "1.06",
-   "Market Value": "10068.1",
+   "Weight": "1.05",
+   "Market Value": "10176.4",
    "Shares Held": "190",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Gemini Space Station Inc",
+   "Ticker": "GEMI",
+   "Identifier": "36866J105",
+   "Weight": "1.04",
+   "Market Value": "10117",
+   "Shares Held": "7550",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Royal Bank of Canada",
+   "Ticker": "RY",
+   "Identifier": "780087102",
+   "Weight": "1.04",
+   "Market Value": "10078.75",
+   "Shares Held": "55",
    "SEDOL": ""
   },
   {
    "Name": "Block Inc",
    "Ticker": "XYZ",
    "Identifier": "852234103",
-   "Weight": "1.05",
-   "Market Value": "9973.8",
+   "Weight": "1.03",
+   "Market Value": "10037.25",
    "Shares Held": "135",
    "SEDOL": ""
   },
@@ -476,53 +503,35 @@
    "Name": "Swissquote Group Holding SA",
    "Ticker": "SQN SW",
    "Identifier": "BN4KLB4",
-   "Weight": "1.05",
-   "Market Value": "9989.04",
-   "Shares Held": "260",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Tel Aviv Stock Exchange Ltd",
-   "Ticker": "TASE IT",
-   "Identifier": "BK5HCP4",
-   "Weight": "1.05",
-   "Market Value": "9939.69",
-   "Shares Held": "240",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Coinbase Global Inc",
-   "Ticker": "COIN",
-   "Identifier": "19260Q107",
    "Weight": "1.03",
-   "Market Value": "9823",
-   "Shares Held": "100",
+   "Market Value": "10034.19",
+   "Shares Held": "260",
    "SEDOL": ""
   },
   {
    "Name": "Hamilton Lane Inc",
    "Ticker": "HLNE",
    "Identifier": "407497106",
-   "Weight": "1.03",
-   "Market Value": "9753.9",
+   "Weight": "1.02",
+   "Market Value": "9907.3",
    "Shares Held": "130",
    "SEDOL": ""
   },
   {
-   "Name": "Galaxy Digital Inc",
-   "Ticker": "GLXY",
-   "Identifier": "36317J209",
+   "Name": "Tel Aviv Stock Exchange Ltd",
+   "Ticker": "TASE IT",
+   "Identifier": "BK5HCP4",
    "Weight": "1.02",
-   "Market Value": "9731.7",
-   "Shares Held": "990",
+   "Market Value": "9949.09",
+   "Shares Held": "240",
    "SEDOL": ""
   },
   {
    "Name": "Ping An Insurance Group Co of China Ltd",
    "Ticker": "2318 HK",
    "Identifier": "B01FLR7",
-   "Weight": "1.02",
-   "Market Value": "9733.86",
+   "Weight": "1.01",
+   "Market Value": "9797.79",
    "Shares Held": "1500",
    "SEDOL": ""
   },
@@ -530,26 +539,17 @@
    "Name": "GMO Financial Holdings Inc",
    "Ticker": "7177 JP",
    "Identifier": "BVVQ8T8",
-   "Weight": "0.99",
-   "Market Value": "9406.82",
+   "Weight": "0.96",
+   "Market Value": "9376.83",
    "Shares Held": "1400",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Gemini Space Station Inc",
-   "Ticker": "GEMI",
-   "Identifier": "36866J105",
-   "Weight": "0.97",
-   "Market Value": "9211",
-   "Shares Held": "7550",
    "SEDOL": ""
   },
   {
    "Name": "WisdomTree Inc",
    "Ticker": "WT",
    "Identifier": "97717P104",
-   "Weight": "0.96",
-   "Market Value": "9129",
+   "Weight": "0.95",
+   "Market Value": "9205.5",
    "Shares Held": "510",
    "SEDOL": ""
   },
@@ -557,8 +557,8 @@
    "Name": "OSL Group Ltd",
    "Ticker": "863 HK",
    "Identifier": "BKPSJS9",
-   "Weight": "0.84",
-   "Market Value": "7958.41",
+   "Weight": "0.86",
+   "Market Value": "8357.79",
    "Shares Held": "7500",
    "SEDOL": ""
   },
@@ -566,8 +566,8 @@
    "Name": "21Shares Canton Network ETF",
    "Ticker": "TCAN",
    "Identifier": "53656H678",
-   "Weight": "0.71",
-   "Market Value": "6748.58",
+   "Weight": "0.73",
+   "Market Value": "7087.06",
    "Shares Held": "510",
    "SEDOL": ""
   },
@@ -575,18 +575,9 @@
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "0.35",
-   "Market Value": "3319.53",
-   "Shares Held": "3319.53",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "0.09",
-   "Market Value": "887.34",
-   "Shares Held": "887.34",
+   "Weight": "0.43",
+   "Market Value": "4163.66",
+   "Shares Held": "4163.66",
    "SEDOL": ""
   },
   {
@@ -594,8 +585,17 @@
    "Ticker": "STEX",
    "Identifier": "09073N300",
    "Weight": "0.02",
-   "Market Value": "187.15",
+   "Market Value": "180.65",
    "Shares Held": "985",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "0",
+   "Market Value": "21.91",
+   "Shares Held": "21.91",
    "SEDOL": ""
   }
  ]

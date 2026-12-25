@@ -2,7 +2,7 @@
  "ticker": "BATT",
  "page": 1,
  "pageSize": 250,
- "totalRows": 54,
+ "totalRows": 57,
  "headers": [
   "Name",
   "Ticker",
@@ -17,8 +17,8 @@
    "Name": "Tesla Inc",
    "Ticker": "TSLA",
    "Identifier": "88160R101",
-   "Weight": "7.67",
-   "Market Value": "6009987.06",
+   "Weight": "7.64",
+   "Market Value": "6002360.56",
    "Shares Held": "15253",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "BHP Group Ltd",
    "Ticker": "BHP AU",
    "Identifier": "6144690",
-   "Weight": "7.05",
-   "Market Value": "5523984.76",
+   "Weight": "7.15",
+   "Market Value": "5617265.02",
    "Shares Held": "146882",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "Contemporary Amperex Technology Co Ltd",
    "Ticker": "300750 C2",
    "Identifier": "BHQPSY7",
-   "Weight": "5.45",
-   "Market Value": "4268494.07",
+   "Weight": "5.37",
+   "Market Value": "4216373.23",
    "Shares Held": "136476",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "Freeport-McMoRan Inc",
    "Ticker": "FCX",
    "Identifier": "35671D857",
-   "Weight": "4.78",
-   "Market Value": "3744788.16",
+   "Weight": "4.73",
+   "Market Value": "3719352.96",
    "Shares Held": "72672",
    "SEDOL": ""
   },
@@ -53,8 +53,8 @@
    "Name": "Grupo Mexico SAB de CV",
    "Ticker": "GMEXICOB MM",
    "Identifier": "2643674",
-   "Weight": "4.52",
-   "Market Value": "3540771.09",
+   "Weight": "4.51",
+   "Market Value": "3543618.97",
    "Shares Held": "334889.793894",
    "SEDOL": ""
   },
@@ -62,8 +62,8 @@
    "Name": "Bloom Energy Corp",
    "Ticker": "BE",
    "Identifier": "093712107",
-   "Weight": "4.42",
-   "Market Value": "3463194.22",
+   "Weight": "4.3",
+   "Market Value": "3382151.24",
    "Shares Held": "15922",
    "SEDOL": ""
   },
@@ -71,26 +71,17 @@
    "Name": "BYD Co Ltd",
    "Ticker": "1211 HK",
    "Identifier": "6536651",
-   "Weight": "4.15",
-   "Market Value": "3251110.75",
+   "Weight": "4.17",
+   "Market Value": "3278287.17",
    "Shares Held": "450447",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Cash & Other",
-   "Ticker": "-",
-   "Identifier": "Cash&Other",
-   "Weight": "3.79",
-   "Market Value": "2968818.9",
-   "Shares Held": "2968818.9",
    "SEDOL": ""
   },
   {
    "Name": "TDK Corp",
    "Ticker": "6762 JP",
    "Identifier": "6869302",
-   "Weight": "2.69",
-   "Market Value": "2105919.74",
+   "Weight": "2.81",
+   "Market Value": "2205296.05",
    "Shares Held": "134082",
    "SEDOL": ""
   },
@@ -98,17 +89,35 @@
    "Name": "Resonac Holdings Corp",
    "Ticker": "4004 JP",
    "Identifier": "6805469",
-   "Weight": "2.08",
-   "Market Value": "1626390.63",
+   "Weight": "2.1",
+   "Market Value": "1651704.23",
    "Shares Held": "18276",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
+   "Ticker": "AGPXX",
+   "Identifier": "825252885",
+   "Weight": "2.09",
+   "Market Value": "1644848.21",
+   "Shares Held": "1644848.21",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Cash & Other",
+   "Ticker": "-",
+   "Identifier": "Cash&Other",
+   "Weight": "2.03",
+   "Market Value": "1599254.43",
+   "Shares Held": "1599254.43",
    "SEDOL": ""
   },
   {
    "Name": "Teck Resources Ltd",
    "Ticker": "TECK",
    "Identifier": "878742204",
-   "Weight": "2.02",
-   "Market Value": "1583040.42",
+   "Weight": "2.01",
+   "Market Value": "1579462.56",
    "Shares Held": "32526",
    "SEDOL": ""
   },
@@ -116,8 +125,8 @@
    "Name": "South32 Ltd",
    "Ticker": "S32 AU",
    "Identifier": "BWSW5D9",
-   "Weight": "1.93",
-   "Market Value": "1512773.56",
+   "Weight": "1.94",
+   "Market Value": "1525746.32",
    "Shares Held": "496875",
    "SEDOL": ""
   },
@@ -125,8 +134,8 @@
    "Name": "Samsung SDI Co Ltd",
    "Ticker": "006400 KS",
    "Identifier": "6771645",
-   "Weight": "1.9",
-   "Market Value": "1485840.21",
+   "Weight": "1.88",
+   "Market Value": "1476058.63",
    "Shares Held": "4611",
    "SEDOL": ""
   },
@@ -134,8 +143,8 @@
    "Name": "LG Energy Solution Ltd",
    "Ticker": "373220 KS",
    "Identifier": "BNSP8W5",
-   "Weight": "1.74",
-   "Market Value": "1364777.98",
+   "Weight": "1.69",
+   "Market Value": "1325408.29",
    "Shares Held": "5229",
    "SEDOL": ""
   },
@@ -144,7 +153,7 @@
    "Ticker": "RIVN",
    "Identifier": "76954A103",
    "Weight": "1.68",
-   "Market Value": "1314186.84",
+   "Market Value": "1321219.95",
    "Shares Held": "100473",
    "SEDOL": ""
   },
@@ -152,8 +161,8 @@
    "Name": "Li Auto Inc",
    "Ticker": "2015 HK",
    "Identifier": "BMW5M00",
-   "Weight": "1.63",
-   "Market Value": "1275906.73",
+   "Weight": "1.64",
+   "Market Value": "1289560.23",
    "Shares Held": "207060",
    "SEDOL": ""
   },
@@ -161,8 +170,8 @@
    "Name": "First Quantum Minerals Ltd",
    "Ticker": "FM CN",
    "Identifier": "2347608",
-   "Weight": "1.6",
-   "Market Value": "1255614.33",
+   "Weight": "1.61",
+   "Market Value": "1264367.5",
    "Shares Held": "64445",
    "SEDOL": ""
   },
@@ -170,27 +179,36 @@
    "Name": "Antofagasta PLC",
    "Ticker": "ANTO LN",
    "Identifier": "0045614",
-   "Weight": "1.57",
-   "Market Value": "1230897.86",
+   "Weight": "1.58",
+   "Market Value": "1239275.97",
    "Shares Held": "33332",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Lundin Mining Corp",
-   "Ticker": "LUN CN",
-   "Identifier": "2866857",
-   "Weight": "1.53",
-   "Market Value": "1199732.92",
-   "Shares Held": "66392",
    "SEDOL": ""
   },
   {
    "Name": "MP Materials Corp",
    "Ticker": "MP",
    "Identifier": "553368101",
-   "Weight": "1.53",
-   "Market Value": "1196628.48",
+   "Weight": "1.58",
+   "Market Value": "1240815.36",
    "Shares Held": "29856",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Lundin Mining Corp",
+   "Ticker": "LUN CN",
+   "Identifier": "2866857",
+   "Weight": "1.52",
+   "Market Value": "1195639.24",
+   "Shares Held": "66392",
+   "SEDOL": ""
+  },
+  {
+   "Name": "PLS Group Ltd",
+   "Ticker": "PLS AU",
+   "Identifier": "B2368L5",
+   "Weight": "1.49",
+   "Market Value": "1173476.98",
+   "Shares Held": "633785",
    "SEDOL": ""
   },
   {
@@ -198,17 +216,17 @@
    "Ticker": "ALB",
    "Identifier": "012653101",
    "Weight": "1.48",
-   "Market Value": "1162575.9",
+   "Market Value": "1164970.35",
    "Shares Held": "14085",
    "SEDOL": ""
   },
   {
-   "Name": "PLS Group Ltd",
-   "Ticker": "PLS AU",
-   "Identifier": "B2368L5",
-   "Weight": "1.48",
-   "Market Value": "1162711.56",
-   "Shares Held": "633785",
+   "Name": "Sandfire Resources Ltd",
+   "Ticker": "SFR AU",
+   "Identifier": "6739739",
+   "Weight": "1.4",
+   "Market Value": "1100089.24",
+   "Shares Held": "88068",
    "SEDOL": ""
   },
   {
@@ -216,25 +234,16 @@
    "Ticker": "MIN AU",
    "Identifier": "B17ZL56",
    "Weight": "1.38",
-   "Market Value": "1082045.14",
+   "Market Value": "1082667.33",
    "Shares Held": "37377",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Sandfire Resources Ltd",
-   "Ticker": "SFR AU",
-   "Identifier": "6739739",
-   "Weight": "1.38",
-   "Market Value": "1081685.6",
-   "Shares Held": "88068",
    "SEDOL": ""
   },
   {
    "Name": "Hudbay Minerals Inc",
    "Ticker": "HBM",
    "Identifier": "443628102",
-   "Weight": "1.35",
-   "Market Value": "1055043.64",
+   "Weight": "1.33",
+   "Market Value": "1048294.96",
    "Shares Held": "56239",
    "SEDOL": ""
   },
@@ -242,44 +251,44 @@
    "Name": "Sociedad Quimica y Minera de Chile SA",
    "Ticker": "SQM",
    "Identifier": "833635105",
-   "Weight": "1.31",
-   "Market Value": "1028196.26",
+   "Weight": "1.3",
+   "Market Value": "1019027.1",
    "Shares Held": "20839",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Ecopro BM Co Ltd",
-   "Ticker": "247540 KS",
-   "Identifier": "BJ321P7",
-   "Weight": "1.29",
-   "Market Value": "1011575.44",
-   "Shares Held": "14184",
    "SEDOL": ""
   },
   {
    "Name": "Yadea Group Holdings Ltd",
    "Ticker": "1585 HK",
    "Identifier": "BZ04KX9",
-   "Weight": "1.29",
-   "Market Value": "1007846.02",
+   "Weight": "1.3",
+   "Market Value": "1025255.7",
    "Shares Held": "850008",
    "SEDOL": ""
   },
   {
-   "Name": "IGO LTD",
-   "Ticker": "IGO AU",
-   "Identifier": "6439567",
+   "Name": "Sumitomo Metal Mining Co Ltd",
+   "Ticker": "5713 JP",
+   "Identifier": "6858849",
    "Weight": "1.28",
-   "Market Value": "999102.97",
-   "Shares Held": "293088",
+   "Market Value": "1008195.94",
+   "Shares Held": "26542",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Ecopro BM Co Ltd",
+   "Ticker": "247540 KS",
+   "Identifier": "BJ321P7",
+   "Weight": "1.27",
+   "Market Value": "1001573.4",
+   "Shares Held": "14184",
    "SEDOL": ""
   },
   {
    "Name": "Jiangxi Copper Co Ltd",
    "Ticker": "600362 C1",
    "Identifier": "BP3R4R7",
-   "Weight": "1.26",
-   "Market Value": "989399.59",
+   "Weight": "1.27",
+   "Market Value": "997824.5",
    "Shares Held": "230677",
    "SEDOL": ""
   },
@@ -287,27 +296,27 @@
    "Name": "JL Mag Rare-Earth Co Ltd",
    "Ticker": "6680 HK",
    "Identifier": "BNXFSW0",
-   "Weight": "1.26",
-   "Market Value": "985417.24",
+   "Weight": "1.27",
+   "Market Value": "996812.64",
    "Shares Held": "516790",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Sumitomo Metal Mining Co Ltd",
-   "Ticker": "5713 JP",
-   "Identifier": "6858849",
-   "Weight": "1.26",
-   "Market Value": "988589.65",
-   "Shares Held": "26542",
    "SEDOL": ""
   },
   {
    "Name": "Western Mining Co Ltd",
    "Ticker": "601168 C1",
    "Identifier": "BP3R7X4",
-   "Weight": "1.25",
-   "Market Value": "982072.58",
+   "Weight": "1.27",
+   "Market Value": "995187.9",
    "Shares Held": "255238",
+   "SEDOL": ""
+  },
+  {
+   "Name": "IGO LTD",
+   "Ticker": "IGO AU",
+   "Identifier": "6439567",
+   "Weight": "1.26",
+   "Market Value": "993609.33",
+   "Shares Held": "293088",
    "SEDOL": ""
   },
   {
@@ -315,7 +324,7 @@
    "Ticker": "1772 HK",
    "Identifier": "BZ9NS11",
    "Weight": "1.23",
-   "Market Value": "966946.02",
+   "Market Value": "963095.67",
    "Shares Held": "379375",
    "SEDOL": ""
   },
@@ -323,9 +332,18 @@
    "Name": "Umicore SA",
    "Ticker": "UMI BB",
    "Identifier": "BF44466",
-   "Weight": "1.21",
-   "Market Value": "950546.61",
+   "Weight": "1.23",
+   "Market Value": "966256.75",
    "Shares Held": "49880",
+   "SEDOL": ""
+  },
+  {
+   "Name": "EnerSys",
+   "Ticker": "ENS",
+   "Identifier": "29275Y102",
+   "Weight": "1.2",
+   "Market Value": "940293.12",
+   "Shares Held": "7072",
    "SEDOL": ""
   },
   {
@@ -333,25 +351,16 @@
    "Ticker": "9696 HK",
    "Identifier": "BMZ3RS4",
    "Weight": "1.2",
-   "Market Value": "936600.8",
+   "Market Value": "940796.36",
    "Shares Held": "364006",
-   "SEDOL": ""
-  },
-  {
-   "Name": "EnerSys",
-   "Ticker": "ENS",
-   "Identifier": "29275Y102",
-   "Weight": "1.19",
-   "Market Value": "935484.16",
-   "Shares Held": "7072",
    "SEDOL": ""
   },
   {
    "Name": "NIO Inc",
    "Ticker": "NIO",
    "Identifier": "62914V106",
-   "Weight": "1.12",
-   "Market Value": "879698.18",
+   "Weight": "1.13",
+   "Market Value": "889732.76",
    "Shares Held": "334486",
    "SEDOL": ""
   },
@@ -359,9 +368,27 @@
    "Name": "MMG Ltd",
    "Ticker": "1208 HK",
    "Identifier": "6728793",
-   "Weight": "1.11",
-   "Market Value": "873690.81",
+   "Weight": "1.12",
+   "Market Value": "883776.13",
    "Shares Held": "1176195",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Vinfast Auto Ltd",
+   "Ticker": "VFS",
+   "Identifier": "Y9390M103",
+   "Weight": "1.07",
+   "Market Value": "837001.08",
+   "Shares Held": "260748",
+   "SEDOL": ""
+  },
+  {
+   "Name": "Capstone Copper Corp",
+   "Ticker": "CS CN",
+   "Identifier": "BMY5XY9",
+   "Weight": "1.06",
+   "Market Value": "835758.21",
+   "Shares Held": "133192",
    "SEDOL": ""
   },
   {
@@ -369,26 +396,8 @@
    "Ticker": "9863 HK",
    "Identifier": "BJLVDM7",
    "Weight": "1.06",
-   "Market Value": "826935.49",
+   "Market Value": "834069.69",
    "Shares Held": "227019",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Capstone Copper Corp",
-   "Ticker": "CS CN",
-   "Identifier": "BMY5XY9",
-   "Weight": "1.05",
-   "Market Value": "826075.96",
-   "Shares Held": "133192",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Vinfast Auto Ltd",
-   "Ticker": "VFS",
-   "Identifier": "Y9390M103",
-   "Weight": "1.05",
-   "Market Value": "823963.68",
-   "Shares Held": "260748",
    "SEDOL": ""
   },
   {
@@ -396,7 +405,7 @@
    "Ticker": "2579 HK",
    "Identifier": "BV9BWT3",
    "Weight": "1.02",
-   "Market Value": "801899.02",
+   "Market Value": "804169.43",
    "Shares Held": "416090",
    "SEDOL": ""
   },
@@ -414,7 +423,7 @@
    "Ticker": "1258 HK",
    "Identifier": "B890GY2",
    "Weight": "0.97",
-   "Market Value": "758862.76",
+   "Market Value": "759278.07",
    "Shares Held": "610135",
    "SEDOL": ""
   },
@@ -423,7 +432,7 @@
    "Ticker": "6121 TT",
    "Identifier": "6421928",
    "Weight": "0.96",
-   "Market Value": "754954.38",
+   "Market Value": "755867.79",
    "Shares Held": "84711",
    "SEDOL": ""
   },
@@ -431,35 +440,35 @@
    "Name": "Advanced Energy Solution Holding Co Ltd",
    "Ticker": "6781 TT",
    "Identifier": "BMXC4S2",
-   "Weight": "0.92",
-   "Market Value": "723705.21",
+   "Weight": "0.93",
+   "Market Value": "730120.41",
    "Shares Held": "36629",
-   "SEDOL": ""
-  },
-  {
-   "Name": "L&F Co Ltd",
-   "Ticker": "066970 KS",
-   "Identifier": "6578608",
-   "Weight": "0.91",
-   "Market Value": "710729.41",
-   "Shares Held": "13914",
    "SEDOL": ""
   },
   {
    "Name": "Plug Power Inc",
    "Ticker": "PLUG",
    "Identifier": "72919P202",
-   "Weight": "0.91",
+   "Weight": "0.9",
    "Market Value": "710546.52",
    "Shares Held": "640132",
+   "SEDOL": ""
+  },
+  {
+   "Name": "L&F Co Ltd",
+   "Ticker": "066970 KS",
+   "Identifier": "6578608",
+   "Weight": "0.88",
+   "Market Value": "690777.04",
+   "Shares Held": "13914",
    "SEDOL": ""
   },
   {
    "Name": "Sigenergy Technology Co Ltd",
    "Ticker": "6656 HK",
    "Identifier": "BT68VS5",
-   "Weight": "0.83",
-   "Market Value": "651881.73",
+   "Weight": "0.82",
+   "Market Value": "642978.51",
    "Shares Held": "269386",
    "SEDOL": ""
   },
@@ -467,18 +476,18 @@
    "Name": "ERO Copper Corp",
    "Ticker": "ERO",
    "Identifier": "296006109",
-   "Weight": "0.82",
-   "Market Value": "643325.76",
+   "Weight": "0.81",
+   "Market Value": "637900.89",
    "Shares Held": "31911",
    "SEDOL": ""
   },
   {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0.4",
-   "Market Value": "312191.91",
-   "Shares Held": "312191.91",
+   "Name": "INDONESIAN RUPIAH",
+   "Ticker": "-",
+   "Identifier": "CASHIDR",
+   "Weight": "0.05",
+   "Market Value": "35714.85",
+   "Shares Held": "658046070",
    "SEDOL": ""
   },
   {
@@ -486,8 +495,8 @@
    "Ticker": "-",
    "Identifier": "CASHCNY",
    "Weight": "0.02",
-   "Market Value": "12999.69",
-   "Shares Held": "87167.49",
+   "Market Value": "13046.88",
+   "Shares Held": "87167.48",
    "SEDOL": ""
   },
   {
@@ -497,6 +506,24 @@
    "Weight": "0",
    "Market Value": "0",
    "Shares Held": "177673",
+   "SEDOL": ""
+  },
+  {
+   "Name": "JAPANESE YEN",
+   "Ticker": "-",
+   "Identifier": "CASHJPY",
+   "Weight": "0",
+   "Market Value": "0.01",
+   "Shares Held": "1",
+   "SEDOL": ""
+  },
+  {
+   "Name": "NEW TAIWAN DOLLAR",
+   "Ticker": "-",
+   "Identifier": "CASHTWD",
+   "Weight": "0",
+   "Market Value": "0",
+   "Shares Held": "-0.05",
    "SEDOL": ""
   }
  ]

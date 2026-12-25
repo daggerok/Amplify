@@ -2,7 +2,7 @@
  "ticker": "SOFR",
  "page": 1,
  "pageSize": 250,
- "totalRows": 7,
+ "totalRows": 6,
  "headers": [
   "Name",
   "Ticker",
@@ -14,39 +14,39 @@
  ],
  "rows": [
   {
-   "Name": "SOF REPO 12/24/26 4.19% 12/24/2026",
-   "Ticker": "SOF122426",
-   "Identifier": "SOF122426",
-   "Weight": "32.44",
+   "Name": "SOF REPO 12/31/26 4.26% 12/31/2026",
+   "Ticker": "SOF123126",
+   "Identifier": "SOF123126",
+   "Weight": "32.43",
    "Market Value": "150000000",
    "Shares Held": "150000000",
    "SEDOL": ""
   },
   {
-   "Name": "SOF REPO 12/24/26 4.23% 12/24/2026",
-   "Ticker": "SOF1224261",
-   "Identifier": "SOF1224261",
-   "Weight": "27.54",
-   "Market Value": "127340000",
-   "Shares Held": "127340000",
+   "Name": "SOF REPO 12/28/26 4.25% 12/28/2026",
+   "Ticker": "SOF1228263",
+   "Identifier": "SOF1228263",
+   "Weight": "27.56",
+   "Market Value": "127480000",
+   "Shares Held": "127480000",
    "SEDOL": ""
   },
   {
-   "Name": "SOF REPO 12/24/26 4.22% 12/24/2026",
-   "Ticker": "SOF1224262",
-   "Identifier": "SOF1224262",
-   "Weight": "17.3",
+   "Name": "SOF REPO 12/28/26 4.24% 12/28/2026",
+   "Ticker": "SOF1228262",
+   "Identifier": "SOF1228262",
+   "Weight": "17.29",
    "Market Value": "79999350",
    "Shares Held": "79999350",
    "SEDOL": ""
   },
   {
-   "Name": "SOF REPO 12/24/26 4.22% 12/24/2026",
-   "Ticker": "SOF1224263",
-   "Identifier": "SOF1224263",
-   "Weight": "15.14",
-   "Market Value": "69999032.57",
-   "Shares Held": "69999032.57",
+   "Name": "SOF REPO 12/28/26 4.24% 12/28/2026",
+   "Ticker": "SOF1228261",
+   "Identifier": "SOF1228261",
+   "Weight": "15.13",
+   "Market Value": "69999524.09",
+   "Shares Held": "69999524.09",
    "SEDOL": ""
   },
   {
@@ -54,7 +54,7 @@
    "Ticker": "11271GMX8",
    "Identifier": "11271GMX8",
    "Weight": "7.56",
-   "Market Value": "34970191.67",
+   "Market Value": "34987225",
    "Shares Held": "35000000",
    "SEDOL": ""
   },
@@ -62,18 +62,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.01",
-   "Market Value": "68771.06",
-   "Shares Held": "68771.06",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0",
-   "Market Value": "8894.84",
-   "Shares Held": "8894.84",
+   "Weight": "0.03",
+   "Market Value": "136567.41",
+   "Shares Held": "136567.41",
    "SEDOL": ""
   }
  ]
