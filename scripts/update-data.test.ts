@@ -883,6 +883,7 @@ describe('pipeline 2', () => {
     const entry = { ticker: 'AAA', closed: '2026-10-01', source: 'https://www.sec.gov/Archives/edgar/data/1/notice.htm' };
     expect(() => closedFund([{ ...entry, closed: 'soon' }], 'AAA')).toThrow('CLOSED_FUNDS');
     expect(closedFund([entry], 'aaa')).toEqual(entry);
+    expect(['THNR', 'SMAP'].map((ticker) => closedFund(CLOSED_FUNDS, ticker)?.closed)).toEqual(['2026-12-03', '2026-06-04']);
     const w = baseWorld();
     stubWorld(w);
     const { dir } = await runLogged({});
