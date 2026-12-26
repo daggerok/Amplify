@@ -1,6 +1,6 @@
 {
- "generatedAt": "2026-12-25T20:42:59Z",
- "catalogReadAt": "2026-12-25T20:42:59Z",
+ "generatedAt": "2026-12-26T03:05:08Z",
+ "catalogReadAt": "2026-12-26T03:05:08Z",
  "source": {
   "provider": "Amplify ETFs",
   "site": "https://amplifyetfs.com/our-etfs/",
@@ -4722,7 +4722,7 @@
    "ticker": "SMAP",
    "name": "Amplify Small-Mid Cap Equity ETF",
    "category": "Core",
-   "status": "delisted",
+   "status": "closed",
    "fundPage": "https://amplifyetfs.com/SMAP/",
    "dataFile": "./funds/SMAP/meta.json",
    "cusip": "032108490",
@@ -4847,7 +4847,9 @@
     "performanceAsOf": "2026-05-31"
    },
    "holdings": 2,
-   "history": 0
+   "history": 0,
+   "closedDate": "2026-06-04",
+   "closedSource": "https://www.sec.gov/Archives/edgar/data/1633061/000121390026055144/ea0290230-01_497.htm"
   },
   {
    "ticker": "SOFR",
@@ -5362,7 +5364,7 @@
     "beta1yQqq": 0.39,
     "corr1yQqq": 0.82,
     "upCapture3yQqq": 48.75,
-    "downCapture3yQqq": 40.18,
+    "downCapture3yQqq": 40.17,
     "relStrength3mQqq": 4.14,
     "stressReturnQqq": -5.93,
     "stressBasisQqq": "QQQ -20% 2026-10-06 to 2026-11-20",
