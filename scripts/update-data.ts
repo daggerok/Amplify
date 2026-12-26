@@ -1113,6 +1113,8 @@ export const HOLDINGS_GUARD_RELAX: Record<string, string[]> = { BDRY: ['sum'], B
 export const CLOSED_FUNDS: ClosedFund[] = [
   // in liquidation: no creation orders after 2026-11-26, trading halted at the close of 2026-12-03, proceeds on or about 2026-12-08 (issuer notice on the fund page); the feed lists only a money market fund and cash since 2026-11-26
   { ticker: 'THNR', closed: '2026-12-03', source: 'https://amplifyetfs.com/thnr/' },
+  // SEC 497 of 2026-05-12: trading halted after market close on 2026-06-04
+  { ticker: 'SMAP', closed: '2026-06-04', source: 'https://www.sec.gov/Archives/edgar/data/1633061/000121390026055144/ea0290230-01_497.htm' },
 ];
 
 // Firestore weights are percent strings ("5.38%"); nothing here ever turns a missing value into 0.
