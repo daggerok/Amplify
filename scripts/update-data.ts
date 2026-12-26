@@ -1,10 +1,11 @@
 #!/usr/bin/env bun
 /// <reference types="bun" />
 /// <reference types="node" />
+/// <reference lib="esnext" />
 import { readFile as outputReadFile, readdir as outputReadDir } from 'node:fs/promises';
 import { createHash as outputCreateHash } from 'node:crypto';
 import { join as outputJoin } from 'node:path';
-import { fileURLToPath as outputFileURLToPath } from 'node:url';
+import { fileURLToPath as outputFileURLToPath, pathToFileURL } from 'node:url';
 // Console presentation; no changes to provider requests or persisted data.
 /** Presentation only: no requests, writes, filtering, or changes to updater state. */
 
@@ -95,11 +96,11 @@ function outputConfigEntries(config: Record<string, any>): [string, string][] {
     } else if (['AUM', 'TER', 'DIVIDEND_YIELD', 'SEC_YIELD'].includes(name)) {
       values.set(name, range(value));
     } else {
-      values.set(name, value instanceof Set ? [...value].join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
+      values.set(name, value instanceof Set ? Array.from(value).join(',') || 'all' : Array.isArray(value) ? value.join(',') || 'all' : outputClean(value));
     }
   }
   const first = ['MAX_FETCHES', 'REQUEST_SLEEP', 'CONCURRENCY'];
-  return [...values].sort(([a], [b]) => {
+  return Array.from(values).sort(([a], [b]) => {
     const ai = first.indexOf(a), bi = first.indexOf(b);
     return (ai < 0 ? first.length : ai) - (bi < 0 ? first.length : bi) || a.localeCompare(b);
   });
@@ -282,7 +283,7 @@ function outputCreateReporter(root: URL | string, total: number) {
     /** First [ done ] line: the statuses of every fund line this reporter printed. */
     summary(startedAt: number): string {
       const order = ['updated', 'unchanged', 'kept', 'skipped', 'failed'];
-      const statuses = [...order, ...[...tally.keys()].filter(status => !order.includes(status))];
+      const statuses = [...order, ...Array.from(tally.keys()).filter(status => !order.includes(status))];
       return `[ done      ] ${completed} fund${completed === 1 ? '' : 's'}: ${statuses.map(status => `${tally.get(status) ?? 0} ${status}`).join(', ')} in ${((Date.now() - startedAt) / 1000).toFixed(1)}s`;
     },
   };
@@ -311,7 +312,7 @@ const SEC_COMPANY_TICKERS_URL = 'https://www.sec.gov/files/company_tickers.json'
 const SEC_UA_DEFAULT = '';
 
 // The feed lives in api/amplify/ (same layout as every sibling repo); tests point it at a temp directory.
-export let apiRoot = new URL('../api/amplify/', import.meta.url);
+export let apiRoot = new URL('../api/amplify/', pathToFileURL(__filename).href);
 export function setApiRoot(url: URL): void { apiRoot = url; }
 const indexFile = (): URL => new URL('index.json', apiRoot);
 
@@ -562,13 +563,13 @@ export function readConfig(env: Record<string, string | undefined>): UpdaterConf
     skipYahoo: parseBooleanControl(envValue(env, 'SKIP_YAHOO'), 'SKIP_YAHOO', false),
     edgarFallback: parseBooleanControl(envValue(env, 'EDGAR_FALLBACK'), 'EDGAR_FALLBACK', true),
     tickers: [
-      ...new Set(
+      ...Array.from(new Set(
         envValue(env, 'TICKERS')
           .toUpperCase()
           .split(/[\s,;]+/)
           .map(ticker => ticker.trim())
           .filter(Boolean),
-      ),
+      )),
     ],
     categories: envValue(env, 'CATEGORY')
       .split(/[\s,;]+/)
@@ -785,7 +786,7 @@ export const CONTROL_NAMES = [
   'VERBOSE', 'USE_SYSTEM_CA',
 ] as const;
 export type ControlName = (typeof CONTROL_NAMES)[number];
-export const CONFIG_FILE_URL = new URL('./update-data.config.json', import.meta.url);
+export const CONFIG_FILE_URL = new URL('./update-data.config.json', pathToFileURL(__filename).href);
 
 const ENV_ALIASES: Partial<Record<ControlName, string[]>> = {
   CONCURRENCY: ['AMPLIFY_DATA_CONCURRENCY'],
@@ -1685,7 +1686,7 @@ export function mergeHistory(previous: JsonRecord[], fresh: ChartDay[]): JsonRec
     if (publishedAdj !== null && row['Adj Close'] !== published!['Adj Close'] && Math.abs(raw - publishedAdj) <= 0.005 + ADJ_CLOSE_NOISE) row['Adj Close'] = published!['Adj Close'];
     byDate.set(key, row);
   }
-  return [...byDate].sort(([a], [b]) => a.localeCompare(b)).map(([, row]) => row);
+  return Array.from(byDate).sort(([a], [b]) => a.localeCompare(b)).map(([, row]) => row);
 }
 
 function chartDaysFromRows(rows: JsonRecord[]): ChartDay[] {
@@ -1707,7 +1708,7 @@ export function mergeDividends(old: JsonRecord, chart: ParsedChart | null, offic
   const byDate = new Map(previousDividends(old).map(dividend => [epochToIsoDate(dividend.epoch), dividend]));
   for (const dividend of chart?.dividends ?? []) byDate.set(epochToIsoDate(dividend.epoch), dividend);
   for (const dividend of official) byDate.set(epochToIsoDate(dividend.epoch), dividend);
-  return [...byDate.values()].sort((a, b) => a.epoch - b.epoch);
+  return Array.from(byDate.values()).sort((a, b) => a.epoch - b.epoch);
 }
 
 function firestoreDividends(docs: DecodedDoc[]): Dividend[] {
@@ -1900,7 +1901,7 @@ export async function processFund(fund: CatalogFund, config: UpdaterConfig, prev
   }
   const hasPublished = Object.keys(old).length > 0 && Boolean(previousIndex.ticker);
   if (failed.size) {
-    const reason = `source failed: ${[...failed].join(', ')}`;
+    const reason = `source failed: ${Array.from(failed).join(', ')}`;
     // Fund-level consistency: fully updated or fully kept as published.
     if (hasPublished) return { row: previousIndex, changed: false, reason, detail: {}, warnings, kept: true };
     throw new Error(`${ticker}: ${reason}; nothing published to keep`);
@@ -2185,7 +2186,7 @@ export async function runUpdate(env: Record<string, string | undefined> = proces
   let refusedDrops: string[] = [];
   if (!hasFilters(config) && !failures && !truncated) {
     // A closed fund keeps its published row and files after the provider stops listing it.
-    const gone = [...result.keys()].filter(ticker => !rawTickers.has(ticker) && !closedFund(CLOSED_FUNDS, ticker)).sort();
+    const gone = Array.from(result.keys()).filter(ticker => !rawTickers.has(ticker) && !closedFund(CLOSED_FUNDS, ticker)).sort();
     if (gone.length <= dropCap(result.size)) {
       for (const ticker of gone) {
         result.delete(ticker);
@@ -2199,7 +2200,7 @@ export async function runUpdate(env: Record<string, string | undefined> = proces
   if (!result.size) throw new Error('No publishable funds; not replacing the index');
   // Retained and unselected rows may predate dividendYieldBasis: every row carries the key, and the code always
   // describes the yield it sits next to (null yield -> null code; a missing or unknown code is read from meta.json).
-  for (const [ticker, row] of result) result.set(ticker, await withDividendYieldBasis(row));
+  for (const [ticker, row] of Array.from(result)) result.set(ticker, await withDividendYieldBasis(row));
   // A closed fund keeps its published row, marked last (status 'closed' replaces the published status, plus closedDate and closedSource).
   // the 52-week range and the swing metrics of every row from its published history pages (shared range-52w and swing blocks),
   // the dividend and the benchmark metrics and the price ranges of ranges.json and the candles of candles.json from one Yahoo daily chart per fund this run updated (shared dividends,
@@ -2209,7 +2210,7 @@ export async function runUpdate(env: Record<string, string | undefined> = proces
   const candleRows = candlesTap(chartFetch);
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const benchRows = benchmarkTap(rangeRows.fetchChart, benchmarks);
-  const funds = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds([...result.values()].sort((a, b) => a.ticker.localeCompare(b.ticker)), CLOSED_FUNDS))), {
+  const funds = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds(Array.from(result.values()).sort((a, b) => a.ticker.localeCompare(b.ticker)), CLOSED_FUNDS))), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : refreshed, previous: previousRows, concurrency: config.concurrency,
     onError: (ticker, error) => outputNote(`[ dividend  ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
@@ -2258,7 +2259,7 @@ async function main(): Promise<void> {
   await runUpdate();
 }
 
-if (import.meta.main) {
+if (require.main === module) {
   main().catch(error => {
     console.error(`[ done      ] ${errorMessage(error)}`);
     process.exitCode = 1;

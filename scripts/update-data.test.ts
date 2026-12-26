@@ -16,7 +16,7 @@ import {
   cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
 
-const read = (path: string) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
+const read = (path: string) => readFileSync(new URL(`../${path}`, pathToFileURL(__filename).href), 'utf8');
 const file = () => JSON.parse(read('scripts/update-data.config.json'));
 const metrics = (over: Record<string, any> = {}) => ({
   netAssetsValue: 1_000_000_000, expenseRatioPercent: 0.56, dividendYield: 5, secYield: 3, returns: { YTD: 10, '1Y': 20, '3Y': 10 }, ...over,
