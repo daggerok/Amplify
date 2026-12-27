@@ -37,8 +37,8 @@
  },
  "nav": {
   "display": "$31.23",
-  "value": 31.23,
-  "asOfDate": "Dec 25 2026"
+  "value": 31.234,
+  "asOfDate": "Dec 24 2026"
  },
  "marketPrice": {
   "display": "$31.19",
@@ -50,9 +50,9 @@
   "value": -0.1482
  },
  "aum": {
-  "display": "$144.52 M",
-  "value": 144522000,
-  "asOfDate": "Dec 25 2026",
+  "display": "$145,237,901",
+  "value": 145237900.59,
+  "asOfDate": "Dec 24 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
