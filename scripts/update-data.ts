@@ -1117,6 +1117,8 @@ export const CLOSED_FUNDS: ClosedFund[] = [
   // SEC 497 of 2026-05-12: trading halted after market close on 2026-06-04
   { ticker: 'SMAP', closed: '2026-06-04', source: 'https://www.sec.gov/Archives/edgar/data/1633061/000121390026055144/ea0290230-01_497.htm' },
 ];
+/** Funds of CLOSED_FUNDS that leave the feed for good: no index row, no files (owner 2026-12-27). A closed fund that is not here keeps its row. */
+export const REMOVED_FUNDS: string[] = ['SMAP', 'THNR'];
 
 // Firestore weights are percent strings ("5.38%"); nothing here ever turns a missing value into 0.
 const textNumber = (value: unknown): string => {
@@ -2210,7 +2212,7 @@ export async function runUpdate(env: Record<string, string | undefined> = proces
   const candleRows = candlesTap(chartFetch);
   const rangeRows = priceRangesTap(candleRows.fetchChart);
   const benchRows = benchmarkTap(rangeRows.fetchChart, benchmarks);
-  const funds = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds(Array.from(result.values()).sort((a, b) => a.ticker.localeCompare(b.ticker)), CLOSED_FUNDS))), {
+  const funds = await withBenchmark(apiRoot, await withDividends(apiRoot, await withSwing(apiRoot, await withRange52w(apiRoot, markClosedFunds(withoutRemovedFunds(Array.from(result.values()).sort((a, b) => a.ticker.localeCompare(b.ticker)), previousRows, { full: !config.tickers.length, removed: REMOVED_FUNDS }), CLOSED_FUNDS))), {
     fetchChart: benchRows.fetchChart,
     tickers: config.skipYahoo ? [] : refreshed, previous: previousRows, concurrency: config.concurrency,
     onError: (ticker, error) => outputNote(`[ dividend  ] ${ticker}: ${errorMessage(error)}; published dividend metrics kept`),
@@ -2227,6 +2229,7 @@ export async function runUpdate(env: Record<string, string | undefined> = proces
   });
   await writePriceRanges(apiRoot, funds, { rows: config.skipYahoo ? {} : rangeRows.seen, onError: (ticker, error) => outputNote(`[ ranges    ] ${ticker}: ${errorMessage(error)}; published price ranges kept`) });
   await writeCandles(apiRoot, funds, { rows: config.skipYahoo ? {} : candleRows.seen, onError: (ticker, error) => outputNote(`[ candles   ] ${ticker}: ${errorMessage(error)}; published candles kept`) });
+  await deleteRemovedFunds(apiRoot, funds, REMOVED_FUNDS); // removed-funds block
   // The cursor follows deterministic order and is advanced only by a run without a TICKERS allowlist, failures or truncation;
   // a TICKERS run never reads, moves or deletes it.
   if (!config.tickers.length && !failures && !truncated) {
@@ -5752,3 +5755,35 @@ export async function reportStaleNav(rows: ReadonlyArray<StaleNavRow>, now?: Dat
   }
 }
 // </stale-nav>
+
+// <removed-funds> shared block of .claude/tools/etfs/etf-std/removed-funds.block.ts, applied by apply-block.ts: never edit it in one repo
+/**
+ * The index rows without the `removed` funds and without the `unlaunched` ones that have no data yet (such a fund appears by itself
+ * once its first data is published). A run with TICKERS keeps what is published. Both lists are proven by hand, so no cap is needed.
+ */
+export function withoutRemovedFunds<T extends object>(rows: ReadonlyArray<T>, previous: ReadonlyArray<object>, options: { full: boolean; removed: ReadonlyArray<string>; unlaunched?: ReadonlyArray<string> }): T[] {
+  const tickerOf = (row: object): string => String((row as { ticker?: unknown }).ticker);
+  const published = previous.map(tickerOf);
+  const out: string[] = [];
+  const kept = rows.filter((row) => {
+    const ticker = tickerOf(row);
+    const gone = options.removed.indexOf(ticker) >= 0 || ((options.unlaunched ?? []).indexOf(ticker) >= 0 && !(row as { dataFile?: unknown }).dataFile);
+    if (!gone || (!options.full && published.indexOf(ticker) >= 0)) return true;
+    if (published.indexOf(ticker) >= 0) out.push(ticker);
+    return false;
+  });
+  if (out.length) console.log(`REMOVED FUNDS: ${out.sort().join(', ')}`);
+  return kept;
+}
+
+/** Deletes funds/<T>/ of the removed funds that have no index row any more. */
+export async function deleteRemovedFunds(feedRoot: URL | string, rows: ReadonlyArray<object>, removed: ReadonlyArray<string>): Promise<void> {
+  const fs = await import('node:fs/promises');
+  const { pathToFileURL } = await import('node:url');
+  const root = feedRoot instanceof URL ? new URL(feedRoot.href.replace(/\/?$/, '/')) : new URL(pathToFileURL(String(feedRoot).replace(/\/?$/, '/')).href);
+  const listed = rows.map((row) => String((row as { ticker?: unknown }).ticker));
+  for (const ticker of removed) {
+    if (listed.indexOf(ticker) < 0 && /^[A-Z0-9][A-Z0-9.-]*$/.test(ticker)) await fs.rm(new URL(`funds/${ticker}/`, root), { recursive: true, force: true });
+  }
+}
+// </removed-funds>

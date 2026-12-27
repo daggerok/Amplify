@@ -11,7 +11,7 @@ import {
   parseAumRange, parseChart, parseHistoryRange, parsePercent, performanceAsOfDate, priceReturns, readConfig, resetSecState, resolveControls,
   resolveNportFiling, runFundPool, runUpdate, runtimeControls, selectCatalog, setApiRoot, setHttpSettings,
   dropCap, fetchText, isNotFound, setClock, setFetchTimeoutMs, setRunDeadlineMs, setSecInterval, trailingYield, holdingsGuard,
-  CLOSED_FUNDS, closedFund, HOLDINGS_GUARD_RELAX, holdingsWeightCount, catalogOnlyRow, toIsoDate,
+  CLOSED_FUNDS, REMOVED_FUNDS, closedFund, HOLDINGS_GUARD_RELAX, holdingsWeightCount, catalogOnlyRow, toIsoDate,
   parseNportFiling, parseSecFundTickers, parseSecCompanyNames, nportTickers, nportHoldingsSheet, nportIsFresh,
   cliFlags, CLI_FLAGS_HELP,
 } from './update-data';
@@ -924,7 +924,18 @@ describe('pipeline 2', () => {
       expect([gone.error, gone.code]).toEqual([null, 0]);
       expect(calls.filter(url => /\bAAA\b/i.test(decodeURIComponent(url)))).toEqual([]);
       expect(snapshot(dir)).toEqual(closed);
+      // on the REMOVED_FUNDS list: a run with TICKERS keeps it, a full run drops its row and files, and the next one does not bring it back
+      REMOVED_FUNDS.push('AAA');
+      await runLogged({ TICKERS: 'BBB' }, dir);
+      expect(readIndex(dir).funds.map((row: any) => row.ticker)).toEqual(['AAA', 'BBB', 'CCC']);
+      for (let i = 0; i < 2; i++) {
+        w.catalog = baseWorld().catalog; // the provider lists it again
+        await runLogged({}, dir);
+        expect(readIndex(dir).funds.map((row: any) => row.ticker)).toEqual(['BBB', 'CCC']);
+        expect(Object.keys(snapshot(dir)).filter((path) => path.includes('AAA'))).toEqual([]);
+      }
     } finally {
+      if (REMOVED_FUNDS.includes('AAA')) REMOVED_FUNDS.splice(REMOVED_FUNDS.indexOf('AAA'), 1);
       CLOSED_FUNDS.splice(CLOSED_FUNDS.indexOf(entry), 1);
       rmSync(dir, { recursive: true, force: true });
     }
