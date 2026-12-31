@@ -36,33 +36,33 @@
   "net": 0.74
  },
  "nav": {
-  "display": "$25.33",
-  "value": 25.3332,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.97",
+  "value": 24.9694,
+  "asOfDate": "Dec 30 2026"
  },
  "marketPrice": {
-  "display": "$25.36",
-  "value": 25.36,
-  "asOfDate": "Dec 24 2026"
+  "display": "$24.98",
+  "value": 24.9816,
+  "asOfDate": "Dec 30 2026"
  },
  "premiumDiscount": {
-  "display": "0.11%",
-  "value": 0.1058
+  "display": "0.05%",
+  "value": 0.0489
  },
  "aum": {
-  "display": "$1,773,327",
-  "value": 1773326.52,
-  "asOfDate": "Dec 24 2026",
+  "display": "$2,247,245",
+  "value": 2247244.55,
+  "asOfDate": "Dec 30 2026",
   "source": "Amplify Firestore daily net assets"
  },
  "yields": {
-  "dividendYield": 0,
-  "dividendYieldText": "0.00%",
-  "dividendYieldKind": "trailing distribution yield published by Amplify (Firestore yields; a published 0.00% is an official zero)",
-  "secYield": 1.11,
-  "secYieldText": "1.11%",
-  "secYieldKind": "30-day SEC yield published by Amplify (Firestore yields)",
-  "unsubsidizedSecYield": 1.11
+  "dividendYield": null,
+  "dividendYieldText": "—",
+  "dividendYieldKind": "trailing 12 months (distributions with an ex-date in the last 12 months / market price; null with under 12 months of history)",
+  "secYield": null,
+  "secYieldText": "—",
+  "secYieldKind": "not published",
+  "unsubsidizedSecYield": null
  },
  "returns": {
   "monthEnd": {
@@ -94,8 +94,8 @@
   ],
   "pageSize": 250,
   "totalRows": 4,
-  "asOfDate": "2026-12-28",
-  "asOf": "Dec 28 2026",
+  "asOfDate": "2026-12-31",
+  "asOf": "Dec 31 2026",
   "source": "amplifyetfs.com Firestore holdings feed (XL_Holdings.csv)",
   "status": "available"
  },
@@ -104,8 +104,8 @@
    "history/001.json"
   ],
   "pageSize": 1000,
-  "totalRows": 26,
-  "asOf": "Dec 24 2026",
+  "totalRows": 30,
+  "asOf": "Dec 31 2026",
   "source": "Yahoo Finance daily market-price closes / adjusted closes (not official NAV)"
  }
 }

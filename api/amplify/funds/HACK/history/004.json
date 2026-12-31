@@ -2,7 +2,7 @@
  "ticker": "HACK",
  "page": 4,
  "pageSize": 1000,
- "totalRows": 3047,
+ "totalRows": 3051,
  "headers": [
   "Date",
   "Close",
@@ -291,6 +291,30 @@
    "Close": "153.050003",
    "Adj Close": "153.05",
    "Volume": "658100"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "153.419998",
+   "Adj Close": "153.42",
+   "Volume": "610200"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "156.25",
+   "Adj Close": "156.25",
+   "Volume": "981200"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "162.029999",
+   "Adj Close": "162.03",
+   "Volume": "1355900"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "159.910004",
+   "Adj Close": "159.91",
+   "Volume": "913487"
   }
  ]
 }

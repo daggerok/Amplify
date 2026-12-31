@@ -2,7 +2,7 @@
  "ticker": "CNBS",
  "page": 2,
  "pageSize": 1000,
- "totalRows": 1868,
+ "totalRows": 1872,
  "headers": [
   "Date",
   "Close",
@@ -5217,6 +5217,30 @@
    "Close": "13.983",
    "Adj Close": "13.98",
    "Volume": "16900"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "13.876",
+   "Adj Close": "13.88",
+   "Volume": "24200"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "13.865",
+   "Adj Close": "13.87",
+   "Volume": "16900"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "13.872",
+   "Adj Close": "13.87",
+   "Volume": "11900"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "13.88",
+   "Adj Close": "13.88",
+   "Volume": "24882"
   }
  ]
 }

@@ -17,8 +17,8 @@
    "Name": "State Street SPDR Portfolio Short Term Treasury Index ETF",
    "Ticker": "SPTS",
    "Identifier": "78468R101",
-   "Weight": "12.87",
-   "Market Value": "36127223.58",
+   "Weight": "13.06",
+   "Market Value": "36152460.9",
    "Shares Held": "1261866",
    "SEDOL": ""
   },
@@ -26,8 +26,8 @@
    "Name": "State Street Health Care Select Sector SPDR ETF",
    "Ticker": "XLV",
    "Identifier": "81369Y209",
-   "Weight": "12.69",
-   "Market Value": "35618172.2",
+   "Weight": "12.81",
+   "Market Value": "35465085.5",
    "Shares Held": "196265",
    "SEDOL": ""
   },
@@ -35,8 +35,8 @@
    "Name": "State Street SPDR Portfolio Long Term Treasury Index ETF",
    "Ticker": "SPTL",
    "Identifier": "78464A664",
-   "Weight": "12.66",
-   "Market Value": "35523979.92",
+   "Weight": "12.76",
+   "Market Value": "35320487.4",
    "Shares Held": "1453518",
    "SEDOL": ""
   },
@@ -44,8 +44,8 @@
    "Name": "State Street Consumer Staples Select Sector SPDR ETF",
    "Ticker": "XLP",
    "Identifier": "81369Y308",
-   "Weight": "12.62",
-   "Market Value": "35421084.45",
+   "Weight": "12.66",
+   "Market Value": "35058954.5",
    "Shares Held": "397945",
    "SEDOL": ""
   },
@@ -53,17 +53,26 @@
    "Name": "State Street Technology Select Sector SPDR ETF",
    "Ticker": "XLK",
    "Identifier": "81369Y803",
-   "Weight": "12.34",
-   "Market Value": "34624095.72",
+   "Weight": "12.33",
+   "Market Value": "34146764.25",
    "Shares Held": "206637",
+   "SEDOL": ""
+  },
+  {
+   "Name": "State Street Energy Select Sector SPDR ETF",
+   "Ticker": "XLE",
+   "Identifier": "81369Y506",
+   "Weight": "12.14",
+   "Market Value": "33620700.24",
+   "Shares Held": "536472",
    "SEDOL": ""
   },
   {
    "Name": "State Street Materials Select Sector SPDR ETF",
    "Ticker": "XLB",
    "Identifier": "81369Y100",
-   "Weight": "11.96",
-   "Market Value": "33564368.36",
+   "Weight": "11.98",
+   "Market Value": "33159409.16",
    "Shares Held": "674932",
    "SEDOL": ""
   },
@@ -71,36 +80,27 @@
    "Name": "SPDR Gold MiniShares Trust",
    "Ticker": "GLDM",
    "Identifier": "98149E303",
-   "Weight": "11.9",
-   "Market Value": "33399579.6",
+   "Weight": "11.7",
+   "Market Value": "32376051.6",
    "Shares Held": "465240",
-   "SEDOL": ""
-  },
-  {
-   "Name": "State Street Energy Select Sector SPDR ETF",
-   "Ticker": "XLE",
-   "Identifier": "81369Y506",
-   "Weight": "11.87",
-   "Market Value": "33304181.76",
-   "Shares Held": "536472",
    "SEDOL": ""
   },
   {
    "Name": "Invesco Government & Agency Portfolio 12/31/2031",
    "Ticker": "AGPXX",
    "Identifier": "825252885",
-   "Weight": "1.03",
-   "Market Value": "2897117.02",
-   "Shares Held": "2897117.02",
+   "Weight": "1.14",
+   "Market Value": "3161220.05",
+   "Shares Held": "3161220.05",
    "SEDOL": ""
   },
   {
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "0.05",
-   "Market Value": "143292.13",
-   "Shares Held": "143292.13",
+   "Weight": "-0.59",
+   "Market Value": "-1628649.88",
+   "Shares Held": "-1628649.88",
    "SEDOL": ""
   }
  ]

@@ -2,7 +2,7 @@
  "ticker": "BWET",
  "page": 1,
  "pageSize": 1000,
- "totalRows": 916,
+ "totalRows": 920,
  "headers": [
   "Date",
   "Close",
@@ -5505,6 +5505,30 @@
    "Close": "770.450012",
    "Adj Close": "770.45",
    "Volume": "35200"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "749.01001",
+   "Adj Close": "749.01",
+   "Volume": "50600"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "770.099976",
+   "Adj Close": "770.1",
+   "Volume": "41100"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "806.440002",
+   "Adj Close": "806.44",
+   "Volume": "36400"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "855.332092",
+   "Adj Close": "855.33",
+   "Volume": "27527"
   }
  ]
 }

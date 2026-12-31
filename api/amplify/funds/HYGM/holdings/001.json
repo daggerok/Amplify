@@ -2,7 +2,7 @@
  "ticker": "HYGM",
  "page": 1,
  "pageSize": 250,
- "totalRows": 4,
+ "totalRows": 3,
  "headers": [
   "Name",
   "Ticker",
@@ -17,26 +17,17 @@
    "Name": "iShares iBoxx USD High Yield Corporate Bond ETF",
    "Ticker": "HYG",
    "Identifier": "464288513",
-   "Weight": "100.1",
-   "Market Value": "706651.61",
-   "Shares Held": "9253",
-   "SEDOL": ""
-  },
-  {
-   "Name": "Invesco Government & Agency Portfolio 12/31/2031",
-   "Ticker": "AGPXX",
-   "Identifier": "825252885",
-   "Weight": "0.07",
-   "Market Value": "489.16",
-   "Shares Held": "489.16",
+   "Weight": "100.04",
+   "Market Value": "698034",
+   "Shares Held": "9175",
    "SEDOL": ""
   },
   {
    "Name": "HYG 12/31/2026 76.37 C",
    "Ticker": "4HYG 261231C00076370",
    "Identifier": "4HYG 261231C00076370",
-   "Weight": "-0.07",
-   "Market Value": "-528",
+   "Weight": "-0.01",
+   "Market Value": "-35.52",
    "Shares Held": "-48",
    "SEDOL": ""
   },
@@ -44,9 +35,9 @@
    "Name": "Cash & Other",
    "Ticker": "-",
    "Identifier": "Cash&Other",
-   "Weight": "-0.11",
-   "Market Value": "-748.78",
-   "Shares Held": "-748.78",
+   "Weight": "-0.03",
+   "Market Value": "-225.87",
+   "Shares Held": "-225.87",
    "SEDOL": ""
   }
  ]

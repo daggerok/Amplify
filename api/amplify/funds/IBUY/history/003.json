@@ -2,7 +2,7 @@
  "ticker": "IBUY",
  "page": 3,
  "pageSize": 1000,
- "totalRows": 2687,
+ "totalRows": 2691,
  "headers": [
   "Date",
   "Close",
@@ -4131,6 +4131,30 @@
    "Close": "68.376999",
    "Adj Close": "68.38",
    "Volume": "1500"
+  },
+  {
+   "Date": "Dec 28 2026",
+   "Close": "67.709",
+   "Adj Close": "67.71",
+   "Volume": "7600"
+  },
+  {
+   "Date": "Dec 29 2026",
+   "Close": "67.360001",
+   "Adj Close": "67.36",
+   "Volume": "2300"
+  },
+  {
+   "Date": "Dec 30 2026",
+   "Close": "66.160004",
+   "Adj Close": "66.16",
+   "Volume": "2400"
+  },
+  {
+   "Date": "Dec 31 2026",
+   "Close": "65.739998",
+   "Adj Close": "65.74",
+   "Volume": "2713"
   }
  ]
 }
